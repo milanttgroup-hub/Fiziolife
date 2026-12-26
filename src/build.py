@@ -141,6 +141,8 @@ def hero():
             f'<path fill="#434c83" d="M0-30H1290{c}H0z"/><path d="M1290-30{c}" fill="none" stroke="#fff" stroke-width="30"/><g fill="#fff">{dots}</g></svg>')
 
 HERO = hero()
+STAR = "M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"
+STARS = '<svg class="stars" viewBox="0 0 120 24" width="130" height="26" role="img" aria-label="TXT">' + "".join(f'<path transform="translate({i*24})" d="{STAR}"/>' for i in range(5)) + "</svg>"
 IDX = "index.html" if PREVIEW else ""
 PHONE = '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02z"/></svg>'
 
@@ -249,8 +251,8 @@ def page(L, k, D=None):
 <ul class="eq">{"".join(f'<li><figure>{img(a, n, w, h, c, "(max-width:600px) 92vw, 1240px" if n == "prostor" else "(max-width:600px) 92vw, 620px")}<figcaption>{c}</figcaption></figure></li>' for n, w, h, c in L["eq"])}</ul></section>
 
 <section class="band rev" id="iskustva" aria-labelledby="h-rv"><h2 id="h-rv">{L["rv_h"]}</h2><p class="lead">{L["rv_p"]} {L["rv_note"]}</p>
-<ul class="rv">{"".join(f"<li><blockquote>{q}</blockquote><p><b>{n}</b>, {w}</p></li>" for q, n, w in L["rv"])}</ul>
-<p class="links"><a {u("iskustvo-korisnika")}>{L["rv_all"]}</a><a href="{MAPS}" rel="noopener">{L["rv_g"]}</a></p></section>
+<ul class="rv">{"".join(f"<li>{STARS.replace('TXT', L['rv_star'])}<blockquote>{q}</blockquote><p><b>{n}</b>, {w}</p></li>" for q, n, w in L["rv"])}</ul>
+<p class="links"><a href="{MAPS}" rel="noopener">{L["rv_g"]}</a><a {u("iskustvo-korisnika")}>{L["rv_all"]}</a></p></section>
 
 <section class="band faq" id="faq" aria-labelledby="h-faq"><div><h2 id="h-faq">{L["faq_h"]}</h2><p class="lead">{L["faq_p"]}</p></div>
 <div>{"".join(f"<details{' open' if n == 0 else ''}><summary><h3>{q}</h3></summary><p>{x}</p></details>" for n, (q, x) in enumerate(L["faq"]))}</div></section>
