@@ -15,7 +15,15 @@ TEL, TELT = "tel:+381611500534", {"sr": "061 1500 534", "en": "+381 61 1500 534"
 MAIL = "fiziolifenis@gmail.com"
 MAPS = "https://www.google.com/maps?cid=11575489302139328769"
 FB, IG = "https://www.facebook.com/fiziolifenis", "https://www.instagram.com/fiziolifenis"
-INS = ["Triglav", "Dunav", "Milenijum", "Globos", "UNIQA"]
+INS = [  # logo, širina, visina, ime
+    ('os-triglav.svg', 190, 60, 'Triglav osiguranje'),
+    ('os-dunav.svg', 186, 60, 'Dunav osiguranje'),
+    ('os-milenijum.svg', 346, 60, 'Milenijum osiguranje'),
+    ('os-globos.webp', 198, 60, 'Globos osiguranje'),
+    ('os-uniqa.svg', 213, 60, 'UNIQA osiguranje'),
+    ('os-wiener.svg', 102, 60, 'Wiener Städtische osiguranje'),
+    ('os-ddor.svg', 277, 60, 'DDOR osiguranje'),
+]
 SERV = {s[0]: s for s in MANUAL + PHYSICAL}
 e = html.escape
 
@@ -256,7 +264,7 @@ def page(L, k, D=None):
 <div><dt>{L["tel"]}</dt><dd><a href="{TEL}">{tel}</a></dd></div><div><dt>{L["mail"]}</dt><dd><a href="mailto:{MAIL}">{MAIL}</a></dd></div></dl>
 <div class="cta"><a class="btn go" href="{TEL}">{L["call"]}</a><a class="btn ghost" href="{MAPS}" rel="noopener">{L["map"]}</a></div></div>
 <div class="photos">{img(a, "izlog", 900, 500, L["izlog_alt"], "(max-width:900px) 92vw, 590px")}{img(a, "ulaz", 900, 678, L["ulaz_alt"], "(max-width:900px) 92vw, 590px")}</div>
-<div class="ins"><div><h3>{L["ins_h"]}</h3><p>{L["ins_p"]}</p></div><ul>{"".join(f"<li>{x}</li>" for x in INS)}</ul></div>
+<div class="ins"><div><h3>{L["ins_h"]}</h3><p>{L["ins_p"]}</p></div><ul>{"".join(f'<li><img src="{a}/img/{f}" width="{w}" height="{h}" alt="{n}" loading="lazy" decoding="async"></li>' for f, w, h, n in INS)}</ul></div>
 </section>
 '''
         dia = f'''<dialog id="cert" aria-label="{L["cert_h"]}"><img alt=""><button class="btn go" type="button">{L["close"]}</button></dialog>
@@ -309,7 +317,7 @@ def llms():
 - Radno vreme / Hours: Mon–Fri 12:00–19:00, Sat 9:00–15:00, Sun closed (Europe/Belgrade)
 - Zakazivanje / Booking: by phone. There is no online booking form.
 - Mapa / Map: {MAPS}
-- Osiguranje / Insurance partners: {", ".join(INS)}
+- Osiguranje / Insurance partners: {", ".join(x[3] for x in INS)}
 - Ažurirano / Updated: {DATE}
 
 ## Stranice / Pages
