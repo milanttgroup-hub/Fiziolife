@@ -286,7 +286,7 @@ def page(L, k, D=None):
 <nav aria-labelledby="f2"><h2 id="f2">{L["m2"]}</h2><ul>{sub("", MENU_PHYSICAL)}</ul></nav>
 <div><h2>{L["f_info"]}</h2><ul><li><a {u("cenovnik")}>{L["price"]}</a></li><li><a {u("video")}>{L["video"]}</a></li><li><a {u("iskustvo-korisnika")}>{L["exp"]}</a></li><li><a {u("saveti")}>{L["f_tips"]}</a></li><li><a {u("kontakt")}>{L["contact"]}</a></li><li><a href="{other}" hreflang="{L["sw_lang"]}" lang="{L["sw_lang"]}">{L["switch_label"]}</a></li><li><a href="{legal(PRIVACY)}">{PRIVACY[k]["name"]}</a></li><li><a href="{legal(TERMS)}">{TERMS[k]["name"]}</a></li></ul></div>
 </div>
-<div class="end"><p>{L["f_legal"]}: Aleksandar Jovanović PR Ambulanta za rehabilitaciju Fiziolife Niš, MB 66947157, PIB 113608474.</p><p>{L["disc"]} {L["updated"]}</p><p>© 2018–2026 Fiziolife. {L["rights"]}</p></div>
+<div class="end"><p class="upd">{L["upd_by"]}, <time datetime="{DATE}">{L["upd_day"]}</time></p><p>{L["f_legal"]}: Aleksandar Jovanović PR Ambulanta za rehabilitaciju Fiziolife Niš, MB 66947157, PIB 113608474.</p><p>{L["disc"]}</p><p>© 2018–2026 Fiziolife. {L["rights"]}</p></div>
 </footer>
 <a class="fab" href="{TEL}" aria-label="{L["call"]}">{PHONE}</a>
 {dia}</body>

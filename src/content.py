@@ -38,7 +38,7 @@ CERTS = [  # fajl, širina, visina umanjene slike, sr, en
 ]
 
 SR = dict(
-    lang="sr-Latn-RS", og_locale="sr_RS", url=B, updated="Ažurirano 26. decembra 2026.",
+    lang="sr-Latn-RS", og_locale="sr_RS", url=B, updated="Ažurirano 26. decembra 2026.", upd_by="Ažurirao: Aleksandar Jovanović, viši fizioterapeut", upd_day="26. decembar 2026.",
     title="Kiropraktičar Niš | Fiziolife ambulanta za rehabilitaciju",
     desc="Kiropraktika, fizikalna i manuelna terapija u Nišu. Viši fizioterapeut Aleksandar Jovanović, 20 godina iskustva. Bulevar Nemanjića 85a, 061 1500 534.",
     skip="Pređi na sadržaj", menu="Meni", home="Naslovna", m1="Manuelna terapija", m2="Fizikalna terapija",
@@ -133,7 +133,7 @@ SR = dict(
 )
 
 EN = dict(
-    lang="en", og_locale="en_GB", url=B + "en/", updated="Updated 26 December 2026.",
+    lang="en", og_locale="en_GB", url=B + "en/", updated="Updated 26 December 2026.", upd_by="Updated by: Aleksandar Jovanović, senior physiotherapist", upd_day="26 December 2026",
     title="Chiropractor in Niš, Serbia | Fiziolife Rehabilitation Clinic",
     desc="Chiropractic, manual and physical therapy in Niš, Serbia. Senior physiotherapist Aleksandar Jovanović, 20 years of experience. Call +381 61 1500 534.",
     skip="Skip to content", menu="Menu", home="Home", m1="Manual therapy", m2="Physical therapy",
