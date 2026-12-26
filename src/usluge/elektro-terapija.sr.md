@@ -1,11 +1,13 @@
-title: Elektroterapija (TENS) Niš - zakazivanje i cena - Fiziolife
-desc: TENS, interferentne i druge terapijske struje kod bola u leđima, vratu i zglobovima i u oporavku od povreda. Od 500 dinara, zakazivanje 061 1500 534.
+title: Elektroterapija (tens) Niš - zakazivanje i cena - Fiziolife
+desc: Poboljšava cirkulaciju, otklanja bol - reuma, postraumatska stanja, neurološka, vaskularna i ginekološka oboljenja. Zakažite tens terapiju u Fiziolife ambulanti!
 h1: Elektroterapija u Nišu
 lead: TENS, interferentne i druge terapijske struje za ublažavanje bola i podršku rehabilitaciji.
 hero: elektro-1
 facts: Cena | od 500 din. ;; Osećaj | blago peckanje ili pulsiranje ;; Termin | zakazuje se telefonom
 
 ## Šta je elektroterapija? | split | elektro-4
+
+Bol u leđima, vratu ili zglobovima, povreda, mišićna napetost ili dugotrajan oporavak mogu značajno da otežaju svakodnevno kretanje. Elektroterapija je jedna od metoda fizikalne terapije koja koristi kontrolisane električne impulse, sa ciljem ublažavanja simptoma i podrške rehabilitaciji.
 
 Elektroterapija podrazumeva korišćenje električne energije u terapijske svrhe putem elektroda koje se postavljaju na određene regije tela.
 
@@ -28,6 +30,8 @@ Važno je, međutim, razumeti da elektroterapija nije dijagnoza niti univerzalna
 Bol u leđima, na primer, može imati potpuno drugačiji uzrok od bola u kolenu ili ramenu. Zbog toga je pre izbora procedure potrebno sagledati problem i odrediti šta želimo terapijom da postignemo.
 
 ## Više vrsta terapijskih struja, ali nije svaka za svakoga | cards
+
+Primenjujemo TENS, interferentne struje (IFS), dijadinamičke, galvanske, eksponencijalne, neofaradske i ruske struje i elektroforezu. Koja od ovih procedura ima smisla zavisi od zdravstvenog problema, cilja terapije i vašeg stanja, pa nije potrebno da pre dolaska sami odlučujete. Objasnite nam gde i kada imate tegobe, a izbor prepustite stručnoj proceni.
 
 ### TENS terapija, električna stimulacija kod bola
 
@@ -53,11 +57,17 @@ Odgovor nije isti kod svakog pacijenta.
 
 Istraživanja pokazuju da TENS kod određenih osoba može smanjiti intenzitet bola tokom ili neposredno nakon terapije, ali efekat zavisi od vrste problema, pravilnog podešavanja intenziteta, pozicije elektroda i individualne reakcije pacijenta.
 
+TENS ne treba posmatrati kao metodu koja rešava uzrok svakog bola. Njegova uloga je prvenstveno simptomatska, pa se često kombinuje sa drugim metodama fizikalne terapije.
+
 Zato je mnogo važnije pravilno odabrati pacijenta i parametre terapije nego jednostavno „uključiti struju”.
 
 ## Elektroterapija kao deo fizikalne terapije | cards
 
+Najčešća greška je očekivanje da jedna procedura sama po sebi rešava problem koji se razvijao mesecima ili godinama. Elektroterapija najbolje ima smisla kada je deo šireg plana rehabilitacije. Kod jednog pacijenta biće dobar izbor, kod drugog će važniju ulogu imati vežbe ili manuelna terapija. Cilj nije samo trenutno smanjiti simptome, već omogućiti bezbedniji povratak pokretu i svakodnevnim aktivnostima.
+
 ### Elektroterapija kod bolova u leđima i vratu
+
+Bol u krstima i vratu jedan je od najčešćih razloga zbog kojih pacijenti dolaze na fizikalnu terapiju. Uzrok može biti mišićno preopterećenje, degenerativne promene, diskus problem, dugo sedenje, povreda, smanjena pokretljivost ili kombinacija više faktora.
 
 Kod odgovarajućih pacijenata elektroterapija se može koristiti da olakša bol i omogući lakše sprovođenje aktivnog dela rehabilitacije.
 
@@ -71,13 +81,13 @@ Nakon uganuća, istegnuća, kontuzije ili druge povrede često postoji period u 
 
 Elektroterapija može biti jedan deo šireg rehabilitacionog programa.
 
-U zavisnosti od vrste povrede i faze oporavka, plan može uključiti kombinaciju terapijskih struja, ultrazvučne terapije, laseroterapije, manuelne terapije, kinesio tapinga i kineziterapije.
+U zavisnosti od vrste povrede i faze oporavka, plan može uključiti kombinaciju terapijskih struja, ultrazvučne terapije, laseroterapije, manuelne terapije, kinesio tapinga i kineziterapije. Nije cilj primeniti što više procedura, već napraviti kombinaciju koja ima smisla za konkretno stanje.
 
 ### Elektroterapija kod sportista
 
 Kod sportskih povreda često postoji želja da se bol što pre smanji i trening nastavi.
 
-Međutim, smanjenje bola nije isto što i potpuni oporavak povređenog tkiva.
+Međutim, smanjenje bola nije isto što i potpuni oporavak povređenog tkiva. Terapijske struje ne treba koristiti da bi se ozbiljna povreda „prekrila“ i nastavilo sa treningom preko bola.
 
 Zato elektroterapija kod sportista treba da bude deo kontrolisanog procesa rehabilitacije, zajedno sa procenom funkcije, odgovarajućim vežbama i postepenim vraćanjem opterećenju.
 
@@ -103,7 +113,11 @@ Ako elektroterapija predstavlja samo jedan segment vašeg tretmana, nakon nje mo
 - Neofaradske struje | 500 din.
 - Ruske struje | 1.000 din.
 
+Za preporučeni broj dolazaka i mogućnost kombinovanja više procedura u okviru terapijskog dana, pozovite nas pre dolaska.
+
 ## Kada elektroterapija nije preporučljiva | warn
+
+Električna stimulacija nije namenjena svakom pacijentu i svakoj regiji tela. Bezbednost ima prednost nad samom procedurom.
 
 Posebna procena potrebna je kod osoba koje imaju pejsmejker, implantabilni defibrilator ili drugi elektronski medicinski implant, kod trudnoće, epilepsije, problema sa integritetom kože i određenih drugih zdravstvenih stanja.
 

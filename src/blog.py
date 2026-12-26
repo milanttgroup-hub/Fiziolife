@@ -6,7 +6,7 @@ Telo: ## i ### naslovi, liste, tabele, **podebljano**, [tekst](adresa-na-sajtu i
 import html, math, pathlib, re
 from content import B
 from slike import ALT
-from stranice import SL
+from stranice import SL, crumb_ld, crumb_nav
 DIR = pathlib.Path(__file__).resolve().parent / "blog"
 PUB = "2026-12-26"
 # redosled na stranici Saveti
@@ -82,7 +82,7 @@ class Post:
         d = self.d
         toc = "".join(f'<li><a href="#d{i}">{t(h)}</a></li>' for i, (h, _) in enumerate(d["body"], 1)) + '<li><a href="#pitanja">Pitanja i odgovori</a></li>'
         return f'''<article>
-<header class="sh bl"><div><nav class="cr" aria-label="Putanja"><ol><li><a href="{self.home}">{self.L["home"]}</a></li><li><a {self.u("saveti")}>Saveti</a></li><li aria-current="page">{t(d["name"])}</li></ol></nav>
+<header class="sh bl"><div>{crumb_nav("sr", self.home, self.L["home"], [("Saveti", self.u("saveti")), (t(d["name"]), None)])}
 <h1>{t(d["h1"])}</h1><p class="lead" id="lead">{t(d["lead"])}</p><p class="meta"><time datetime="{self.date}">{self.day}</time><span>{d["min"]} min čitanja</span></p></div>{self.pic(d["hero"], "(max-width:900px) 100vw, 50vw", False)}</header>
 <div class="art band"><nav class="toc" aria-labelledby="toc"><h2 id="toc">U ovom tekstu</h2><ol>{toc}</ol></nav>
 <div class="prose"><aside class="kp" aria-labelledby="kp"><h2 id="kp">Ukratko</h2><ul class="dots-l">{"".join(f"<li>{t(x)}</li>" for x in d["points"])}</ul></aside>
@@ -105,7 +105,7 @@ class Post:
             {"@type": ["WebPage", "FAQPage"], "@id": url + "#webpage", "url": url, "name": d["title"], "description": d["desc"], "inLanguage": self.L["lang"], "datePublished": PUB, "dateModified": date,
              "isPartOf": {"@id": B + "#website"}, "publisher": org, "author": person, "breadcrumb": {"@id": url + "#putanja"}, "primaryImageOfPage": im, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "#lead"]},
              "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(x)}} for q, x in d["faq"]]},
-            {"@type": "BreadcrumbList", "@id": url + "#putanja", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": x} for i, (n, x) in enumerate([(self.L["home"], B), ("Saveti", B + "saveti/"), (d["name"], url)], 1)]},
+            crumb_ld(url, [(self.L["home"], B), ("Saveti", B + "saveti/"), (d["name"], url)]),
             {"@type": ["MedicalBusiness", "Physiotherapy"], "@id": B + "#ambulanta", "name": "Fiziolife", "url": B, "telephone": "+381611500534", "image": B + "assets/img/og.jpg", "logo": B + "assets/img/icon-512.png",
              "address": {"@type": "PostalAddress", "streetAddress": "Bulevar Nemanjića 85a, TPC Zona II, lokal 10", "addressLocality": "Niš", "postalCode": "18000", "addressCountry": "RS"}},
             {"@type": "Person", "@id": B + "#aleksandar-jovanovic", "name": "Aleksandar Jovanović", "jobTitle": self.L["ab_role"].split(",")[0], "url": B + "#o-nama", "worksFor": org},

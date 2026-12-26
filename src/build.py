@@ -37,9 +37,9 @@ def scurve():
 
 CUR = ' aria-current="page"'
 
-def legal_main(d, L, k, privacy):
+def legal_main(d, L, k, privacy, crumbs):
     fill = lambda t: e(t, quote=False).replace("{mail}", f'<a href="mailto:{MAIL}">{MAIL}</a>').replace("{tel}", f'<a href="{TEL}">{TELT[k]}</a>').replace("{privacy}", privacy)
-    out = f'<article class="band legal"><h1>{d["name"]}</h1><p class="lead">{d["lead"]}</p><p class="date">{L["updated"]}</p>'
+    out = f'<article class="band legal">{crumbs}<h1>{d["name"]}</h1><p class="lead">{d["lead"]}</p><p class="date">{L["updated"]}</p>'
     for h, ps in d["body"]:
         out += f"<section><h2>{h}</h2>"
         items = [p[2:] for p in ps if p.startswith("- ")]
@@ -153,7 +153,9 @@ def page(L, k, D=None):
     legal = lambda d: root + ("en/" if k == "en" else "") + d[k]["slug"] + "/" + IDX
     url = B + path
     title, desc = (D[k]["title"], D[k]["desc"]) if D else (L["title"], L["desc"])
-    ld = schema(L, k, B) if not D else "" if pod else json.dumps({"@context": "https://schema.org", "@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc, "inLanguage": L["lang"], "dateModified": DATE, "isPartOf": {"@id": B + "#website"}, "publisher": {"@id": B + "#ambulanta"}}, ensure_ascii=False)
+    ld = schema(L, k, B) if not D else "" if pod else json.dumps({"@context": "https://schema.org", "@graph": [
+        {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc, "inLanguage": L["lang"], "dateModified": DATE, "isPartOf": {"@id": B + "#website"}, "publisher": {"@id": B + "#ambulanta"}, "breadcrumb": {"@id": url + "#putanja"}},
+        stranice.crumb_ld(url, [(L["home"], B + ("en/" if k == "en" else "")), (D[k]["name"], url)])]}, ensure_ascii=False)
     u = lambda s, h="": f'href="{root}{"en/" if k == "en" else ""}{PODSTR[s][k]["slug"]}/{IDX}{h}"' + (CUR if pod and s == D["id"] else "")
     name = lambda s: SERV[s][i]
     css = re.sub(r"\bASSETS\b", a, (SRC / "style.css").read_text())
@@ -222,7 +224,7 @@ def page(L, k, D=None):
         if D["id"] == "saveti" and k == "sr": g[0]["hasPart"] = [{"@type": "BlogPosting", "@id": f"{B}{s}/#tekst", "headline": x["sr"]["h1"], "url": f"{B}{s}/"} for s, x in BLOG.items()]
         ld = json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False).replace("</", "<\\/")
     elif D:
-        main = legal_main(D[k], L, k, f'<a href="{legal(PRIVACY)}">{PRIVACY[k]["name"]}</a>')
+        main = legal_main(D[k], L, k, f'<a href="{legal(PRIVACY)}">{PRIVACY[k]["name"]}</a>', stranice.crumb_nav(k, homeurl, L["home"], [(D[k]["name"], None)]))
     else:
         main = f'''<section class="hero" aria-labelledby="h1">
 <div class="pic"><picture><source media="(max-width:600px)" srcset="{a}/img/hero-m-640.webp 640w, {a}/img/hero-m-900.webp 900w" sizes="440px" width="640" height="865">

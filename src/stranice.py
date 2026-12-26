@@ -53,6 +53,8 @@ def load():
         slug = key.replace("__", "/")
         out[slug] = {"id": slug, **{k: parse(DIR / f"{key}.{k}.md", slug, k) for k in ("sr", "en")}}
         a, b = ([(y, bool(i)) for _, y, i, _ in out[slug][k]["body"]] for k in ("sr", "en"))
+        if ("faq", False) not in b:  # pitanja dodata samo na srpskom, engleski se prevodi na kraju
+            a = [x for x in a if x != ("faq", False)]
         assert a == b, f"{slug}: srpska i engleska verzija nemaju isti raspored"
     order = ["manuelna-terapija", *MENU_MANUAL, "fizikalna-terapija", *MENU_PHYSICAL]
     return {s: out[s] for s in order + sorted(set(out) - set(order))}
@@ -77,6 +79,15 @@ def subs(body):
 
 def faq(d):
     return [q for _, lay, _, b in d["body"] if lay == "faq" for q in subs(b)]
+
+def crumb_nav(k, home, home_name, items):
+    """Putanja iznad naslova; items = [(naziv, href atribut ili None za trenutnu stranicu)]"""
+    li = "".join(f"<li><a {h}>{n}</a></li>" if h else f'<li aria-current="page">{n}</li>' for n, h in items)
+    return f'<nav class="cr" aria-label="{UI[k]["crumbs"]}"><ol><li><a href="{home}">{home_name}</a></li>{li}</ol></nav>'
+
+def crumb_ld(url, items):
+    """BreadcrumbList; items = [(naziv, puna adresa)] od naslovne do trenutne stranice"""
+    return {"@type": "BreadcrumbList", "@id": url + "#putanja", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": x} for i, (n, x) in enumerate(items, 1)]}
 
 class Page:
     """c: L, k, a (put do assets), u(slug) → href, name(slug), idx, film, reviews, icon, D, P (sve stranice)"""
@@ -208,8 +219,7 @@ class Page:
 
     def main(self, home, tel, call, route):
         d, T = self.d, self.T
-        cr = f'<nav class="cr" aria-label="{T["crumbs"]}"><ol><li><a href="{home}">{self.L["home"]}</a></li>' + "".join(
-            f'<li><a {self.u(s)}>{t(n)}</a></li>' if s != self.D["id"] else f'<li aria-current="page">{t(n)}</li>' for s, n in self.crumbs()) + "</ol></nav>"
+        cr = crumb_nav(self.k, home, self.L["home"], [(t(n), self.u(s) if s != self.D["id"] else None) for s, n in self.crumbs()])
         im = self.pic(d["hero"], "(max-width:900px) 100vw, 50vw", False) if "hero" in d else ""
         out = (f'<section class="sh{"" if im else " no"}"><div>{cr}<h1>{t(d["h1"])}</h1><p class="lead" id="lead">{t(d["lead"])}</p>'
                f'<div class="cta"><a class="btn go" href="{tel}">{self.icon("tel")}{call}</a><a class="btn" href="#kontakt">{self.icon("pin")}{route}</a></div></div>{im}</section>\n')
@@ -236,8 +246,7 @@ class Page:
                 "isPartOf": {"@id": B + "#website"}, "publisher": org, "author": {"@id": B + "#aleksandar-jovanovic"}, "breadcrumb": {"@id": url + "#putanja"}, "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "#lead"]}}
         if qa: page["mainEntity"] = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in qa]
         g = [page,
-             {"@type": "BreadcrumbList", "@id": url + "#putanja", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": x} for i, (n, x) in enumerate(
-                 [(self.L["home"], B + ("en/" if self.k == "en" else ""))] + [(n, full(x)) for x, n in self.crumbs()], 1)]},
+             crumb_ld(url, [(self.L["home"], B + ("en/" if self.k == "en" else ""))] + [(n, full(x)) for x, n in self.crumbs()]),
              {"@type": ["MedicalBusiness", "Physiotherapy"], "@id": B + "#ambulanta", "name": "Fiziolife", "url": B, "telephone": "+381611500534", "image": B + "assets/img/og.jpg",
               "address": {"@type": "PostalAddress", "streetAddress": "Bulevar Nemanjića 85a, TPC Zona II, lokal 10", "addressLocality": "Niš", "postalCode": "18000", "addressCountry": "RS"}}]
         g.append({"@type": "Person", "@id": B + "#aleksandar-jovanovic", "name": "Aleksandar Jovanović", "jobTitle": self.L["ab_role"].split(",")[0], "url": B + ("en/" if self.k == "en" else "") + "#o-nama", "worksFor": org})

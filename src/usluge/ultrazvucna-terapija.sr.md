@@ -1,11 +1,13 @@
 title: Ultrazvučna terapija i masaža - zakazivanje i cena - Fiziolife
-desc: Poboljšava cirkulaciju, relaksira tkivo i ubrzava metabolizam. U terapiji nervnog i koštano-mišićnog sistema. Zakažite ultrazvučnu terapiju u ambulanti Fiziolife!
+desc: Poboljšava cirkulaciju, relaksira tkivo i ubrzava metabolizam. U terapiji nervnog i koštano-mišićnog sistema. Zakažite ultrazvučnu terapiju u Fiziolife-u!
 h1: Ultrazvučna terapija u Nišu
 lead: Zvučni talasi visoke frekvencije deluju dubinski na tkivo kod bola, povreda i problema sa tetivama.
 hero: uz-1
 facts: Cena | 500 din. ;; Osećaj | blaga toplota ;; Priprema | nije potrebna
 
 ## Kako deluje ultrazvučna terapija? | split | uz-2
+
+Ultrazvučna terapija je jedna od često korišćenih procedura u fizikalnoj terapiji, naročito kod bolnih stanja, povreda mekih tkiva, problema sa tetivama, mišićima, ligamentima i zglobovima. Cilj nije samo trenutno olakšanje, već i podrška prirodnim procesima regeneracije i poboljšanje funkcije regije koja je bolna, ukočena ili povređena.
 
 Ultrazvučna terapija ima mehaničko i toplotno dejstvo. Mehaničko dejstvo nastaje usled mikrovibracija koje se prenose kroz tkivo, dok toplotno dejstvo doprinosi boljoj lokalnoj cirkulaciji, opuštanju tkiva i smanjenju ukočenosti. Zbog toga se ultrazvuk često koristi kod hroničnih bolnih stanja, povreda i promena u mišićno-koštanom sistemu.
 
@@ -21,9 +23,11 @@ Ultrazvuk može doprineti i ubrzanju metabolizma u tkivu. To znači da se proces
 
 Ultrazvučna terapija se koristi kod brojnih patologija nervnog i koštano-mišićnog sistema. Najčešće se primenjuje kod povreda mekih tkiva, kao što su distorzije, distenzije, kontrakture i rupture. Može biti korisna i kod neuralgija, kauzalgija, entezopatija i hroničnih bolnih stanja tetiva i pripoja tetiva za kost.
 
-Posebno se često primenjuje kod tegoba kao što su teniski lakat, golferski lakat, skakačko koleno, bol u ramenu, bol u kuku, bol u kolenu i problemi sa Ahilovom tetivom. Kod ovih stanja cilj terapije je smanjenje bola, poboljšanje lokalne cirkulacije, smanjenje napetosti i podrška oporavku tkiva koje je preopterećeno ili upalno izmenjeno.
+Posebno se često primenjuje kod tegoba kao što su teniski lakat, golferski lakat, skakačko koleno, bol u ramenu, bol u kuku, bol u kolenu i problemi sa Ahilovom tetivom. Kod ovih stanja cilj terapije je smanjenje bola, poboljšanje lokalne cirkulacije, smanjenje napetosti i podrška oporavku tkiva koje je preopterećeno ili upalno izmenjeno. U ovu grupu spadaju i česte sportske i radne tegobe.
 
 ## Visoke, srednje i niske doze ultrazvuka | cards
+
+Doza se bira u zavisnosti od stanja pacijenta, tipa problema, dubine tkiva koje se tretira i terapijskog cilja. Zato je važno da proceduru sprovodi stručno lice koje zna kada se koriste niske, srednje ili visoke doze.
 
 ### Niske doze
 
@@ -47,7 +51,7 @@ Kod hroničnih bolova, naročito kada postoje zadebljanja, napetost, smanjena el
 
 Ne preporučuje se kod tromboflebitisa, loših krvnih sudova, akutnih zapaljenja, akutnih infekcija i malignih oboljenja.
 
-Pre početka recite terapeutu ako imate ozbiljnije vaskularno oboljenje, aktivnu infekciju, sumnju na zapaljenski proces ili malignu bolest.
+Pre početka recite terapeutu ako imate ozbiljnije vaskularno oboljenje, aktivnu infekciju, sumnju na zapaljenski proces ili malignu bolest. Bezbednost pacijenta uvek je prioritet, a terapija se planira tek kada postoji jasna indikacija.
 
 ## Kako izgleda tretman | wide | uz-4
 
