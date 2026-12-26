@@ -6,13 +6,13 @@ lead: A complementary method for a break from everyday stress. The session is qu
 hero: mir-2
 facts: Price | 2,000 RSD ;; Session | no massage or devices ;; Booking | by phone
 
-## What is Reiki | split | mir-1
+## What is a Reiki session? | split | mir-1
 
 Reiki is a complementary method most often used to support relaxation and reduce the feeling of tension. You usually lie still in a comfortable position while the practitioner places their hands on certain parts of the body or holds them just above.
 
 The Japanese name is translated as “Rei”, universal or life, and “Ki”, energy.
 
-According to the tradition of this method, life energy is directed by laying the palms on a part of the body. We all know that gesture without thinking: a hand goes to the place that hurts, whether it is the head, a tooth or the stomach.
+According to the tradition of this method, life energy is directed by laying the palms on a part of the body. We all know that gesture without thinking: a hand goes to the place that hurts, whether it is the head, a tooth or the stomach. For many people the first contact with the method therefore feels quite familiar, and they describe a feeling of contentment, peace and safety.
 
 Reiki is used alongside other methods and does not replace an examination, a diagnosis or treatment prescribed by a doctor.
 
@@ -24,7 +24,7 @@ People most often come because they need peace and rest:
 - Trouble relaxing before sleep
 - Wanting a break in a demanding period
 
-## What a session looks like | text
+## What does a Reiki anti-stress session look like? | text
 
 The session takes place in quiet, pleasant surroundings. You stay dressed and lie down comfortably. The practitioner places their hands on or just above certain areas of the body.
 
@@ -38,17 +38,19 @@ Reiki is non-invasive and uses no medicines, needles or physical manipulation of
 
 With acute or serious symptoms, see a doctor or another suitable health professional first.
 
-## Frequently asked questions | faq
+## Reiki in Niš: frequently asked questions | faq
+
+Reiki can be combined with other skills and healing methods, and with techniques for personal growth.
 
 ### Is Reiki legally recognised in Serbia?
 
 Yes. In the Republic of Serbia, Reiki is officially classed among the methods of complementary medicine, that is, methods for preserving and improving health.
 
-Current regulations set out who may practise Reiki professionally within healthcare and under what conditions.
+Current regulations set out who may practise Reiki professionally within healthcare and under what conditions. That means Reiki in Serbia is not only an informal alternative practice, but a method whose use in the health system is regulated.
 
 ### Can Reiki help with stress and tension?
 
-Reiki is often used precisely for relaxation and to reduce the subjective feeling of stress.
+Reiki is often used precisely for relaxation and to reduce the subjective feeling of stress. During a session many people describe deep rest, warmth, calm or sleepiness.
 
 Reactions are individual, so it should not be presented as a guaranteed treatment for a health problem, but as a complementary anti-stress method that can be part of wider care for your wellbeing.
 
@@ -80,4 +82,4 @@ Reiki does not replace physical therapy, medical diagnosis or prescribed treatme
 
 No. You do not need to belong to any spiritual or religious system, or accept a particular explanation of how it works.
 
-You can simply see it as time set aside for quiet and rest from everyday stress.
+You can simply see it as time set aside for quiet and rest from everyday stress, while your experience of the session remains your own.

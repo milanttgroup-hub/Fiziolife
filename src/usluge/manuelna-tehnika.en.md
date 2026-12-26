@@ -12,7 +12,7 @@ In physical medicine, manual therapy means the use of specific hands-on techniqu
 
 The aim is to reduce pain, increase range of motion, make movement easier and calm inflammatory changes in soft structures. Treatment relaxes the tissue and improves its blood supply and nourishment, and with that the function of the treated area.
 
-Manual therapy can also be defined as a system of passive manual techniques that restore disturbed joint function, primarily in the spine but also in peripheral joints. Diagnostic assessment before manipulation is essential. Disturbed function here means what is called a functional joint blockage.
+Manual therapy can also be defined as a system of passive manual techniques that restore disturbed joint function, primarily in the spine but also in peripheral joints. Diagnostic assessment before manipulation is essential. Disturbed function here means what is called a functional joint blockage (the subluxation theory, the theory of degenerative changes, the theory of a trapped meniscoid, the neuroreflex theory).
 
 ## Chiropractic | split | kiro-3
 
@@ -32,6 +32,8 @@ For acute and chronic pain in the spine and joints, and for sports injuries.
 
 ## Part of a wider treatment plan | wide | kiro-4
 
+A joint study by chiropractors in the USA defined manual therapies as “procedures in which joints and/or soft tissue are treated by hand, through direct contact with the body”.
+
 Manual therapy can be one part of a multimodal approach to the musculoskeletal system and is combined with exercise therapy and proprioceptive techniques.
 
 It matters in treating functional and degenerative disorders of the locomotor system, but it should always be seen within the wider treatment plan.
@@ -40,7 +42,7 @@ It matters in treating functional and degenerative disorders of the locomotor sy
 
 The most common contraindications are acute inflammatory processes, malignant conditions, extensive degenerative changes, vertebrobasilar insufficiency, hypermobility and certain psychological conditions.
 
-## Frequently asked questions | faq
+## Manual technique: frequently asked questions | faq
 
 ### What is manual technique and how does it work?
 
@@ -68,4 +70,4 @@ Yes. It can be combined with exercise therapy, massage, electrotherapy, laser, u
 
 ### When is manual therapy not recommended?
 
-Special care is needed with fresh injuries and fractures, acute inflammation, certain neurological and vascular problems, severe osteoporosis and other conditions where a technique could be a risk. That is why an assessment comes first and, for some conditions, a consultation with a doctor.
+Manual techniques do not suit every health condition. Special care is needed with fresh injuries and fractures, acute inflammation, certain neurological and vascular problems, severe osteoporosis and other conditions where a technique could be a risk. That is why an assessment comes first and, for some conditions, a consultation with a doctor.

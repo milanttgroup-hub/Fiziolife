@@ -1,7 +1,21 @@
-# Bezbednosna zaglavlja i keš (LiteSpeed / Apache).
-# Važi za statičnu naslovnu. Na WordPress instalaciji CSP ne treba uključivati globalno, jer bi zaključao admin panel.
+# Fiziolife, statičan sajt (LiteSpeed / Apache). Zamenjuje WordPress .htaccess, ne ide uz njega.
 Options -Indexes
-# Arhive starog sajta vode na najbližu stranicu
+DirectoryIndex index.html
+# Jedna adresa: https i bez www
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteRule ^ https://fiziolife.com%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://fiziolife.com%{REQUEST_URI} [R=301,L]
+</IfModule>
+# Stare adrese vode na najbližu stranicu
+RedirectMatch 301 "^/index\.php$" "/"
+RedirectMatch 301 "^/sitemap_index\.xml$" "/sitemap.xml"
+RedirectMatch 301 "^/elektro-akupuntura(/.*)?$" "/elektro-akupunktura/"
+RedirectMatch 301 "^/laserska-terapija(/.*)?$" "/lasero-terapija/"
 RedirectMatch 301 "^/category/zeludac(/.*)?$" "/namestanje-zeluca-hijatalna-hernija/"
 RedirectMatch 301 "^/category(/.*)?$" "/saveti/"
 RedirectMatch 301 "^/author(/.*)?$" "/"

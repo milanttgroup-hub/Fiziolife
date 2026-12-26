@@ -8,7 +8,7 @@ facts: Exercise session | 3,000 RSD ;; Corrective gymnastics | 1,000 RSD ;; Book
 
 ## Movement as therapy | split | kinezi-2
 
-Kinesitherapy takes its name from the Greek words kinein, to move, and kinesis, movement. It is the area of physical therapy that uses movement for treatment, with the aim of restoring the best possible function of parts of the body and the body as a whole.
+The name comes from the Greek words kinein, to move, and kinesis, movement. As part of physical therapy, it is one of the most important aspects of medical rehabilitation. Exercise therapy, or kinesitherapy, is the area of physical therapy that uses movement for treatment, with the aim of restoring the best possible function of parts of the body and the body as a whole.
 
 It works with systematic movements of individual parts or the whole body, in the form of exercises. They preserve, restore, develop or replace functions of the locomotor system and of the organs and systems connected with it.
 
@@ -22,7 +22,7 @@ You perform the movement with the therapist’s help.
 
 ### Active unassisted
 
-You perform the movement on your own.
+You perform the movement on your own, without help.
 
 ### Active with resistance
 
@@ -60,3 +60,33 @@ This is a set of exercises measured by intensity, type and duration. It is used 
 ## Where it is used | text
 
 Exercise therapy is used in almost all medical specialties, for many conditions and also preventively. There are practically no absolute contraindications, and relative ones are few. Still, before you start, tell the therapist about all illnesses, injuries and operations you have had.
+
+## Questions about exercise therapy | faq
+
+### Who is exercise therapy for?
+
+For children and adults: for neck and back pain, osteoarthritis, scoliosis, kyphosis and flat feet, for osteoporosis, and during recovery after fractures, operations and sports injuries. The exercises are chosen according to age, condition and goal.
+
+### Who is exercise therapy not for, or at least not yet?
+
+Exercise is postponed with fever and acute infection, a fresh and unstable fracture and suspected deep vein thrombosis. It is also not started with unstable angina, uncontrolled high blood pressure, severe heart rhythm disorders or worsening heart failure until a doctor judges that exercise is safe.
+
+### When should I stop exercising?
+
+Stop at once if you feel chest pain, severe breathlessness, dizziness or faintness, and call for help if the symptoms do not pass. If a sharp pain appears in a joint or the spine, stop and tell the therapist.
+
+### Are the exercises allowed to hurt?
+
+Mild tightness and tired muscles are expected. A sharp pain, or a pain that gets stronger and lasts into the next day, is a sign that the exercise needs to be adjusted.
+
+### Can I exercise on my own at home?
+
+Yes, once you have learned to do the exercises correctly. The therapist therefore first shows you the exercises and corrects mistakes, and then you agree on what to do at home. Regularity matters more than difficulty.
+
+### Is exercise therapy good for children too?
+
+Yes. Corrective gymnastics is used for children with poor posture, scoliosis, kyphosis or flat feet, and also preventively. A child with a suspected spinal deformity should also be examined by a doctor.
+
+### How much does exercise therapy cost?
+
+An exercise session costs 3,000 RSD, and corrective gymnastics 1,000 RSD.
