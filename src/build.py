@@ -168,7 +168,7 @@ def page(L, k, D=None):
 <link rel="alternate" hreflang="en" href="{B}{lk["en"]}">
 <link rel="alternate" hreflang="x-default" href="{B}{lk["sr"]}">
 <link rel="alternate" type="text/markdown" href="{B}llms.txt" title="llms.txt">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#2b3264">
 <meta name="format-detection" content="telephone=no">
 <meta name="google-site-verification" content="O4I8d0T19sATdaxuiCnF0kz3GAsDggsNEHRmAQmNbak">
 <meta property="og:type" content="website">
@@ -276,7 +276,7 @@ def page(L, k, D=None):
 <main id="main" tabindex="-1">
 
 {main}</main>
-{loc}<footer><img class="brand" src="{a}/img/logo.svg" width="236" height="70" alt="Fiziolife, život, alternativa uvek i zauvek" loading="lazy"><div class="fg">
+{loc}<footer><img class="brand" src="{a}/img/logo-light.svg" width="236" height="70" alt="Fiziolife, život, alternativa uvek i zauvek" loading="lazy"><div class="fg">
 <div><p>{L["f_about"]}</p><p><a href="{TEL}">{tel}</a><br><a href="mailto:{MAIL}">{MAIL}</a></p><p class="links"><a href="{FB}" rel="noopener">Facebook</a><a href="{IG}" rel="noopener">Instagram</a><a href="{MAPS}" rel="noopener">Google</a></p></div>
 <nav aria-labelledby="f1"><h2 id="f1">{L["m1"]}</h2><ul>{sub("", MENU_MANUAL)}</ul></nav>
 <nav aria-labelledby="f2"><h2 id="f2">{L["m2"]}</h2><ul>{sub("", MENU_PHYSICAL)}</ul></nav>
@@ -350,7 +350,7 @@ for L, k, D in PAGES:
     f = slug + "index.html"
     t, css = page(L, k, D)
     if PREVIEW:
-        t = t.replace("</title>", '</title>\n<meta name="claude:search" content="Homepage of a rehabilitation and chiropractic clinic, in Serbian and English. Visitors read about therapies, prices, the therapist, first visits and frequent questions, watch a short film and find the phone number and address. White and minimal, with thin grey lines and small indigo and green accents.">', 1)
+        t = t.replace("</title>", '</title>\n<meta name="claude:search" content="Homepage of a rehabilitation and chiropractic clinic, in Serbian and English. Visitors read about therapies, prices, the therapist, first visits and frequent questions, watch a short film and find the phone number and address. White and minimal, with thin grey lines a navy footer and indigo and green accents.">', 1)
     (OUT / f).parent.mkdir(parents=True, exist_ok=True)
     (OUT / f).write_text(t)
     hashes.append("'sha256-" + base64.b64encode(hashlib.sha256(css.encode()).digest()).decode() + "'")
