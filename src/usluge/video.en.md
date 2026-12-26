@@ -5,14 +5,8 @@ name: Videos
 h1: Videos
 lead: See what it is like at our clinic before you come.
 
+## This page is being prepared | text
+
+Videos of individual treatments are coming soon. Until then, watch our clinic film, and for any question about treatments call +381 61 1500 534.
+
 ## Meet us in two minutes | film
-
-## Videos on YouTube | videos
-
-These videos are in Serbian. Each one loads from YouTube only when you play it.
-
-- BoqIEFfaYC8
-- GWwcaHRbzjU
-- x_BppH17jvw
-- VIg1InwFZ1g
-- 9ie0vvdGoWM

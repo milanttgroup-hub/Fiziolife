@@ -4,14 +4,8 @@ name: Video
 h1: Video
 lead: Pogledajte kako izgleda kod nas pre nego što dođete.
 
+## Stranica je u izradi | text
+
+Snimci pojedinačnih terapija uskoro stižu na ovu stranicu. Do tada pogledajte film o ambulanti, a za sva pitanja o tretmanima pozovite 061 1500 534.
+
 ## Upoznajte nas za dva minuta | film
-
-## Snimci sa YouTube-a | videos
-
-Snimak se učitava sa YouTube-a tek kada ga pustite.
-
-- BoqIEFfaYC8
-- GWwcaHRbzjU
-- x_BppH17jvw
-- VIg1InwFZ1g
-- 9ie0vvdGoWM

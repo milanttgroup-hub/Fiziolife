@@ -23,7 +23,7 @@ UI = {
 }
 REL = {
     "manuelna-tehnika": ["dekompresija-kicme", "masaza", "kinezi-terapija"], "kinesio-taping": ["kinezi-terapija", "manuelna-tehnika", "ultrazvucna-terapija"],
-    "reiki-tretman-antistres": ["masaza", "limfna-drenaza", "manuelna-tehnika"], "elektro-akupunktura": ["elektro-terapija", "manuelna-tehnika", "masaza"],
+    "reiki-tretman-antistres": ["masaza", "limfna-drenaza", "halo-terapija-slana-soba"], "elektro-akupunktura": ["elektro-terapija", "manuelna-tehnika", "masaza"],
     "kinezi-terapija": ["manuelna-tehnika", "kinesio-taping", "elektro-terapija"], "masaza": ["limfna-drenaza", "manuelna-tehnika", "reiki-tretman-antistres"],
     "limfna-drenaza": ["masaza", "kinesio-taping", "tecar-terapija"], "namestanje-zeluca-hijatalna-hernija": ["manuelna-tehnika", "masaza", "reiki-tretman-antistres"],
     "shockwave-terapija": ["lasero-terapija", "magnetna-terapija", "kinezi-terapija"], "elektro-terapija": ["elektro-akupunktura", "ultrazvucna-terapija", "kinezi-terapija"],
@@ -231,7 +231,7 @@ class Page:
         if s in REL:
             i = 1 if self.k == "sr" else 2
             out += self.sec("rl", T["rel"], f'<div class="intro">[H]<p class="lead">{T["rel_p"]}</p></div><ul>' + "".join(
-                f'<li><a {self.u(r)}>{self.pic(self.P[r][self.k]["hero"], "(max-width:600px) 92vw, 400px")}<h3>{SERV[r][i]}</h3></a></li>' for r in REL[s]) + "</ul>")
+                f'<li><a {self.u(r)}>{self.pic(self.P[r][self.k]["hero"], "(max-width:600px) 92vw, 400px")}<h3>{SERV[r][i] if r in SERV else t(self.P[r][self.k]["name"])}</h3></a></li>' for r in REL[s]) + "</ul>")
         if s in REL or s in HUBS or s == "tehnike-lecenja":
             out += self.sec("wh", T["who"], f'{self.pic("aleksandar-kicma", "(max-width:900px) 92vw, 380px")}<div>[H]<p class="lead">{T["who_p"]}</p><p class="links"><a href="{home}#o-nama">{T["who_a"]}</a></p></div>')
         return out

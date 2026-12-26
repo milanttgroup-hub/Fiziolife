@@ -92,7 +92,7 @@ SR = dict(
     safe_h="Bezbednost pre svega",
     safe_p="Kod jačih bolova, neuroloških simptoma, hroničnih stanja i ranijih povreda, pre tretmana preporučujemo pregled specijaliste fizijatra i uvid u snimke.",
     vid_h="Upoznajte nas za dva minuta", vid_p="Aleksandar predstavlja ambulantu, tim i terapije kojima se bavimo.",
-    vid_play="Pusti video, 2 minuta i 24 sekunde", vid_more="Još snimaka sa tretmana", vid_tr="Transkript videa",
+    vid_play="Pusti video, 2 minuta i 24 sekunde", vid_tr="Transkript videa",
     vid_text="Dobrodošli u Fiziolife. Ja sam Aleksandar, viši fizioterapeut, vlasnik ambulante za rehabilitaciju Fiziolife, mesto gde se klasična medicina i tradicionalna medicina spajaju. Imam 20 godina iskustva bavljenja fizikalnom medicinom, rehabilitacijom, kao i tradicionalnom medicinom. Na polju fizikalne medicine bavimo se elektroterapijom, magnetoterapijom, laseroterapijom, ultrazvučnom terapijom, kao i najsavremenijim metodama TECAR terapije, dekompresije kičme i shockwave terapije. Na polju tradicionalne medicine bavimo se kiropraktikom, elektroakupunkturom i posebnom metodom visceralne manipulacije. Nalazimo se na lokaciji Bulevar Nemanjića 85A, Zona 2, lokal 10. Za slobodne termine zakažite na 061 15 00 534.",
     eq_h="Prostor i oprema", eq_p="Ovo su fotografije iz naše ambulante i uređaji sa kojima zaista radimo.",
     eq=[
@@ -186,7 +186,7 @@ EN = dict(
     safe_h="Safety first",
     safe_p="With severe pain, neurological symptoms, chronic conditions or earlier injuries, we recommend a physiatrist’s examination and a review of your scans before treatment.",
     vid_h="Meet us in two minutes", vid_p="Aleksandar introduces the clinic, the team and our therapies. In Serbian, with English subtitles.",
-    vid_play="Play video, 2 minutes 24 seconds", vid_more="More treatment videos", vid_tr="Video transcript",
+    vid_play="Play video, 2 minutes 24 seconds", vid_tr="Video transcript",
     vid_text="Welcome to Fiziolife. I am Aleksandar, a senior physiotherapist and the owner of the Fiziolife rehabilitation clinic, a place where conventional and traditional medicine come together. I have 20 years of experience in physical medicine, rehabilitation and traditional medicine. In physical medicine we offer electrotherapy, magnetic therapy, laser therapy and ultrasound therapy, as well as the latest methods: TECAR therapy, spinal decompression and shockwave therapy. In traditional medicine we offer chiropractic, electroacupuncture and a special method of visceral manipulation. You will find us at Bulevar Nemanjića 85A, Zona 2, unit 10. To book an appointment, call 061 15 00 534.",
     eq_h="Clinic and equipment", eq_p="These photos were taken in our clinic and show the devices we actually use.",
     eq=[

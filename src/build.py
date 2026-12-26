@@ -202,7 +202,7 @@ def page(L, k, D=None):
 <script src="{a}/main.js" defer></script>
 </head>'''
     film = f'''<section class="band vid" id="video" aria-labelledby="h-vid">
-<div><h2 id="h-vid">{L["vid_h"]}</h2><p class="lead">{L["vid_p"]}</p>{"" if D else f'<p class="links"><a {u("video")}>{L["vid_more"]}</a></p>'}
+<div><h2 id="h-vid">{L["vid_h"]}</h2><p class="lead">{L["vid_p"]}</p>
 <details><summary>{L["vid_tr"]}</summary><p>{L["vid_text"]}</p></details></div>
 <div><button class="play" id="play" type="button" aria-label="{L["vid_play"]}" data-title="{e(L["vid_h"])}" data-src="{a}/fiziolife-video.mp4"{f' data-track="{a}/fiziolife-video.en.vtt"' if k == "en" else ""}>{img(a, "video-cover", 1100, 619, "", "(max-width:1240px) 92vw, 1240px", (640, 1100, 1800))}</button></div>
 </section>
