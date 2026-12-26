@@ -84,7 +84,7 @@ def schema(L, k, base):
          "primaryImageOfPage": {"@type": "ImageObject", "url": B + "assets/img/og.jpg", "width": 1200, "height": 630},
          "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "#lead", "#faq"]},
          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in L["faq"]]},
-        {"@type": "VideoObject", "@id": L["url"] + "#video-snimak", "name": L["vid_h"], "description": L["vid_p"], "thumbnailUrl": B + "assets/img/video-poster-1100.webp",
+        {"@type": "VideoObject", "@id": L["url"] + "#video-snimak", "name": L["vid_h"], "description": L["vid_p"], "thumbnailUrl": B + "assets/img/video-cover-1100.webp",
          "uploadDate": DATE + "T12:00:00+01:00", "duration": "PT2M24S", "contentUrl": B + "assets/fiziolife-video.mp4", "transcript": L["vid_text"], "inLanguage": "sr-Latn-RS", "publisher": {"@id": org}}]
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1).replace("</", "<\\/")
 
@@ -227,18 +227,18 @@ def page(L, k, D=None):
 <section class="band vid" id="video" aria-labelledby="h-vid">
 <div><h2 id="h-vid">{L["vid_h"]}</h2><p class="lead">{L["vid_p"]}</p><p class="links"><a {u("video")}>{L["vid_more"]}</a></p>
 <details><summary>{L["vid_tr"]}</summary><p>{L["vid_text"]}</p></details></div>
-<div><button class="play" id="play" type="button" aria-label="{L["vid_play"]}" data-title="{e(L["vid_h"])}" data-src="{a}/fiziolife-video.mp4"{f' data-track="{a}/fiziolife-video.en.vtt"' if k == "en" else ""}>{img(a, "video-poster", 1100, 619, "", "(max-width:1240px) 92vw, 1240px", (640, 1100, 1800))}</button></div>
+<div><button class="play" id="play" type="button" aria-label="{L["vid_play"]}" data-title="{e(L["vid_h"])}" data-src="{a}/fiziolife-video.mp4"{f' data-track="{a}/fiziolife-video.en.vtt"' if k == "en" else ""}>{img(a, "video-cover", 1100, 619, "", "(max-width:1240px) 92vw, 1240px", (640, 1100, 1800))}</button></div>
 </section>
 
 <section class="band" id="oprema" aria-labelledby="h-eq"><h2 id="h-eq">{L["eq_h"]}</h2><p class="lead">{L["eq_p"]}</p>
 <ul class="eq">{"".join(f'<li><figure>{img(a, n, w, h, c, "(max-width:600px) 92vw, 1240px" if n == "prostor" else "(max-width:600px) 92vw, 620px")}<figcaption>{c}</figcaption></figure></li>' for n, w, h, c in L["eq"])}</ul></section>
 
+<section class="band faq" id="faq" aria-labelledby="h-faq"><div><h2 id="h-faq">{L["faq_h"]}</h2><p class="lead">{L["faq_p"]}</p></div>
+<div>{"".join(f"<details{' open' if n == 0 else ''}><summary><h3>{q}</h3></summary><p>{x}</p></details>" for n, (q, x) in enumerate(L["faq"]))}</div></section>
+
 <section class="band rev" id="iskustva" aria-labelledby="h-rv"><h2 id="h-rv">{L["rv_h"]}</h2><p class="lead">{L["rv_p"]} {L["rv_note"]}</p>
 <ul class="rv">{"".join(f"<li>{STARS.replace('TXT', L['rv_star'])}<blockquote>{q}</blockquote><p><b>{n}</b>, {w}</p></li>" for q, n, w in L["rv"])}</ul>
 <p class="links"><a href="{MAPS}" rel="noopener">{L["rv_g"]}</a><a {u("iskustvo-korisnika")}>{L["rv_all"]}</a></p></section>
-
-<section class="band faq" id="faq" aria-labelledby="h-faq"><div><h2 id="h-faq">{L["faq_h"]}</h2><p class="lead">{L["faq_p"]}</p></div>
-<div>{"".join(f"<details{' open' if n == 0 else ''}><summary><h3>{q}</h3></summary><p>{x}</p></details>" for n, (q, x) in enumerate(L["faq"]))}</div></section>
 '''
         loc = f'''
 

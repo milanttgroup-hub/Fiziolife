@@ -101,8 +101,8 @@ SR = dict(
     rv_h="Iskustva pacijenata", rv_p="Pet recenzija sa našeg Google profila.", rv_star="Ocena 5 od 5",
     rv=[
         ("Izuzetno pozitivno iskustvo sa Fizio Lajfom! Fizioterapeut Aleksandar mi je pomogao sa bolovima u donjem delu leđa elektroakupunkturom i manualnom terapijom. Posle samo nekoliko poseta, bol je značajno smanjen. Profesionalno, prijatno i efikasno – iskrena preporuka!", "Milan Zlatkovic", "Google, 2025."),
-        ("Izuzetno stručni i ljubazni. Uspešno rešena distorzija kuka za nekoliko minuta.", "D. Tasić", "Google, 2026."),
         ("Aleksandar je neverovatan stručnjak, odmah identifikuje i rešava problem, rešio je moj problem sa vratom u samo nekoliko kiropraktičkih poteza.", "Nikola Joncic", "Google, 2023."),
+        ("Izuzetno stručni i ljubazni. Uspešno rešena distorzija kuka za nekoliko minuta.", "D. Tasić", "Google, 2026."),
         ("Sve pohvale, resili su mi problem sa ramenom ekspresno!!", "Tamara Djurisic", "Google, 2026."),
         ("Najbolji Aleksandar,ruke mu se pozlatile. Sve pohvale!!!💪💪💪", "Dragana Zivkovic", "Google, 2026."),
     ],
@@ -191,8 +191,8 @@ EN = dict(
     rv_h="Patient experiences", rv_p="Five reviews from our Google profile, translated from Serbian.", rv_star="Rated 5 out of 5",
     rv=[
         ("An exceptionally positive experience with Fizio Life! Physiotherapist Aleksandar helped me with lower back pain using electroacupuncture and manual therapy. After only a few visits, the pain was significantly reduced. Professional, pleasant and effective – a sincere recommendation!", "Milan Zlatkovic", "Google, 2025"),
-        ("Exceptionally skilled and kind. A hip sprain successfully resolved in a few minutes.", "D. Tasić", "Google, 2026"),
         ("Aleksandar is an incredible expert, he identifies and solves the problem right away. He solved my neck problem in just a few chiropractic moves.", "Nikola Joncic", "Google, 2023"),
+        ("Exceptionally skilled and kind. A hip sprain successfully resolved in a few minutes.", "D. Tasić", "Google, 2026"),
         ("All praise, they solved my shoulder problem in express time!!", "Tamara Djurisic", "Google, 2026"),
         ("Aleksandar is the best, he has golden hands. All praise!!!💪💪💪", "Dragana Zivkovic", "Google, 2026"),
     ],
