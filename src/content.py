@@ -223,5 +223,5 @@ EN = dict(
     f_about="Rehabilitation clinic in Niš: chiropractic, manual and physical therapy for bone and joint pain.",
     f_info="Information", f_tips="Advice (in Serbian)", f_legal="Clinic details",
     disc="The information on this page is general and does not replace an examination, a diagnosis or a doctor’s advice.",
-    rights="All rights reserved.", breadcrumb="Home", langnote="Linked pages are currently in Serbian.",
+    rights="All rights reserved.", breadcrumb="Home", langnote="",
 )

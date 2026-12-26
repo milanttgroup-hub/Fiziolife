@@ -52,7 +52,7 @@ a:hover{text-decoration-color:var(--green);text-decoration-thickness:2px}
 button{font:inherit;color:inherit;cursor:pointer}
 .skip{position:absolute;left:12px;top:-60px;background:#fff;padding:12px 18px;z-index:50}
 .skip:focus{top:12px}
-.band{margin-inline:var(--g);padding-block:clamp(72px,9vw,136px);border-bottom:1px solid var(--line)}
+.band{margin-inline:var(--g);padding-block:var(--pb,clamp(72px,9vw,136px));border-bottom:1px solid var(--line)}
 .lead{font-size:19px;color:var(--soft);max-width:58ch;margin-top:20px}
 .intro{display:grid;grid-template-columns:1fr 1fr;gap:12px 64px;align-items:end;margin-bottom:64px}
 .intro .lead{margin:0}
@@ -252,6 +252,115 @@ footer h2::first-letter,section~footer h2::first-letter{background:linear-gradie
 .legal .date{margin-top:12px;color:var(--soft);font-size:16px}
 .fab{display:none}
 
+/* podstranice */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.sh~*{--pb:clamp(56px,7vw,100px)}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-bottom:1px solid var(--line)}
+.sh>div{padding:44px clamp(32px,5vw,80px) 56px var(--g);display:flex;flex-direction:column;align-items:flex-start}
+.sh>img{width:100%;height:clamp(440px,calc(100vh - 250px),640px);object-fit:cover}
+.sh h1{font-weight:600;font-size:clamp(40px,5vw,72px);line-height:1.04;letter-spacing:-.025em;margin-top:auto;overflow-wrap:break-word}
+.sh h1::first-letter{background:linear-gradient(var(--green),var(--green)) 0 98%/100% 5px no-repeat}
+.sh .lead{margin:22px 0 32px;max-width:44ch}
+.sh .cta{margin-bottom:auto}
+.sh.no{grid-template-columns:1fr}
+.sh.no>div{padding-block:44px clamp(48px,6vw,88px);padding-right:var(--g)}
+.sh.no h1{margin-top:clamp(36px,5vw,72px);font-size:clamp(52px,8vw,112px)}
+.cr{font-size:16px;color:var(--soft);margin-bottom:28px}
+.cr ol{display:flex;flex-wrap:wrap;gap:0 10px}
+.cr li{display:flex;align-items:center;gap:10px}
+.cr li+li::before{content:"";width:6px;height:6px;border:solid #8d929e;border-width:1px 1px 0 0;transform:rotate(45deg)}
+.cr a{display:inline-block;padding:4px 0;text-decoration-color:var(--line)}
+.fx{display:grid;grid-template-columns:repeat(3,1fr);margin-inline:var(--g);border-bottom:1px solid var(--line)}
+.fx div{padding:26px 32px;border-left:1px solid var(--line)}
+.fx div:first-child{padding-left:0;border:0}
+.fx dt{color:var(--soft);font-size:16px}
+.fx dd{color:var(--navy);font-size:clamp(21px,2vw,27px);font-weight:500;line-height:1.25;margin-top:4px}
+.sp h2,.tx h2,.ls h2,.cd h2,.stp h2,.wr h2,.wd h2,.pr h2,.sv h2,.rl h2,.wh h2,.yt h2,.mp h2,.st h2{font-size:clamp(33px,3.7vw,52px);line-height:1.1}
+.sp p,.tx p,.wd p,.ls p,.stp p,.pr p{color:var(--soft)}
+.band p+p,.dots-l+p{margin-top:16px}
+.dots-l{margin:16px 0 0;color:var(--soft)}
+.dots-l li{position:relative;padding:5px 0 5px 24px}
+.dots-l li::before{content:"";position:absolute;left:0;top:16px;width:9px;height:9px;border-radius:50%;background:var(--green)}
+.sp,.stp.im,.pr.im{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.sp>img{width:100%;max-height:560px;object-fit:cover}
+.sp h2{margin-bottom:24px}
+.flip>img{order:-1}
+.tx,.wd,.ls,.pr:not(.im),.stp:not(.im){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(32px,6vw,96px)}
+.tx>div>p:first-child{color:var(--ink);font-size:21px;line-height:1.5}
+.wd{padding-top:0}
+.wd>img{grid-column:1/-1;width:100vw;max-width:none;margin-left:calc(50% - 50vw);height:clamp(300px,46vw,600px);object-fit:cover;object-position:50% 30%;margin-bottom:32px}
+.band:has(+.wd){border-bottom:0}
+.ls ul{columns:2;column-gap:40px}
+.ls ul:not(.dots-l) li{break-inside:avoid;border-top:1px solid var(--line);padding:12px 0;color:var(--navy);font-weight:500}
+.ls ul+p,.pr table+p{margin-top:24px}
+.ls.im>div>img,.stp.im>div>img,.pr.im>div>img{width:100%;margin-top:32px;max-height:480px;object-fit:cover}
+.qs ul{columns:1}.qs li a{display:block;text-decoration-color:transparent}
+.cd>p{max-width:62ch;margin-top:20px;color:var(--soft)}
+.cd .cols{margin-top:48px}
+.cols.n2{grid-template-columns:repeat(2,1fr)}.cols.n4{grid-template-columns:repeat(4,1fr)}
+.cols.n5{grid-template-columns:repeat(6,1fr)}
+.n5 li{grid-column:span 2}.n5 li:nth-child(n+4){grid-column:span 3;border-top:1px solid var(--line);margin-top:28px}.n5 li:nth-child(4){padding-left:0;border-left:0}
+.stp ol{counter-reset:k}
+.stp li{counter-increment:k;display:grid;grid-template-columns:72px 1fr;border-top:1px solid var(--line);padding:24px 0}
+.stp li::before{content:counter(k);grid-row:1/9;font-size:44px;line-height:1;font-weight:300;color:var(--indigo)}
+.stp li p{margin-top:8px}
+.wr .box{display:grid;grid-template-columns:auto minmax(0,4fr) minmax(0,7fr);gap:20px 32px;border:1.5px solid var(--navy);padding:clamp(24px,3.4vw,48px)}
+.wr h2{font-size:clamp(27px,2.7vw,38px)}
+.wr p,.wr li{color:var(--ink)}
+.wr{border:0;padding-block:clamp(48px,5vw,72px)}
+.band:has(+.wr):not(.wd){border:0;padding-bottom:clamp(32px,4vw,56px)}
+.pr table{width:100%;border-collapse:collapse}
+.pr tr{border-top:1px solid var(--line)}
+.pr th{font-weight:400;text-align:left;padding:13px 16px 13px 0}
+.pr td{text-align:right;white-space:nowrap;color:var(--indigo);font-weight:600}
+.sv ul{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(32px,6vw,96px);margin-top:48px}
+.sv a{display:grid;grid-template-columns:170px 1fr;gap:26px;align-items:center;text-decoration:none;border-top:1px solid var(--line);padding:24px 0;height:100%}
+.sv img{width:100%;aspect-ratio:1;object-fit:cover}
+.sv p{color:var(--soft);font-size:16.500px;line-height:1.45;margin-top:6px}
+.sv b{display:block;color:var(--indigo);font-weight:600;margin-top:8px}
+.sv a:hover h3,.rl a:hover h3{color:var(--indigo);text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:5px;text-decoration-thickness:2px}
+.rl ul{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rl a{text-decoration:none;display:block}
+.rl img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:16px}
+.wh{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.wh img{width:100%;aspect-ratio:1;object-fit:cover}
+.wh .links{margin-top:20px}
+.po h3{font-size:30px;font-weight:500}.po h3+p{margin:14px 0}
+.po h2{color:var(--soft);font-size:22px;letter-spacing:0;font-weight:400;margin-bottom:28px}
+.faq .dots-l{margin:0;padding:0 40px 20px 0}
+/* cenovnik */
+.pl h2{font-size:clamp(33px,3.7vw,52px)}
+.grp{margin-top:56px}
+.grp>div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px clamp(32px,6vw,96px);border-top:1.5px solid var(--navy);padding:26px 0 52px}
+.grp>div:last-child{padding-bottom:0}
+.grp h3{font-size:clamp(25px,2.4vw,33px);font-weight:500}
+.grp h3 a{text-decoration-color:transparent}.grp h3 a:hover{text-decoration-color:var(--green)}
+.grp dl>div{display:flex;align-items:baseline;gap:14px;padding:10px 0}
+.grp dt{font-size:20px}
+.grp dl>div::before{content:"";order:1;flex:1;border-bottom:1px solid var(--line)}
+.grp dd{order:2;font-size:29px;line-height:1.2;color:var(--navy);font-weight:400;white-space:nowrap;font-variant-numeric:tabular-nums}
+.grp dd span{font-size:16px;color:var(--soft)}
+.grp>div:last-child dd{color:var(--indigo);font-size:44px;font-weight:300}
+/* iskustva, snimci, mapa */
+.st ul{display:grid;grid-template-columns:repeat(6,1fr);margin-top:48px;border-top:1px solid var(--line)}
+.st li{grid-column:span 3;padding:36px 44px 36px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:16px}
+.st li:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:16px clamp(32px,6vw,96px)}
+.st li:first-child h3{font-size:34px;font-weight:500}
+.st li:first-child>p{grid-column:2}
+.st li:nth-child(odd):not(:first-child){padding:36px 0 36px 44px;border-left:1px solid var(--line)}
+.st li:last-child,.st li:nth-last-child(2){border-bottom:0}
+.st blockquote{font-size:18px;line-height:1.6;letter-spacing:0;color:var(--ink);margin-bottom:auto}
+.yt>p{color:var(--soft);margin-top:18px}
+.yt ul{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;margin-top:40px}
+.yt li{grid-column:span 2}.yt li:nth-child(-n+2){grid-column:span 3}
+.frame{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);padding:0;background:#f3f5f9;position:relative}
+.yt .frame span{position:absolute;left:22px;bottom:12px;font-size:64px;line-height:1;font-weight:300;color:var(--indigo)}
+.yt button.frame::after{content:"";position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px;border-radius:50%;background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 112 112'%3E%3Cpath d='M47 38l28 18-28 18z' fill='none' stroke='%238bc53f' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E")}
+button.frame:hover{border-color:var(--indigo)}
+.mp .frame{aspect-ratio:auto;height:420px;margin-top:40px}
+.mp button.frame{display:grid;place-content:center;justify-items:center;gap:8px}
+.mp b{font-size:22px;font-weight:600;color:var(--navy)}.mp small{font-size:16px;color:var(--soft);padding:0 20px}
+
 @media(max-width:1180px){
  .hero h1{font-size:min(4.1vw,10.4vh)}
  .burger{display:block}
@@ -294,6 +403,20 @@ footer h2::first-letter,section~footer h2::first-letter{background:linear-gradie
  .about>img{max-width:460px}
  .mate{gap:24px}.mate>div{order:1}
  footer{padding-bottom:104px}
+ .sh,.sp,.stp.im,.pr.im,.tx,.wd,.ls,.pr:not(.im),.stp:not(.im),.wh,.grp>div,.st li:first-child{grid-template-columns:minmax(0,1fr)}
+ .sh>div,.sh.no>div{padding:24px 20px 36px}
+ .sh .cta{justify-content:flex-start}
+ .sh>img{height:auto;aspect-ratio:4/3}
+ .flip>img{order:0}
+ .cols.n2,.cols.n4,.cols.n5{grid-template-columns:1fr}
+ .cd .cols li:nth-child(n){display:block;grid-column:auto;margin:0;border-top:0}
+ .sv ul{grid-template-columns:1fr}.sv li:last-child a{border-bottom:1px solid var(--line)}
+ .wr .box{grid-template-columns:auto 1fr;align-items:center}.wr .box>div{grid-column:1/-1}
+ .wh img{max-width:460px}
+ .st li:first-child>p{grid-column:auto}
+ .st li:nth-child(n):nth-child(n):nth-child(n){grid-column:1/-1;padding:32px 0;border-left:0;border-bottom:1px solid var(--line)}
+ .yt li:nth-child(n){grid-column:span 3}
+ .grp>div{padding-bottom:36px}
 }
 @media(max-width:600px){
  .top div{justify-content:center}.top span+span{display:none}
@@ -311,8 +434,16 @@ footer h2::first-letter,section~footer h2::first-letter{background:linear-gradie
  .eq li:nth-child(n){grid-column:1/-1}
  .safe{padding:24px}
  .rv li:nth-child(n){padding-right:0}
+ .fx{grid-template-columns:1fr}
+ .fx div,.fx div:first-child{padding:16px 0;border-left:0}.fx div+div{border-top:1px solid var(--line)}
+ .ls ul{columns:1}
+ .rl ul{grid-template-columns:1fr;gap:32px}
+ .yt li:nth-child(n){grid-column:1/-1}
+ .sv a{grid-template-columns:104px 1fr;gap:18px}.sv p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ .grp dt{font-size:18px}.grp dd{font-size:25px}
+ .stp li{grid-template-columns:52px 1fr}
 }
-@media(max-width:350px){.logo img{width:121px;height:36px}.bar{padding-inline:12px}}
+@media(max-width:350px){.sh h1{font-size:34px}.logo img{width:121px;height:36px}.bar{padding-inline:12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(prefers-reduced-motion:no-preference){
  html{scroll-behavior:smooth}
@@ -336,12 +467,12 @@ footer h2::first-letter,section~footer h2::first-letter{background:linear-gradie
 <a class="logo" href="../../en/"><img src="../../assets/img/logo.svg" width="182" height="54" alt="Fiziolife, home"></a>
 <nav aria-label="Main menu"><ul class="menu" id="menu">
 <li><a href="../../en/">Home</a></li>
-<li><a href="https://fiziolife.com/manuelna-terapija/" hreflang="sr">Manual therapy</a><button type="button" aria-expanded="false" aria-label="Submenu: Manual therapy"></button><ul><li><a href="https://fiziolife.com/manuelna-tehnika/" hreflang="sr">Chiropractic and manual technique</a></li><li><a href="https://fiziolife.com/kinesio-taping/" hreflang="sr">Kinesio taping</a></li><li><a href="https://fiziolife.com/reiki-tretman-antistres/" hreflang="sr">Reiki (anti-stress) session</a></li><li><a href="https://fiziolife.com/elektro-akupunktura/" hreflang="sr">Electroacupuncture</a></li><li><a href="https://fiziolife.com/kinezi-terapija/" hreflang="sr">Exercise therapy</a></li><li><a href="https://fiziolife.com/masaza/" hreflang="sr">Massage</a></li><li><a href="https://fiziolife.com/limfna-drenaza/" hreflang="sr">Lymphatic drainage</a></li><li><a href="https://fiziolife.com/namestanje-zeluca-hijatalna-hernija/" hreflang="sr">Visceral (stomach) manipulation</a></li></ul></li>
-<li><a href="https://fiziolife.com/fizikalna-terapija/" hreflang="sr">Physical therapy</a><button type="button" aria-expanded="false" aria-label="Submenu: Physical therapy"></button><ul><li><a href="https://fiziolife.com/shockwave-terapija/" hreflang="sr">Shockwave therapy</a></li><li><a href="https://fiziolife.com/elektro-terapija/" hreflang="sr">Electrotherapy</a></li><li><a href="https://fiziolife.com/ultrazvucna-terapija/" hreflang="sr">Ultrasound therapy</a></li><li><a href="https://fiziolife.com/lasero-terapija/" hreflang="sr">Laser therapy</a></li><li><a href="https://fiziolife.com/magnetna-terapija/" hreflang="sr">Magnetic therapy</a></li><li><a href="https://fiziolife.com/termo-terapija/" hreflang="sr">Thermotherapy</a></li><li><a href="https://fiziolife.com/dekompresija-kicme/" hreflang="sr">Spinal decompression</a></li><li><a href="https://fiziolife.com/tecar-terapija/" hreflang="sr">TECAR therapy</a></li></ul></li>
-<li><a href="https://fiziolife.com/cenovnik/" hreflang="sr">Price list</a></li>
-<li><a href="https://fiziolife.com/video/" hreflang="sr">Video</a></li>
-<li><a href="https://fiziolife.com/iskustvo-korisnika/" hreflang="sr">Patient experiences</a></li>
-<li><a href="https://fiziolife.com/kontakt/" hreflang="sr">Contact</a></li>
+<li><a href="../../en/manual-therapy/">Manual therapy</a><button type="button" aria-expanded="false" aria-label="Submenu: Manual therapy"></button><ul><li><a href="../../en/chiropractic/">Chiropractic and manual technique</a></li><li><a href="../../en/kinesio-taping/">Kinesio taping</a></li><li><a href="../../en/reiki/">Reiki (anti-stress) session</a></li><li><a href="../../en/electroacupuncture/">Electroacupuncture</a></li><li><a href="../../en/exercise-therapy/">Exercise therapy</a></li><li><a href="../../en/massage/">Massage</a></li><li><a href="../../en/lymphatic-drainage/">Lymphatic drainage</a></li><li><a href="../../en/stomach-manipulation-hiatal-hernia/">Visceral (stomach) manipulation</a></li></ul></li>
+<li><a href="../../en/physical-therapy/">Physical therapy</a><button type="button" aria-expanded="false" aria-label="Submenu: Physical therapy"></button><ul><li><a href="../../en/shockwave-therapy/">Shockwave therapy</a></li><li><a href="../../en/electrotherapy/">Electrotherapy</a></li><li><a href="../../en/ultrasound-therapy/">Ultrasound therapy</a></li><li><a href="../../en/laser-therapy/">Laser therapy</a></li><li><a href="../../en/magnetic-therapy/">Magnetic therapy</a></li><li><a href="../../en/thermotherapy/">Thermotherapy</a></li><li><a href="../../en/spinal-decompression/">Spinal decompression</a></li><li><a href="../../en/tecar-therapy/">TECAR therapy</a></li></ul></li>
+<li><a href="../../en/prices/">Price list</a></li>
+<li><a href="../../en/videos/">Video</a></li>
+<li><a href="../../en/patient-experiences/">Patient experiences</a></li>
+<li><a href="../../en/contact/">Contact</a></li>
 </ul></nav>
 <a class="lang" href="../../uslovi-koriscenja/" hreflang="sr-Latn" lang="sr-Latn">Srpski</a>
 <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span></button>
@@ -351,11 +482,11 @@ footer h2::first-letter,section~footer h2::first-letter{background:linear-gradie
 <article class="band legal"><h1>Terms of use</h1><p class="lead">By using fiziolife.com you accept these terms. If you do not agree with them, please do not use the website.</p><p class="date">Updated 26 December 2026.</p><section><h2>Who runs this website</h2><p>Aleksandar Jovanović PR Ambulanta za rehabilitaciju Fiziolife Niš, Bulevar Nemanjića 85a, TPC Zona II, unit 10, 18000 Niš, Serbia, registration no. 66947157, tax no. 113608474. Contact: <a href="tel:+381611500534">+381 61 1500 534</a>, <a href="mailto:fiziolifenis@gmail.com">fiziolifenis@gmail.com</a>.</p></section><section><h2>The content is for information</h2><p>Texts, video and answers describe our services and give general information about health problems. They do not replace an examination, a diagnosis or a doctor’s advice.</p><p>Do not delay an examination because of something you read here. In an emergency in Serbia, call an ambulance on 194.</p></section><section><h2>Treatment results</h2><p>The course and outcome of therapy differ from person to person. Patient experiences are personal and are not a promise of the same result.</p></section><section><h2>Booking</h2><p>Appointments are made by phone. The website does not accept bookings or payments. If you cannot come, please tell us as early as possible so that someone else can take the slot.</p></section><section><h2>Prices</h2><p>Prices are in Serbian dinars and are for information. The price that applies is the one we confirm when you book or before treatment starts. Please check with your insurer what your policy covers.</p></section><section><h2>Copyright</h2><p>The logo, texts, photos and video belong to Fiziolife or are used with permission. You may share and quote the content if you name the source and link to the website. Any other use needs our written consent.</p></section><section><h2>Acceptable use</h2><p>You may not disrupt the website, attempt unauthorised access, or use the Fiziolife name and photos to impersonate us.</p></section><section><h2>Links to other websites</h2><p>The owners of linked websites are responsible for their content.</p></section><section><h2>Liability</h2><p>We work to keep the information accurate and the website available, but cannot guarantee that there will never be an error or interruption. Nothing in these terms limits your rights as a patient and consumer under the law.</p></section><section><h2>Privacy</h2><p>How we handle data is described in the <a href="../../en/privacy-policy/">Privacy policy</a>.</p></section><section><h2>Law and changes</h2><p>The law of the Republic of Serbia applies, and the court in Niš has jurisdiction unless the law provides otherwise. The current version is always on this page. If the two versions differ, the Serbian one applies.</p></section></article></main>
 <footer><img class="brand" src="../../assets/img/logo-light.svg" width="236" height="70" alt="Fiziolife, život, alternativa uvek i zauvek" loading="lazy"><div class="fg">
 <div><p>Rehabilitation clinic in Niš: chiropractic, manual and physical therapy for bone and joint pain.</p><p><a href="tel:+381611500534">+381 61 1500 534</a><br><a href="mailto:fiziolifenis@gmail.com">fiziolifenis@gmail.com</a></p><p class="links"><a href="https://www.facebook.com/fiziolifenis" rel="noopener">Facebook</a><a href="https://www.instagram.com/fiziolifenis" rel="noopener">Instagram</a><a href="https://www.google.com/maps?cid=11575489302139328769" rel="noopener">Google</a></p></div>
-<nav aria-labelledby="f1"><h2 id="f1">Manual therapy</h2><ul><li><a href="https://fiziolife.com/manuelna-tehnika/" hreflang="sr">Chiropractic and manual technique</a></li><li><a href="https://fiziolife.com/kinesio-taping/" hreflang="sr">Kinesio taping</a></li><li><a href="https://fiziolife.com/reiki-tretman-antistres/" hreflang="sr">Reiki (anti-stress) session</a></li><li><a href="https://fiziolife.com/elektro-akupunktura/" hreflang="sr">Electroacupuncture</a></li><li><a href="https://fiziolife.com/kinezi-terapija/" hreflang="sr">Exercise therapy</a></li><li><a href="https://fiziolife.com/masaza/" hreflang="sr">Massage</a></li><li><a href="https://fiziolife.com/limfna-drenaza/" hreflang="sr">Lymphatic drainage</a></li><li><a href="https://fiziolife.com/namestanje-zeluca-hijatalna-hernija/" hreflang="sr">Visceral (stomach) manipulation</a></li></ul></nav>
-<nav aria-labelledby="f2"><h2 id="f2">Physical therapy</h2><ul><li><a href="https://fiziolife.com/shockwave-terapija/" hreflang="sr">Shockwave therapy</a></li><li><a href="https://fiziolife.com/elektro-terapija/" hreflang="sr">Electrotherapy</a></li><li><a href="https://fiziolife.com/ultrazvucna-terapija/" hreflang="sr">Ultrasound therapy</a></li><li><a href="https://fiziolife.com/lasero-terapija/" hreflang="sr">Laser therapy</a></li><li><a href="https://fiziolife.com/magnetna-terapija/" hreflang="sr">Magnetic therapy</a></li><li><a href="https://fiziolife.com/termo-terapija/" hreflang="sr">Thermotherapy</a></li><li><a href="https://fiziolife.com/dekompresija-kicme/" hreflang="sr">Spinal decompression</a></li><li><a href="https://fiziolife.com/tecar-terapija/" hreflang="sr">TECAR therapy</a></li></ul></nav>
-<div><h2>Information</h2><ul><li><a href="https://fiziolife.com/cenovnik/" hreflang="sr">Price list</a></li><li><a href="https://fiziolife.com/video/" hreflang="sr">Video</a></li><li><a href="https://fiziolife.com/iskustvo-korisnika/" hreflang="sr">Patient experiences</a></li><li><a href="https://fiziolife.com/saveti/" hreflang="sr">Advice (in Serbian)</a></li><li><a href="https://fiziolife.com/kontakt/" hreflang="sr">Contact</a></li><li><a href="../../uslovi-koriscenja/" hreflang="sr-Latn" lang="sr-Latn">Verzija na srpskom</a></li><li><a href="../../en/privacy-policy/">Privacy policy</a></li><li><a href="../../en/terms-of-use/">Terms of use</a></li></ul></div>
+<nav aria-labelledby="f1"><h2 id="f1">Manual therapy</h2><ul><li><a href="../../en/chiropractic/">Chiropractic and manual technique</a></li><li><a href="../../en/kinesio-taping/">Kinesio taping</a></li><li><a href="../../en/reiki/">Reiki (anti-stress) session</a></li><li><a href="../../en/electroacupuncture/">Electroacupuncture</a></li><li><a href="../../en/exercise-therapy/">Exercise therapy</a></li><li><a href="../../en/massage/">Massage</a></li><li><a href="../../en/lymphatic-drainage/">Lymphatic drainage</a></li><li><a href="../../en/stomach-manipulation-hiatal-hernia/">Visceral (stomach) manipulation</a></li></ul></nav>
+<nav aria-labelledby="f2"><h2 id="f2">Physical therapy</h2><ul><li><a href="../../en/shockwave-therapy/">Shockwave therapy</a></li><li><a href="../../en/electrotherapy/">Electrotherapy</a></li><li><a href="../../en/ultrasound-therapy/">Ultrasound therapy</a></li><li><a href="../../en/laser-therapy/">Laser therapy</a></li><li><a href="../../en/magnetic-therapy/">Magnetic therapy</a></li><li><a href="../../en/thermotherapy/">Thermotherapy</a></li><li><a href="../../en/spinal-decompression/">Spinal decompression</a></li><li><a href="../../en/tecar-therapy/">TECAR therapy</a></li></ul></nav>
+<div><h2>Information</h2><ul><li><a href="../../en/prices/">Price list</a></li><li><a href="../../en/videos/">Video</a></li><li><a href="../../en/patient-experiences/">Patient experiences</a></li><li><a href="../../en/advice/">Advice (in Serbian)</a></li><li><a href="../../en/contact/">Contact</a></li><li><a href="../../uslovi-koriscenja/" hreflang="sr-Latn" lang="sr-Latn">Verzija na srpskom</a></li><li><a href="../../en/privacy-policy/">Privacy policy</a></li><li><a href="../../en/terms-of-use/">Terms of use</a></li></ul></div>
 </div>
-<div class="end"><p>Clinic details: Aleksandar Jovanović PR Ambulanta za rehabilitaciju Fiziolife Niš, MB 66947157, PIB 113608474.</p><p>The information on this page is general and does not replace an examination, a diagnosis or a doctor’s advice. Updated 26 December 2026.</p><p>© 2018–2026 Fiziolife. All rights reserved.</p></div>
+<div class="end"><p>Updated by <a href="../../en/#o-nama">Aleksandar Jovanović</a>, senior physiotherapist, <time datetime="2026-12-26">26 December 2026</time></p><p>Clinic details: Aleksandar Jovanović PR Ambulanta za rehabilitaciju Fiziolife Niš, MB 66947157, PIB 113608474.</p><p>The information on this page is general and does not replace an examination, a diagnosis or a doctor’s advice.</p><p>© 2018–2026 Fiziolife. All rights reserved.</p></div>
 </footer>
 <a class="fab" href="tel:+381611500534" aria-label="Call +381 61 1500 534"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02z"/></svg></a>
 </body>

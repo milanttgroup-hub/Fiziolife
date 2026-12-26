@@ -15,33 +15,39 @@
 
 - [Naslovna](https://fiziolife.com/): srpski
 - [Home](https://fiziolife.com/en/): English
-- [Cenovnik](https://fiziolife.com/cenovnik/): ceo cenovnik / full price list (Serbian)
-- [Iskustvo korisnika](https://fiziolife.com/iskustvo-korisnika/): patient experiences (Serbian)
-- [Kontakt](https://fiziolife.com/kontakt/): contact (Serbian)
+- [Manuelna terapija](https://fiziolife.com/manuelna-terapija/) / [Manual therapy](https://fiziolife.com/en/manual-therapy/)
+- [Fizikalna terapija](https://fiziolife.com/fizikalna-terapija/) / [Physical therapy](https://fiziolife.com/en/physical-therapy/)
+- [Cenovnik](https://fiziolife.com/cenovnik/) / [Prices](https://fiziolife.com/en/prices/)
+- [Halo terapija (slana soba)](https://fiziolife.com/halo-terapija-slana-soba/) / [Halotherapy (salt room)](https://fiziolife.com/en/salt-room/)
+- [Iskustvo korisnika](https://fiziolife.com/iskustvo-korisnika/) / [Patient experiences](https://fiziolife.com/en/patient-experiences/)
+- [Kontakt](https://fiziolife.com/kontakt/) / [Contact](https://fiziolife.com/en/contact/)
+- [Saveti](https://fiziolife.com/saveti/) / [Advice](https://fiziolife.com/en/advice/)
+- [Tehnike lečenja](https://fiziolife.com/tehnike-lecenja/) / [Treatments](https://fiziolife.com/en/treatments/)
+- [Video](https://fiziolife.com/video/) / [Videos](https://fiziolife.com/en/videos/)
 - [Politika privatnosti](https://fiziolife.com/politika-privatnosti/) / [Privacy policy](https://fiziolife.com/en/privacy-policy/)
 - [Uslovi korišćenja](https://fiziolife.com/uslovi-koriscenja/) / [Terms of use](https://fiziolife.com/en/terms-of-use/)
 
 ## Manuelna terapija / Manual therapy
 
-- [Kiropraktika i manuelna tehnika](https://fiziolife.com/manuelna-tehnika/): Chiropractic and manual technique
-- [Masaža](https://fiziolife.com/masaza/): Massage, from 1.000 RSD
-- [Kinezi terapija](https://fiziolife.com/kinezi-terapija/): Exercise therapy, 3.000 RSD
-- [Elektro akupunktura](https://fiziolife.com/elektro-akupunktura/): Electroacupuncture
-- [Limfna drenaža](https://fiziolife.com/limfna-drenaza/): Lymphatic drainage, from 500 RSD
-- [Kinesio taping](https://fiziolife.com/kinesio-taping/): Kinesio taping
-- [Nameštanje želuca](https://fiziolife.com/namestanje-zeluca-hijatalna-hernija/): Visceral (stomach) manipulation
-- [Reiki tretman (antistres)](https://fiziolife.com/reiki-tretman-antistres/): Reiki (anti-stress) session, 2.000 RSD
+- [Kiropraktika i manuelna tehnika](https://fiziolife.com/manuelna-tehnika/) / [Chiropractic and manual technique](https://fiziolife.com/en/chiropractic/): The therapist assesses and treats joints, muscles and soft tissue by hand, to reduce pain and bring movement back.
+- [Masaža](https://fiziolife.com/masaza/) / [Massage](https://fiziolife.com/en/massage/): Relaxing, sports, therapeutic or anti-cellulite massage. Tell us what you need and we will suggest the right treatment. Cena / Price: from 1.000 RSD
+- [Kinezi terapija](https://fiziolife.com/kinezi-terapija/) / [Exercise therapy](https://fiziolife.com/en/exercise-therapy/): Therapy through movement: exercises for the spine, joints, muscles and posture, adapted to your condition. Cena / Price: 3.000 RSD
+- [Elektro akupunktura](https://fiziolife.com/elektro-akupunktura/) / [Electroacupuncture](https://fiziolife.com/en/electroacupuncture/): Acupuncture needles and a gentle TENS current for pain and muscle tension, without medication.
+- [Limfna drenaža](https://fiziolife.com/limfna-drenaza/) / [Lymphatic drainage](https://fiziolife.com/en/lymphatic-drainage/): A gentle, slow and rhythmic treatment that encourages lymph flow and leaves the legs feeling lighter. Cena / Price: from 500 RSD
+- [Kinesio taping](https://fiziolife.com/kinesio-taping/) / [Kinesio taping](https://fiziolife.com/en/kinesio-taping/): Elastic tape applied to the skin to support movement and recovery, alongside exercise and manual therapy.
+- [Nameštanje želuca](https://fiziolife.com/namestanje-zeluca-hijatalna-hernija/) / [Visceral (stomach) manipulation](https://fiziolife.com/en/stomach-manipulation-hiatal-hernia/): A non-invasive manual technique for complaints that accompany a hiatal hernia and a displaced stomach. First a conversation, then treatment.
+- [Reiki tretman (antistres)](https://fiziolife.com/reiki-tretman-antistres/) / [Reiki (anti-stress) session](https://fiziolife.com/en/reiki/): A complementary method for a break from everyday stress. The session is quiet and non-invasive, and you stay dressed. Cena / Price: 2.000 RSD
 
 ## Fizikalna terapija / Physical therapy
 
-- [Dekompresija kičme](https://fiziolife.com/dekompresija-kicme/): Spinal decompression, 2.000 RSD
-- [TECAR terapija](https://fiziolife.com/tecar-terapija/): TECAR therapy
-- [Shockwave terapija](https://fiziolife.com/shockwave-terapija/): Shockwave therapy, 2.000 RSD
-- [Lasero terapija](https://fiziolife.com/lasero-terapija/): Laser therapy, 500 RSD
-- [Ultrazvučna terapija](https://fiziolife.com/ultrazvucna-terapija/): Ultrasound therapy, 500 RSD
-- [Magnetna terapija](https://fiziolife.com/magnetna-terapija/): Magnetic therapy, 500 RSD
-- [Elektro terapija](https://fiziolife.com/elektro-terapija/): Electrotherapy, from 500 RSD
-- [Termo terapija](https://fiziolife.com/termo-terapija/): Thermotherapy, 300 RSD
+- [Dekompresija kičme](https://fiziolife.com/dekompresija-kicme/) / [Spinal decompression](https://fiziolife.com/en/spinal-decompression/): Controlled stretching on a specialised table that takes pressure off discs and nerves. A non-surgical approach to back and neck pain. Cena / Price: 2.000 RSD
+- [TECAR terapija](https://fiziolife.com/tecar-terapija/) / [TECAR therapy](https://fiziolife.com/en/tecar-therapy/): Radiofrequency energy that encourages circulation and the natural recovery of muscles, tendons and joints.
+- [Shockwave terapija](https://fiziolife.com/shockwave-terapija/) / [Shockwave therapy](https://fiziolife.com/en/shockwave-therapy/): Acoustic waves for pain in tendons, muscles and joints. A treatment takes only a few minutes. Cena / Price: 2.000 RSD
+- [Lasero terapija](https://fiziolife.com/lasero-terapija/) / [Laser therapy](https://fiziolife.com/en/laser-therapy/): Light energy that supports pain relief, calmer inflammation and tissue renewal. Cena / Price: 500 RSD
+- [Ultrazvučna terapija](https://fiziolife.com/ultrazvucna-terapija/) / [Ultrasound therapy](https://fiziolife.com/en/ultrasound-therapy/): High-frequency sound waves act deep in the tissue in cases of pain, injury and tendon problems. Cena / Price: 500 RSD
+- [Magnetna terapija](https://fiziolife.com/magnetna-terapija/) / [Magnetic therapy](https://fiziolife.com/en/magnetic-therapy/): A pulsed electromagnetic field for pain, swelling and slow healing, without heating the tissue. Cena / Price: 500 RSD
+- [Elektro terapija](https://fiziolife.com/elektro-terapija/) / [Electrotherapy](https://fiziolife.com/en/electrotherapy/): TENS, interferential and other therapeutic currents to ease pain and support rehabilitation. Cena / Price: from 500 RSD
+- [Termo terapija](https://fiziolife.com/termo-terapija/) / [Thermotherapy](https://fiziolife.com/en/thermotherapy/): Controlled heat or cold, depending on whether a muscle needs to relax or swelling needs to calm down. Cena / Price: 300 RSD
 
 ## Stručnost / Credentials
 

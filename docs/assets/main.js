@@ -37,6 +37,19 @@
     v.focus();
     v.play().catch(() => {});
   });
+  // YouTube i Google mapa se učitavaju tek na klik
+  for (const b of document.querySelectorAll("[data-frame]")) {
+    b.addEventListener("click", () => {
+      const f = document.createElement("iframe");
+      f.src = b.dataset.frame;
+      f.title = b.dataset.title;
+      f.className = "frame";
+      f.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
+      f.allowFullscreen = true;
+      b.replaceWith(f);
+      f.focus();
+    });
+  }
   // sertifikati
   const box = $("#cert"), img = box && $("img", box);
   for (const b of document.querySelectorAll(".certs button")) {

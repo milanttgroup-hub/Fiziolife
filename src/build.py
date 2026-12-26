@@ -3,6 +3,7 @@ Pokretanje: python3 src/build.py [--preview FOLDER]"""
 import base64, hashlib, html, json, math, pathlib, re, shutil, sys
 from content import *
 from legal import PRIVACY, TERMS
+import stranice
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC, OUT = ROOT / "src", ROOT / "docs"
 PREVIEW = "--preview" in sys.argv
@@ -25,6 +26,7 @@ INS = [  # logo, širina, visina, ime
     ('os-ddor.svg', 277, 60, 'DDOR osiguranje'),
 ]
 SERV = {s[0]: s for s in MANUAL + PHYSICAL}
+PODSTR = stranice.load()  # sve stranice osim naslovne i pravnih
 e = html.escape
 
 def scurve():
@@ -49,6 +51,10 @@ def legal_main(d, L, k, privacy):
                 done = True
         out += "</section>"
     return out + "</article>"
+
+def video_ld(L, url):
+    return {"@type": "VideoObject", "@id": url + "#video-snimak", "name": L["vid_h"], "description": L["vid_p"], "thumbnailUrl": B + "assets/img/video-cover-1100.webp",
+         "uploadDate": DATE + "T12:00:00+01:00", "duration": "PT2M24S", "contentUrl": B + "assets/fiziolife-video.mp4", "transcript": L["vid_text"], "inLanguage": "sr-Latn-RS", "publisher": {"@id": B + "#ambulanta"}}
 
 def schema(L, k, base):
     org, person = B + "#ambulanta", B + "#aleksandar-jovanovic"
@@ -84,8 +90,7 @@ def schema(L, k, base):
          "primaryImageOfPage": {"@type": "ImageObject", "url": B + "assets/img/og.jpg", "width": 1200, "height": 630},
          "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "#lead", "#faq"]},
          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in L["faq"]]},
-        {"@type": "VideoObject", "@id": L["url"] + "#video-snimak", "name": L["vid_h"], "description": L["vid_p"], "thumbnailUrl": B + "assets/img/video-cover-1100.webp",
-         "uploadDate": DATE + "T12:00:00+01:00", "duration": "PT2M24S", "contentUrl": B + "assets/fiziolife-video.mp4", "transcript": L["vid_text"], "inLanguage": "sr-Latn-RS", "publisher": {"@id": org}}]
+        video_ld(L, L["url"])]
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1).replace("</", "<\\/")
 
 def offer(s, i):
@@ -132,7 +137,8 @@ IDX = "index.html" if PREVIEW else ""
 PHONE = '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02z"/></svg>'
 
 def page(L, k, D=None):
-    """Naslovna (D=None) ili pravna stranica (D = PRIVACY / TERMS)."""
+    """Naslovna (D=None), pravna stranica (D = PRIVACY / TERMS) ili podstranica (D iz PODSTR)."""
+    pod = D and "id" in D
     lk = {x: ("en/" if x == "en" else "") + (D[x]["slug"] + "/" if D else "") for x in ("sr", "en")}
     path = lk[k]
     root = "../" * path.count("/")
@@ -144,10 +150,8 @@ def page(L, k, D=None):
     legal = lambda d: root + ("en/" if k == "en" else "") + d[k]["slug"] + "/" + IDX
     url = B + path
     title, desc = (D[k]["title"], D[k]["desc"]) if D else (L["title"], L["desc"])
-    ld = schema(L, k, B) if not D else json.dumps({"@context": "https://schema.org", "@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc, "inLanguage": L["lang"], "dateModified": DATE, "isPartOf": {"@id": B + "#website"}, "publisher": {"@id": B + "#ambulanta"}}, ensure_ascii=False)
-    hl = ' hreflang="sr"' if k == "en" else ""
-    ext = f'href="{B}%s/"{hl}'
-    u = lambda s: ext % s
+    ld = schema(L, k, B) if not D else "" if pod else json.dumps({"@context": "https://schema.org", "@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc, "inLanguage": L["lang"], "dateModified": DATE, "isPartOf": {"@id": B + "#website"}, "publisher": {"@id": B + "#ambulanta"}}, ensure_ascii=False)
+    u = lambda s, h="": f'href="{root}{"en/" if k == "en" else ""}{PODSTR[s][k]["slug"]}/{IDX}{h}"' + (CUR if pod and s == D["id"] else "")
     name = lambda s: SERV[s][i]
     css = re.sub(r"\bASSETS\b", a, (SRC / "style.css").read_text())
     tel = TELT[k]
@@ -155,6 +159,8 @@ def page(L, k, D=None):
     drop = lambda slug, t, slugs: (f'<li><a {u(slug)}>{t}</a><button type="button" aria-expanded="false" aria-label="{L["sub"]}: {t}"></button><ul>{sub(t, slugs)}</ul></li>')
     half = lambda t, p, im, g: (f'<div class="half">{im}<h3>{t}</h3><p>{p}</p><ul>' + "".join(
         f'<li><a {u(s[0])}>{s[i]}' + (f'<span>{s[3] if k=="sr" else ("from " if s[3].startswith("od") else "") + f"{s[4]:,} RSD"}</span>' if s[3] else "") + "</a></li>" for s in g) + "</ul></div>")
+    hero = pod and D[k].get("hero")
+    ogi, ogalt = (f"usluge/og-{hero}.jpg", stranice.ALT[hero][i - 1]) if hero else ("og.jpg", L["hero_alt"])
     head = f'''<!DOCTYPE html>
 <html lang="{L["lang"]}">
 <head>
@@ -177,20 +183,36 @@ def page(L, k, D=None):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{B}assets/img/og.jpg">
+<meta property="og:image" content="{B}assets/img/{ogi}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{e(L["hero_alt"])}">
+<meta property="og:image:alt" content="{e(ogalt)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{a}/img/emblem.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{a}/img/apple-touch-icon.png">
 <link rel="preload" href="{a}/fonts/sofia-sans.woff2" as="font" type="font/woff2" crossorigin>
 <style>{css}</style>
-<script type="application/ld+json">{ld}</script>
+<script type="application/ld+json">[LD]</script>
 <script src="{a}/main.js" defer></script>
 </head>'''
-    if D:
-        main, loc, dia = legal_main(D[k], L, k, f'<a href="{legal(PRIVACY)}">{PRIVACY[k]["name"]}</a>'), "", ""
+    film = f'''<section class="band vid" id="video" aria-labelledby="h-vid">
+<div><h2 id="h-vid">{L["vid_h"]}</h2><p class="lead">{L["vid_p"]}</p>{"" if D else f'<p class="links"><a {u("video")}>{L["vid_more"]}</a></p>'}
+<details><summary>{L["vid_tr"]}</summary><p>{L["vid_text"]}</p></details></div>
+<div><button class="play" id="play" type="button" aria-label="{L["vid_play"]}" data-title="{e(L["vid_h"])}" data-src="{a}/fiziolife-video.mp4"{f' data-track="{a}/fiziolife-video.en.vtt"' if k == "en" else ""}>{img(a, "video-cover", 1100, 619, "", "(max-width:1240px) 92vw, 1240px", (640, 1100, 1800))}</button></div>
+</section>
+'''
+    reviews = f'''<p class="lead">{L["rv_p"]} {L["rv_note"]}</p>
+<ul class="rv">{"".join(f"<li>{STARS.replace('TXT', L['rv_star'])}<blockquote>{q}</blockquote><p><b>{n}</b>, {w}</p></li>" for q, n, w in L["rv"])}</ul>
+<p class="links"><a href="{MAPS}" rel="noopener">{L["rv_g"]}</a>{"" if D else f'<a {u("iskustvo-korisnika")}>{L["rv_all"]}</a>'}</p>'''
+    dia = ""
+    if pod:
+        P = stranice.Page(L=L, k=k, a=a, u=u, icon=icon, D=D, P=PODSTR, film=film, reviews=reviews)
+        main = P.main(homeurl, TEL, L["call"], L["route"])
+        g = P.schema(url, DATE)
+        if D["id"] == "video": g.append(video_ld(L, url))
+        ld = json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False).replace("</", "<\\/")
+    elif D:
+        main = legal_main(D[k], L, k, f'<a href="{legal(PRIVACY)}">{PRIVACY[k]["name"]}</a>')
     else:
         main = f'''<section class="hero" aria-labelledby="h1">
 <div class="pic"><picture><source media="(max-width:600px)" srcset="{a}/img/hero-m-640.webp 640w, {a}/img/hero-m-900.webp 900w" sizes="440px" width="640" height="865">
@@ -225,25 +247,22 @@ def page(L, k, D=None):
 <ol class="cols four">{"".join(f"<li>{icon(c)}<h3>{t}</h3><p>{d}</p></li>" for c, (t, d) in zip(("talk", "look", "plan", "clock"), L["st"]))}</ol>
 <div class="safe">{icon("safe")}<h3>{L["safe_h"]}</h3><p>{L["safe_p"]}</p></div></section>
 
-<section class="band vid" id="video" aria-labelledby="h-vid">
-<div><h2 id="h-vid">{L["vid_h"]}</h2><p class="lead">{L["vid_p"]}</p><p class="links"><a {u("video")}>{L["vid_more"]}</a></p>
-<details><summary>{L["vid_tr"]}</summary><p>{L["vid_text"]}</p></details></div>
-<div><button class="play" id="play" type="button" aria-label="{L["vid_play"]}" data-title="{e(L["vid_h"])}" data-src="{a}/fiziolife-video.mp4"{f' data-track="{a}/fiziolife-video.en.vtt"' if k == "en" else ""}>{img(a, "video-cover", 1100, 619, "", "(max-width:1240px) 92vw, 1240px", (640, 1100, 1800))}</button></div>
-</section>
-
+{film}
 <section class="band" id="oprema" aria-labelledby="h-eq"><h2 id="h-eq">{L["eq_h"]}</h2><p class="lead">{L["eq_p"]}</p>
 <ul class="eq">{"".join(f'<li><figure>{img(a, n, w, h, c, "(max-width:600px) 92vw, 1240px" if n == "prostor" else "(max-width:600px) 92vw, 620px")}<figcaption>{c}</figcaption></figure></li>' for n, w, h, c in L["eq"])}</ul></section>
 
 <section class="band faq" id="faq" aria-labelledby="h-faq"><div><h2 id="h-faq">{L["faq_h"]}</h2><p class="lead">{L["faq_p"]}</p></div>
 <div>{"".join(f"<details{' open' if n == 0 else ''}><summary><h3>{q}</h3></summary><p>{x}</p></details>" for n, (q, x) in enumerate(L["faq"]))}</div></section>
 
-<section class="band rev" id="iskustva" aria-labelledby="h-rv"><h2 id="h-rv">{L["rv_h"]}</h2><p class="lead">{L["rv_p"]} {L["rv_note"]}</p>
-<ul class="rv">{"".join(f"<li>{STARS.replace('TXT', L['rv_star'])}<blockquote>{q}</blockquote><p><b>{n}</b>, {w}</p></li>" for q, n, w in L["rv"])}</ul>
-<p class="links"><a href="{MAPS}" rel="noopener">{L["rv_g"]}</a><a {u("iskustvo-korisnika")}>{L["rv_all"]}</a></p></section>
+<section class="band rev" id="iskustva" aria-labelledby="h-rv"><h2 id="h-rv">{L["rv_h"]}</h2>{reviews}</section>
 
 <section class="band" id="ugao" aria-labelledby="h-ug"><div class="intro"><h2 id="h-ug">{L["ug_h"]}</h2><p class="lead">{L["ug_p"]}</p></div>
 <ul class="ugao">{"".join(f'<li>{img(a, "ugao-" + n, 640, 640, t, "(max-width:900px) 46vw, 296px", (320, 640))}</li>' for n, t in L["ug"])}</ul></section>
 '''
+        dia = f'''<dialog id="cert" aria-label="{L["cert_h"]}"><img alt=""><button class="btn go" type="button">{L["close"]}</button></dialog>
+'''
+    loc = ""
+    if pod or not D:
         loc = f'''
 
 <section class="band loc" id="kontakt" aria-labelledby="h-loc">
@@ -255,8 +274,6 @@ def page(L, k, D=None):
 <div class="photos">{img(a, "izlog", 900, 500, L["izlog_alt"], "(max-width:900px) 92vw, 590px")}{img(a, "ulaz", 900, 678, L["ulaz_alt"], "(max-width:900px) 92vw, 590px")}</div>
 <div class="ins"><div><h3>{L["ins_h"]}</h3><p>{L["ins_p"]}</p></div><ul>{"".join(f'<li><img src="{a}/img/{f}" width="{w}" height="{h}" alt="{n}" loading="lazy" decoding="async"></li>' for f, w, h, n in INS)}</ul></div>
 </section>
-'''
-        dia = f'''<dialog id="cert" aria-label="{L["cert_h"]}"><img alt=""><button class="btn go" type="button">{L["close"]}</button></dialog>
 '''
     body = f'''
 <body>
@@ -292,10 +309,10 @@ def page(L, k, D=None):
 {dia}</body>
 </html>
 '''
-    return head + body, css
+    return head.replace("[LD]", ld, 1) + body, css
 
 def llms():
-    line = lambda s: f"- [{s[1]}]({B}{s[0]}/): {s[2]}" + (f", {s[3].replace('od ', 'from ').replace(' din.', ' RSD')}" if s[3] else "")
+    line = lambda s: f"- [{s[1]}]({B}{s[0]}/) / [{s[2]}]({B}en/{PODSTR[s[0]]['en']['slug']}/): {PODSTR[s[0]]['en']['lead']}" + (f" Cena / Price: {s[3].replace('od ', 'from ').replace(' din.', ' RSD')}" if s[3] else "")
     faq = lambda L: "\n\n".join(f"**{q}**\n{a}" for q, a in L["faq"])
     return f"""# Fiziolife
 
@@ -314,9 +331,7 @@ def llms():
 
 - [Naslovna]({B}): srpski
 - [Home]({B}en/): English
-- [Cenovnik]({B}cenovnik/): ceo cenovnik / full price list (Serbian)
-- [Iskustvo korisnika]({B}iskustvo-korisnika/): patient experiences (Serbian)
-- [Kontakt]({B}kontakt/): contact (Serbian)
+{chr(10).join(f"- [{d['sr']['name']}]({B}{d['sr']['slug']}/) / [{d['en']['name']}]({B}en/{d['en']['slug']}/)" for x, d in PODSTR.items() if x not in SERV)}
 - [{PRIVACY["sr"]["name"]}]({B}{PRIVACY["sr"]["slug"]}/) / [{PRIVACY["en"]["name"]}]({B}en/{PRIVACY["en"]["slug"]}/)
 - [{TERMS["sr"]["name"]}]({B}{TERMS["sr"]["slug"]}/) / [{TERMS["en"]["name"]}]({B}en/{TERMS["en"]["slug"]}/)
 
@@ -346,7 +361,7 @@ def llms():
 """
 
 hashes = []
-PAGES = [(L, k, D) for D in (None, PRIVACY, TERMS) for L, k in ((SR, "sr"), (EN, "en"))]
+PAGES = [(L, k, D) for D in (None, *PODSTR.values(), PRIVACY, TERMS) for L, k in ((SR, "sr"), (EN, "en"))]
 URLS = {}
 for L, k, D in PAGES:
     slug = ("en/" if k == "en" else "") + (D[k]["slug"] + "/" if D else "")
@@ -368,10 +383,14 @@ for u in URLS.values():
     alt = "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{x}"/>' for h, x in (("sr-RS", u["sr"]), ("en", u["en"]), ("x-default", u["sr"])))
     sm += "".join(f"<url><loc>{x}</loc><lastmod>{DATE}</lastmod>{alt}</url>\n" for x in u.values())
 (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + sm + "</urlset>\n")
-csp = f"default-src 'none'; script-src 'self'; style-src {' '.join(sorted(set(hashes)))}; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+csp = f"default-src 'none'; script-src 'self'; style-src {' '.join(sorted(set(hashes)))}; img-src 'self' data:; font-src 'self'; media-src 'self'; frame-src https://www.youtube-nocookie.com https://www.google.com; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
 (OUT / ".htaccess").write_text(f"""# Bezbednosna zaglavlja i keš (LiteSpeed / Apache).
 # Važi za statičnu naslovnu. Na WordPress instalaciji CSP ne treba uključivati globalno, jer bi zaključao admin panel.
 Options -Indexes
+# Arhive starog sajta vode na najbližu stranicu
+RedirectMatch 301 "^/category/zeludac(/.*)?$" "/namestanje-zeluca-hijatalna-hernija/"
+RedirectMatch 301 "^/category(/.*)?$" "/saveti/"
+RedirectMatch 301 "^/author(/.*)?$" "/"
 <IfModule mod_headers.c>
 Header always set Strict-Transport-Security "max-age=31536000"
 Header always set X-Content-Type-Options "nosniff"
