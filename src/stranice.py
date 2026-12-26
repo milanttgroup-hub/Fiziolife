@@ -53,6 +53,8 @@ def load():
         slug = key.replace("__", "/")
         out[slug] = {"id": slug, **{k: parse(DIR / f"{key}.{k}.md", slug, k) for k in ("sr", "en")}}
         a, b = ([(y, bool(i)) for _, y, i, _ in out[slug][k]["body"]] for k in ("sr", "en"))
+        if ("faq", False) not in b:  # pitanja dodata samo na srpskom, engleski se prevodi na kraju
+            a = [x for x in a if x != ("faq", False)]
         assert a == b, f"{slug}: srpska i engleska verzija nemaju isti raspored"
     order = ["manuelna-terapija", *MENU_MANUAL, "fizikalna-terapija", *MENU_PHYSICAL]
     return {s: out[s] for s in order + sorted(set(out) - set(order))}

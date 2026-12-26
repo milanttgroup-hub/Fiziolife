@@ -1,5 +1,5 @@
 title: Kinesio taping (kinezio tejping) Niš - Fiziolife
-desc: Kinezi trake redukuju bol i poboljšavaju funkciju mišića. Naši fizioterapeuti su posebno obučeni za kinesio taping. Zakažite vaš termin!
+desc: Kinezi trake redukuju bol i poboljšavaju funkciju mišića. Naši fizioterapeuti su posebno obučeni za sprovođenje kinesio taping terapije - zakažite vaš termin!
 h1: Kinesio taping u Nišu
 lead: Elastične trake koje se postavljaju na kožu kao podrška pokretu i oporavku, uz vežbe i manuelnu terapiju.
 hero: koleno-1
@@ -53,7 +53,7 @@ Rekreativci koji trče, treniraju u teretani, igraju fudbal, tenis ili se bave d
 
 U određenim fazama oporavka kinesio taping može biti uključen u terapijski plan zajedno sa vežbama, manuelnim tehnikama i postepenim povratkom fizičkoj aktivnosti.
 
-Cilj nije da traka „sakrije” povredu kako biste nastavili da trenirate preko bola, već da se napravi bezbedan plan povratka aktivnosti.
+Cilj nije da traka „sakrije” povredu kako biste nastavili da trenirate preko bola, već da se napravi bezbedan plan povratka aktivnosti. Kinesio trake su široj javnosti najpoznatije zbog profesionalnih sportista, ali nisu rezervisane samo za profesionalni sport.
 
 ### Kinesio taping za leđa, vrat i rame
 
@@ -80,6 +80,10 @@ Nakon toga određuje se da li kinesio taping uopšte treba primeniti.
 Koža se priprema, a traka se seče i postavlja tehnikom koja odgovara cilju tretmana. Sama aplikacija je kratka, ali pravilno postavljanje trake je važnije od količine trake koja se koristi.
 
 U zavisnosti od problema, dobićete i preporuke za ponašanje, vežbe ili nastavak rehabilitacije.
+
+Najbolji rezultati rehabilitacije često ne dolaze iz jedne izolovane procedure. Kinesio taping može biti dodatak manuelnoj terapiji, kineziterapiji i odgovarajućim procedurama fizikalne terapije.
+
+Zato izbor terapije ne pravite samo na osnovu naziva procedure koju ste pronašli na internetu. Dođite prvo na procenu problema, a zatim zajedno biramo najprimereniji pristup. Ne morate sami da procenjujete koja vrsta trake ili tehnike vam je potrebna.
 
 ## Česta pitanja o kinesio tapingu | faq
 

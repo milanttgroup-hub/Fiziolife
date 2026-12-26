@@ -7,11 +7,15 @@ facts: Cena | od 300 din. ;; Trajanje | najčešće 30 do 60 minuta ;; Zakazivan
 
 ## Vrste fizikalne terapije koje primenjujemo | services
 
+Muči vas bol u leđima, ukočen vrat, povreda, ili jednostavno osećate da vaše telo više ne prati vaš ritam? Nemojte čekati da prođe samo od sebe. Koristimo kombinaciju klasičnih i modernih tehnika, a svaki tretman se prilagođava vama, prema vrsti tegoba i opštem stanju organizma. U određenim slučajevima moguće je i kombinovanje više metoda.
+
 ## Šta je fizikalna terapija i zašto je toliko važna? | split | laser-1
 
 Fizikalna terapija uključuje različite tretmane uz primenu pokreta i fizičke energije. To je metoda lečenja pokretom, svetlom, toplotom, magnetnim poljem i elektricitetom, sa ciljem prirodnog podsticanja regenerativnih procesa u telu.
 
 Još su stari Egipćani, Grci i Kinezi koristili slične principe. Danas ih primenjuju obučeni fizioterapeuti, uz savremene uređaje.
+
+Fizikalna terapija je bitan deo lečenja mnogih bolesti, bilo da služi bržem oporavku od operacija i povreda ili predstavlja celokupno lečenje, kao kod korektivne gimnastike, skolioze i kifoze.
 
 U Fiziolife centru u Nišu fizikalna terapija podrazumeva individualan pristup svakom pacijentu, od procene do oporavka.
 
@@ -25,15 +29,17 @@ Fizikalna terapija pomaže deci, rekreativcima, profesionalnim sportistima i sta
 - Lošeg držanja, skolioze i slabije cirkulacije
 - Problema sa zglobovima i ograničene pokretljivosti
 
-Ako imate dilemu da li je fizikalna terapija pravo rešenje za vas, pozovite nas za besplatan savet terapeuta.
+Ako imate dilemu da li je fizikalna terapija pravo rešenje za vas, pozovite nas za besplatan savet terapeuta. Zajedno ćemo proceniti stanje i predložiti odgovarajući tretman.
 
 ## Koliko traje terapija i kada se vide rezultati? | text
 
 Trajanje tretmana zavisi od vrste povrede i preporuke lekara. Jedna terapija najčešće traje od 30 do 60 minuta, a kod većine pacijenata prvi rezultati se primećuju već posle 5 do 6 tretmana.
 
-U početku možete osetiti blagu ukočenost ili umor. Redovnost je ključ: efekti se nadovezuju iz tretmana u tretman. Ako tegobe traju ili se pojačavaju, javite se terapeutu.
+U početku možete osetiti blagu ukočenost ili umor. Redovnost je ključ: efekti se nadovezuju iz tretmana u tretman. U početku neki tretmani mogu izgledati kao da ne utiču na poboljšanje, ali sve što je potrebno jeste upornost. Ako tegobe traju ili se pojačavaju, javite se terapeutu.
 
 ## Efekti i koristi fizikalne terapije | list
+
+Redovnim tretmanima, već posle nekoliko nedelja, možete očekivati:
 
 - Smanjenje bola
 - Bolja pokretljivost i fleksibilnost
@@ -43,6 +49,8 @@ U početku možete osetiti blagu ukočenost ili umor. Redovnost je ključ: efekt
 - Lakše funkcionisanje u svakodnevnim aktivnostima
 
 Rezultat zavisi od stanja i redovnosti. Fizikalna terapija ne leči samo telo, ona vraća poverenje u sopstvenu snagu.
+
+Bol ne mora da postane vaš svakodnevni pratilac. Uz stručne terapeute, savremene uređaje i pristup koji kombinuje nauku i empatiju, fizikalna terapija pomaže da vratite pokretljivost, osmeh i samopouzdanje.
 
 ## Terapije i van ambulante | split | ruka-2
 
@@ -61,6 +69,8 @@ U većini slučajeva jeste, jer je neinvazivna. Ne preporučuje se kod:
 Zato su prvi pregled i precizna dijagnostika veoma važni. Na osnovu nalaza terapeut pravi individualni plan terapije.
 
 ## Fizikalna terapija: pitanja i odgovori | faq
+
+Pre nego što zakažete termin, verovatno imate neke nedoumice. Ovo su odgovori na pitanja koja nam pacijenti najčešće postavljaju, a za sva dodatna slobodno nas kontaktirajte.
 
 ### Ko može imati koristi od fizikalne terapije?
 

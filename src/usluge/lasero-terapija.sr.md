@@ -1,5 +1,5 @@
 title: Laseroterapija u fizikalnoj medicini Niš - Fiziolife
-desc: Smanjuje bol i upale, regeneriše tkiva - kod povreda mekih tkiva i zglobova, reumatskih oboljenja, rana i ulceracija. Zakažite lasero terapiju u ambulanti Fiziolife!
+desc: Smanjuje bol i upale, regeneriše tkiva - kod povreda mekih tkiva i zglobova, reumatskih oboljenja, rana i ulceracija. Zakažite lasero terapiju u Fiziolife-u!
 h1: Laseroterapija u Nišu
 lead: Svetlosna energija kao podrška u smanjenju bola, smirivanju zapaljenja i obnovi tkiva.
 hero: laser-5
@@ -7,23 +7,25 @@ facts: Cena | 500 din. ;; Osećaj | najčešće bezbolno ;; Posle tretmana | bez
 
 ## Kako deluje laser terapija? | split | laser-2
 
+Laser terapija je savremena fizikalna procedura koja se koristi kao podrška u smanjenju bola, ublažavanju zapaljenja, regeneraciji tkiva i bržem oporavku nakon povreda. Često se primenjuje kod bolnih stanja mišića, tetiva, ligamenata i zglobova, kod reumatskih tegoba, kao i kod određenih promena na koži, rana i ulceracija.
+
 Laseroterapija deluje na ćelijskom nivou. Svetlosna energija lasera prodire u tkivo i pokreće niz fizioloških reakcija koje mogu doprineti boljoj lokalnoj cirkulaciji, smanjenju zapaljenja i aktiviranju procesa regeneracije. Zbog toga se često koristi kod stanja gde je potrebno ubrzati oporavak mekih tkiva, smanjiti bol i pomoći organizmu da efikasnije obnovi oštećene strukture.
 
 Jedan od važnih efekata laseroterapije jeste biostimulacija ćelija. Laser može da poveća energetski potencijal ćelije kroz porast nivoa ATP-a, koji predstavlja osnovni izvor ćelijske energije. Kada ćelija ima više energije, procesi obnove, razmene materija i zarastanja mogu biti efikasniji. Takođe, laser može podstaći sintezu kolagena, što je posebno važno kod oporavka tetiva, ligamenata, kože i drugih vezivnih tkiva.
 
-## Tri dejstva | cards
+## Biostimulacija, bol i zapaljenje | cards
 
 ### Biostimulacija i regeneracija tkiva
 
-Kod povreda mekih tkiva, upala tetiva, istegnuća, bolnih zglobova ili hroničnih tegoba, organizmu je često potrebna dodatna stimulacija da bi proces oporavka tekao brže i kvalitetnije. Laseroterapija može doprineti ubrzanju ćelijske deobe, poboljšanju razmene materija kroz ćelijske membrane i povećanju broja kolagenih vlakana u tkivu koje se obnavlja.
+Kod povreda mekih tkiva, upala tetiva, istegnuća, bolnih zglobova ili hroničnih tegoba, organizmu je često potrebna dodatna stimulacija da bi proces oporavka tekao brže i kvalitetnije. Laseroterapija može doprineti ubrzanju ćelijske deobe, poboljšanju razmene materija kroz ćelijske membrane i povećanju broja kolagenih vlakana u tkivu koje se obnavlja. To je naročito značajno kod pacijenata koji imaju sporiji oporavak, ponavljajuće bolove ili dugotrajne tegobe koje ne prolaze samo mirovanjem.
 
 ### Smanjenje bola bez agresivnog pristupa
 
-Jedan od najčešćih razloga zbog kojih se pacijenti odlučuju za laseroterapiju jeste bol. Laser može delovati analgetski, odnosno doprineti smanjenju bola kroz stimulaciju brzih A-beta nervnih vlakana i uticaj na mehanizme prenosa bolnog impulsa. Takođe, može doprineti povećanju nivoa beta-endorfina, supstanci koje prirodno učestvuju u smanjenju osećaja bola.
+Jedan od najčešćih razloga zbog kojih se pacijenti odlučuju za laseroterapiju jeste bol. Laser može delovati analgetski, odnosno doprineti smanjenju bola kroz stimulaciju brzih A-beta nervnih vlakana i uticaj na mehanizme prenosa bolnog impulsa. Takođe, može doprineti povećanju nivoa beta-endorfina, supstanci koje prirodno učestvuju u smanjenju osećaja bola. Ovakav pristup je koristan kod stanja koja ometaju svakodnevno kretanje, rad, trening ili san.
 
 ### Antiinflamatorno delovanje lasera
 
-Zapaljenje je prirodan deo procesa oporavka, ali kada traje predugo ili je previše izraženo, može dovesti do bola, otoka, ukočenosti i smanjene pokretljivosti. Laseroterapija može pomoći u smanjenju lokalizovanog zapaljenskog procesa kroz uticaj na prostaglandine i druge biološke mehanizme koji učestvuju u inflamaciji.
+Zapaljenje je prirodan deo procesa oporavka, ali kada traje predugo ili je previše izraženo, može dovesti do bola, otoka, ukočenosti i smanjene pokretljivosti. Laseroterapija može pomoći u smanjenju lokalizovanog zapaljenskog procesa kroz uticaj na prostaglandine i druge biološke mehanizme koji učestvuju u inflamaciji. Pored toga, može poboljšati fagocitna svojstva leukocita, što znači da organizam efikasnije uklanja produkte zapaljenja. U praksi to može značiti manje bola, bolju pokretljivost i brži prelazak u fazu oporavka.
 
 ## Kada se preporučuje laser terapija? | split | laser-6
 
@@ -35,6 +37,8 @@ U Fiziolife ordinaciji laseroterapija se može primeniti i u vidu laserske akupu
 
 ## Kada se laser terapija ne primenjuje? | warn
 
+Kao i svaka terapijska procedura, laser terapija ima svoja ograničenja. Zato je važno da pre početka navedete sve važne informacije o svom zdravstvenom stanju.
+
 Kontraindikacije za laseroterapiju uključuju trudnoću, trombozu i tromboflebitis, karcinome i hemoragije. Terapija se ne sprovodi bez prethodne procene i ne treba je posmatrati kao zamenu za lekarski pregled, dijagnostiku ili terapiju koju je propisao lekar. Bezbednost pacijenta uvek ima prednost nad brzinom oporavka.
 
 ## Kako izgleda tretman | wide | laser-7
@@ -42,6 +46,8 @@ Kontraindikacije za laseroterapiju uključuju trudnoću, trombozu i tromboflebit
 Tretman laserom je najčešće prijatan, neinvazivan i ne zahteva poseban oporavak nakon same procedure. Pacijent je tokom terapije u udobnom položaju, dok terapeut tretira određenu regiju u skladu sa terapijskim planom. Trajanje i broj tretmana zavise od vrste problema, intenziteta tegoba, starosti povrede i reakcije organizma na terapiju.
 
 Kod akutnih stanja cilj je najčešće smanjenje bola i zapaljenja, dok se kod hroničnih tegoba radi postepeno, uz praćenje promena u pokretljivosti, bolu i funkciji. Najbolji rezultati se često postižu kada se laseroterapija kombinuje sa individualnim vežbama, korekcijom opterećenja i savetima koji pomažu da se problem ne vraća.
+
+Laser se može koristiti kao samostalna procedura ili kao deo šireg plana fizikalne terapije. Terapija se ne sprovodi šablonski, već se prilagođava stanju, regiji koja se tretira i cilju rehabilitacije.
 
 ## Najčešća pitanja o laser terapiji | faq
 

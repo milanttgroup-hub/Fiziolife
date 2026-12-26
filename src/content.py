@@ -39,8 +39,8 @@ CERTS = [  # fajl, širina, visina umanjene slike, sr, en
 
 SR = dict(
     lang="sr-Latn-RS", og_locale="sr_RS", url=B, updated="Ažurirano 26. decembra 2026.", upd_by="Ažurirao: Aleksandar Jovanović, viši fizioterapeut", upd_day="26. decembar 2026.",
-    title="Kiropraktičar Niš | Fiziolife ambulanta za rehabilitaciju",
-    desc="Kiropraktika, fizikalna i manuelna terapija u Nišu. Viši fizioterapeut Aleksandar Jovanović, 20 godina iskustva. Bulevar Nemanjića 85a, 061 1500 534.",
+    title="Kiropraktičar Niš, ambulanta za rehabilitaciju - Fiziolife Niš",
+    desc="Rehabilitacija kičme i zglobova, lečenje bolova i neurološki oporavak u Nišu. Viši fizioterapeut i kiropraktičar A. Jovanović, 061/1500534",
     skip="Pređi na sadržaj", menu="Meni", home="Naslovna", m1="Manuelna terapija", m2="Fizikalna terapija",
     price="Cenovnik", video="Video", exp="Iskustvo korisnika", contact="Kontakt", nav="Glavni meni", sub="Podmeni",
     hours_short="Pon–pet 12–19 h, subota 9–15 h", switch="English", switch_label="English version", sw_lang="en",
