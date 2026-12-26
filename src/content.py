@@ -38,7 +38,7 @@ CERTS = [  # fajl, širina, visina umanjene slike, sr, en
 ]
 
 SR = dict(
-    lang="sr-Latn-RS", og_locale="sr_RS", url=B, updated="Ažurirano 26. decembra 2026.",
+    lang="sr-Latn-RS", og_locale="sr_RS", url=B, updated="Ažurirano 26. decembra 2026.", upd_by="Ažurirao: Aleksandar Jovanović, viši fizioterapeut", upd_day="26. decembar 2026.",
     title="Kiropraktičar Niš | Fiziolife ambulanta za rehabilitaciju",
     desc="Kiropraktika, fizikalna i manuelna terapija u Nišu. Viši fizioterapeut Aleksandar Jovanović, 20 godina iskustva. Bulevar Nemanjića 85a, 061 1500 534.",
     skip="Pređi na sadržaj", menu="Meni", home="Naslovna", m1="Manuelna terapija", m2="Fizikalna terapija",
@@ -133,7 +133,7 @@ SR = dict(
 )
 
 EN = dict(
-    lang="en", og_locale="en_GB", url=B + "en/", updated="Updated 26 December 2026.",
+    lang="en", og_locale="en_GB", url=B + "en/", updated="Updated 26 December 2026.", upd_by="Updated by: Aleksandar Jovanović, senior physiotherapist", upd_day="26 December 2026",
     title="Chiropractor in Niš, Serbia | Fiziolife Rehabilitation Clinic",
     desc="Chiropractic, manual and physical therapy in Niš, Serbia. Senior physiotherapist Aleksandar Jovanović, 20 years of experience. Call +381 61 1500 534.",
     skip="Skip to content", menu="Menu", home="Home", m1="Manual therapy", m2="Physical therapy",
@@ -221,7 +221,7 @@ EN = dict(
     map="Open in Google Maps", izlog_alt="Fiziolife clinic front in TPC Zona II, Bulevar Nemanjića 85a", ulaz_alt="Fiziolife entrance door with opening hours",
     ins_h="Insurance partners", ins_p="Before your visit, please check which services your policy covers.",
     f_about="Rehabilitation clinic in Niš: chiropractic, manual and physical therapy for bone and joint pain.",
-    f_info="Information", f_tips="Advice (in Serbian)", f_legal="Clinic details",
+    f_info="Information", f_tips="Advice", f_legal="Clinic details",
     disc="The information on this page is general and does not replace an examination, a diagnosis or a doctor’s advice.",
     rights="All rights reserved.", breadcrumb="Home", langnote="",
 )
