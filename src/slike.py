@@ -1,5 +1,11 @@
 """Alternativni tekst fotografija: ključ → (srpski, engleski)."""
 ALT = {
+    "blog-suplementi": ("Aleksandar Jovanović sedi u ordinaciji i drži model kičme", "Aleksandar Jovanović sitting in the clinic, holding a model of the spine"),
+    "blog-kolagen": ("Aleksandar Jovanović prekrštenih ruku ispred anatomskih postera", "Aleksandar Jovanović with arms crossed in front of anatomy posters"),
+    "blog-glukozamin": ("Aleksandar Jovanović za radnim stolom sa modelom kičme", "Aleksandar Jovanović at his desk with a model of the spine"),
+    "blog-magnezijum": ("Aleksandar Jovanović u tamnoplavoj uniformi, prekrštenih ruku", "Aleksandar Jovanović in navy scrubs, arms crossed"),
+    "blog-vitamin-d": ("Ruke Aleksandra Jovanovića na modelu kičme i karlice", "Hands of Aleksandar Jovanović on a model of the spine and pelvis"),
+    "blog-jastuk": ("Aleksandar Jovanović gleda model kičme koji drži u rukama", "Aleksandar Jovanović looking at the model of the spine in his hands"),
     "aku-1": ("Aleksandar Jovanović podešava uređaj za elektro akupunkturu pored pacijentkinje", "Aleksandar Jovanović adjusting the electroacupuncture device next to a patient"),
     "aku-2": ("Akupunkturne igle sa priključenim elektrodama na donjem delu leđa", "Acupuncture needles with electrodes attached on the lower back"),
     "aku-3": ("Uređaj za elektrostimulaciju u ruci terapeuta, kablovi vode do igala na leđima", "Electrostimulation device in the therapist’s hand, with leads to needles on the back"),
