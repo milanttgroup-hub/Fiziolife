@@ -9,7 +9,7 @@ Header always set Referrer-Policy "strict-origin-when-cross-origin"
 Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
 Header always set Cross-Origin-Opener-Policy "same-origin"
 <FilesMatch "\.html$">
-Header always set Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'sha256-8faZNUOt0apT3CY0A4qcaZvkpoTKEEumw9wAPuBngE4=' 'sha256-FdmBB6I9v/ZBxwMksLnDwtfQkN04kSzroDPZmK3DS4M=' 'sha256-vGzjvGSgFvyDQExoDyL6Jz2B8IsA9Pib/SVB6J2oY+4='; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+Header always set Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'sha256-X6t327p5KCXbxNI+oHrQikbbccbSkFjXKSOxEPjMJ5s=' 'sha256-nSbBx/oxxvBwcYqPDmNgMT1dGBBYkp5lzD/V2RujZ/A=' 'sha256-v+MbZCD+/qCtgf6SfYHIeT3Iwv2VPYjdhp5vC2I4OFo='; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
 Header set Cache-Control "no-cache"
 </FilesMatch>
 <FilesMatch "\.(webp|jpg|png|svg|ico|woff2|mp4|vtt)$">

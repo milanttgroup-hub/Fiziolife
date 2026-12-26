@@ -27,35 +27,10 @@ INS = [  # logo, širina, visina, ime
 SERV = {s[0]: s for s in MANUAL + PHYSICAL}
 e = html.escape
 
-def spine(n):
-    """Kriva kičme sa po jednim velikim pršljenom na svaki red."""
-    x = lambda t: 50 + 32 * math.sin(t * 2 * math.pi)
-    pts = [(x(i / 60), i * n * 100 / 60) for i in range(61)]
-    line = "M" + "L".join(f"{a:.1f} {b:.1f}" for a, b in pts)
-    big, small = "", ""
-    for i in range(n):
-        big += f"M{x((i+.5)/n):.1f} {i*100+50}h.01"
-        for k in (.8, 1.0, 1.2):
-            if i < n - 1:
-                small += f"M{x((i+k)/n):.1f} {(i+k)*100:.0f}h.01"
-    v = 'fill="none" stroke-linecap="round" vector-effect="non-scaling-stroke"'
-    return (f'<svg viewBox="0 0 100 {n*100}" preserveAspectRatio="none" aria-hidden="true">'
-            f'<path d="{line}" stroke="#edeff7" stroke-width="16" {v}/>'
-            f'<path d="{small}" stroke="#434c83" stroke-width="8" {v}/>'
-            f'<path d="{big}" stroke="#8bc53f" stroke-width="30" {v}/><path d="{big}" stroke="#fff" stroke-width="12" {v}/></svg>')
-
 def scurve():
-    """S-linija iz loga između dve polovine."""
-    p = [(100, 0), (-60, 330), (260, 670), (100, 1000)]
-    def b(t, d=0):
-        c = [(1-t)**3, 3*t*(1-t)**2, 3*t*t*(1-t), t**3]
-        return sum(k*q[0] for k, q in zip(c, p)), sum(k*q[1] for k, q in zip(c, p))
-    c = "M100 0C-60 330 260 670 100 1000"
-    dots = "".join(f"M{b(t)[0]-26:.1f} {b(t)[1]:.1f}h.01" for t in [.07+i*.0956 for i in range(10)])
-    v = 'stroke-linecap="round" vector-effect="non-scaling-stroke"'
-    return (f'<svg viewBox="0 0 200 1000" preserveAspectRatio="none" aria-hidden="true"><path fill="#8bc53f" d="M0 0h200v1000H0z"/>'
-            f'<path fill="#434c83" d="M0 0H100C-60 330 260 670 100 1000H0z"/><path d="{c}" fill="none" stroke="#fff" stroke-width="14" {v}/>'
-            f'<path d="{dots}" stroke="#fff" stroke-width="13" {v}/></svg>')
+    """Tanka S-linija iz loga između dve liste."""
+    c = "M50 0C10 330 90 670 50 1000"
+    return (f'<svg class="s" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true"><path d="{c}" vector-effect="non-scaling-stroke"/></svg>')
 
 CUR = ' aria-current="page"'
 
@@ -124,23 +99,33 @@ def img(a, name, w, h, alt, sizes, ws=(480, 900), extra='loading="lazy" decoding
     ss = ", ".join(f"{a}/img/{name}-{x}.webp {x}w" for x in ws)
     return f'<img src="{a}/img/{name}-{ws[0]}.webp" srcset="{ss}" sizes="{sizes}" width="{w}" height="{h}" alt="{e(alt)}" {extra}>'
 
-def hero():
-    """Uvećan znak iz loga: dve polja, S-linija i pršljenovi."""
-    P = [(1290, -30), (590, 170), (1190, 500), (330, 880)]
-    def at(t):
-        c = [(1-t)**3, 3*t*(1-t)**2, 3*t*t*(1-t), t**3]
-        return sum(k*q[0] for k, q in zip(c, P)), sum(k*q[1] for k, q in zip(c, P))
-    dots = ""
-    for n in range(13):
-        t = .05 + n * .072
-        (x, y), (x2, y2) = at(t), at(t + .01)
-        l = math.hypot(x2 - x, y2 - y)
-        dots += f'<circle cx="{x - 62*(y2-y)/l:.0f}" cy="{y + 62*(x2-x)/l:.0f}" r="{17 - abs(n-4)*.7:.1f}"/>'
-    c = "C590 170 1190 500 330 880"
-    return (f'<svg class="sign" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#8bc53f" d="M0 0h1440v800H0z"/>'
-            f'<path fill="#434c83" d="M0-30H1290{c}H0z"/><path d="M1290-30{c}" fill="none" stroke="#fff" stroke-width="30"/><g fill="#fff">{dots}</g></svg>')
+G = {  # ikonice: siva linija, naglasak u boji loga
+    "talk": ("M8 10h32v22H22l-8 7v-7H8z", "M15 18h18M15 24h11"),
+    "look": ("M21 9a12 12 0 1 0 0 24 12 12 0 0 0 0-24zM30 30l10 10", "M21 15v.01M21 19v.01M21 23v.01M21 27v.01"),
+    "plan": ("M11 6h26v36H11z", "M17 16l2 2 4-4M28 16h4M17 25l2 2 4-4M28 25h4M17 35h15"),
+    "clock": ("M24 7a17 17 0 1 0 0 34 17 17 0 0 0 0-34z", "M24 14v10l7 4"),
+    "disc": ("M10 7h26v10H10zM10 31h26v10H10z", "M12 24c4-5 21-5 29 0-8 5-25 5-29 0z"),
+    "joint": ("M12 5h20v9H12zM12 34h20v9H12z", "M18 19.500h20v9H18z"),
+    "atlas": ("M24 6a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM24 40v4", "M14 33a10 4 0 1 0 20 0 10 4 0 1 0-20 0z"),
+    "safe": ("M24 5l15 6v12c0 10-7 17-15 20C16 40 9 33 9 23V11z", "M17 23l5 5 9-10"),
+    "pin": ("M24 43S10 29 10 19a14 14 0 0 1 28 0c0 10-14 24-14 24z", "M24 14a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"),
+    "tel": ("M13.500 8h7l3 9-4.500 3.500c2 4 4.500 6.500 8.500 8.500L31 24.500l9 3v7c0 3-2 5.500-5 5.500C21 39 9 27 8 13c0-3 2.500-5 5.500-5z", "M28 9c6 1 10 5 11 11"),
+    "mail": ("M7 11h34v26H7z", "M8 13l16 13 16-13"),
+}
+def icon(n):
+    return f'<svg class="ic" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="{G[n][0]}"/><path class="a" d="{G[n][1]}"/></svg>'
 
-HERO = hero()
+def figure():
+    """Linijski crtež tela: tačke i linije vode do šest tegoba."""
+    half = ("M212 98C212 113 217 121 233 127C256 136 273 142 281 167C290 200 292 240 300 280C306 312 314 340 318 372C323 390 324 404 317 414C310 420 304 412 303 400C300 372 288 340 281 306C274 270 268 236 262 206"
+            "C258 250 246 280 248 312C250 344 262 366 264 396C267 450 256 500 249 548C255 590 247 630 236 676C236 690 250 696 250 706H214C211 690 214 676 212 660C207 620 212 590 210 552C208 500 206 450 200 414")
+    dots = "".join(f'<circle cx="200" cy="{116+i*17}" r="{1.8+i*.13:.1f}"/>' for i in range(17))
+    pts = [("L", 0, 200, 133), ("R", 0, 270, 160), ("L", 240, 200, 320), ("R", 240, 214, 292), ("L", 480, 158, 402), ("R", 480, 229, 548)]
+    lead = "".join(f'<path d="M{0 if q=="L" else 400} {y+.5}H{60 if q=="L" else 340}L{px} {py}"/>' for q, y, px, py in pts)
+    mark = "".join(f'<circle cx="{px}" cy="{py}" r="6"/>' for _, _, px, py in pts)
+    return (f'<svg class="body" viewBox="0 0 400 720" width="400" height="720" aria-hidden="true"><g class="lead">{lead}</g><g class="fig"><ellipse cx="200" cy="61" rx="29" ry="37"/><path d="{half}"/><path transform="matrix(-1 0 0 1 400 0)" d="{half}"/></g>'
+            f'<g class="dots">{dots}</g><g class="mark">{mark}</g></svg>')
+
 STAR = "M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"
 STARS = '<svg class="stars" viewBox="0 0 120 24" width="130" height="26" role="img" aria-label="TXT">' + "".join(f'<path transform="translate({i*24})" d="{STAR}"/>' for i in range(5)) + "</svg>"
 IDX = "index.html" if PREVIEW else ""
@@ -183,7 +168,7 @@ def page(L, k, D=None):
 <link rel="alternate" hreflang="en" href="{B}{lk["en"]}">
 <link rel="alternate" hreflang="x-default" href="{B}{lk["sr"]}">
 <link rel="alternate" type="text/markdown" href="{B}llms.txt" title="llms.txt">
-<meta name="theme-color" content="#434c83">
+<meta name="theme-color" content="#ffffff">
 <meta name="format-detection" content="telephone=no">
 <meta name="google-site-verification" content="O4I8d0T19sATdaxuiCnF0kz3GAsDggsNEHRmAQmNbak">
 <meta property="og:type" content="website">
@@ -199,7 +184,6 @@ def page(L, k, D=None):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{a}/img/emblem.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{a}/img/apple-touch-icon.png">
-<link rel="preload" href="{a}/fonts/sofia-sans-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{a}/fonts/sofia-sans.woff2" as="font" type="font/woff2" crossorigin>
 <style>{css}</style>
 <script type="application/ld+json">{ld}</script>
@@ -209,20 +193,20 @@ def page(L, k, D=None):
         main, loc, dia = legal_main(D[k], L, k, f'<a href="{legal(PRIVACY)}">{PRIVACY[k]["name"]}</a>'), "", ""
     else:
         main = f'''<section class="hero" aria-labelledby="h1">
-{HERO}
-<img class="man" src="{a}/img/hero-720.webp" srcset="{a}/img/hero-480.webp 480w, {a}/img/hero-720.webp 720w, {a}/img/hero-950.webp 950w" sizes="(max-width:600px) 440px, 600px" width="950" height="1285" alt="{e(L["hero_alt"])}" fetchpriority="high">
-<div><h1 id="h1">{L["h1"]}</h1><p id="lead">{L["lead"]}</p>
-<div class="cta"><a class="btn go" href="{TEL}">{L["call"]}</a><a class="btn ghost" href="#kontakt">{L["route"]}</a></div></div>
+<div class="pic"><picture><source media="(max-width:600px)" srcset="{a}/img/hero-m-640.webp 640w, {a}/img/hero-m-900.webp 900w" sizes="440px" width="640" height="865">
+<img src="{a}/img/hero-1920.webp" srcset="{a}/img/hero-1280.webp 1280w, {a}/img/hero-1920.webp 1920w, {a}/img/hero-2560.webp 2560w" sizes="(max-width:1400px) 130vw, 110vw" width="1920" height="725" alt="{e(L["hero_alt"])}" fetchpriority="high"></picture>
+<h1 id="h1">{L["h1"]}</h1></div>
+<div class="under"><p id="lead">{L["lead"]}</p><div class="cta"><a class="btn go" href="{TEL}">{icon("tel")}{L["call"]}</a><a class="btn" href="#kontakt">{icon("pin")}{L["route"]}</a></div></div>
 </section>
 
 <section class="band pain" id="tegobe" aria-labelledby="h-pain">
-<h2 id="h-pain">{L["pain_h"]}</h2><p class="lead">{L["pain_p"]}</p>
-<div class="spine">{spine(len(L["pain"]))}<ul>{"".join(f'<li><h3>{t}</h3><div><p>{d}</p><div class="links">' + "".join(f'<a {u(s)}>{name(s)}</a>' for s in ss) + "</div></div></li>" for t, d, ss in L["pain"])}</ul></div>
+<div class="intro"><h2 id="h-pain">{L["pain_h"]}</h2><p class="lead">{L["pain_p"]}</p></div>
+<div class="map">{figure()}<ul>{"".join(f'<li><h3>{t}</h3><p>{d}</p><div class="links">' + "".join(f'<a {u(s)}>{name(s)}</a>' for s in ss) + "</div></li>" for t, d, ss in L["pain"])}</ul></div>
 </section>
 
-<section id="terapije" aria-labelledby="h-th">
-<div class="halfhead"><h2 id="h-th">{L["th_h"]}</h2><p class="lead">{L["th_p"]}</p></div>
-<div class="halves">{half(L["m1"], L["man_p"], img(a, "masaza", 190, 190, L["man_alt"], "190px"), MANUAL)}{half(L["m2"], L["phy_p"], img(a, "tecar", 190, 190, L["phy_alt"], "420px"), PHYSICAL)}{scurve()}</div>
+<section class="band" id="terapije" aria-labelledby="h-th">
+<div class="intro"><h2 id="h-th">{L["th_h"]}</h2><p class="lead">{L["th_p"]}</p></div>
+<div class="halves">{half(L["m1"], L["man_p"], img(a, "masaza", 900, 782, L["man_alt"], "(max-width:900px) 92vw, 540px"), MANUAL)}{half(L["m2"], L["phy_p"], img(a, "tecar", 900, 406, L["phy_alt"], "(max-width:900px) 92vw, 540px"), PHYSICAL)}{scurve()}</div>
 <p class="note">{L["price_note"]} <a {u("cenovnik")}>{L["price_link"]}</a>. {L["langnote"]}</p>
 </section>
 
@@ -232,14 +216,13 @@ def page(L, k, D=None):
 <div class="certw"><h3>{L["cert_h"]}</h3><ul class="certs">{"".join(f'<li><button type="button" data-full="{a}/img/{c[0]}-1100.webp" data-title="{e(c[2+i])}"><img src="{a}/img/{c[0]}-320.webp" width="{c[1]}" height="{c[2]}" alt="" loading="lazy" decoding="async">{c[2+i]}</button></li>' for c in CERTS)}</ul></div>
 </section>
 
-<section class="band kiro" id="kiropraktika" aria-labelledby="h-ki"><div class="kgrid">
-<div><h2 id="h-ki">{L["ki_h"]}</h2><p class="lead">{L["ki_p"]}</p><ul>{"".join(f"<li><h3>{t}</h3><p>{d}</p></li>" for t, d in L["ki"])}</ul></div>
-{img(a, "manuelna", 800, 911, L["ki_alt"], "(max-width:900px) 92vw, 480px", (480, 800))}
-</div></section>
+<section class="band kiro" id="kiropraktika" aria-labelledby="h-ki">
+<div class="kgrid"><div><h2 id="h-ki">{L["ki_h"]}</h2><p class="lead">{L["ki_p"]}</p></div>{img(a, "manuelna", 800, 911, L["ki_alt"], "(max-width:900px) 92vw, 480px", (480, 800))}</div>
+<ul class="cols">{"".join(f"<li>{icon(c)}<h3>{t}</h3><p>{d}</p></li>" for c, (t, d) in zip(("disc", "joint", "atlas"), L["ki"]))}</ul></section>
 
 <section class="band" id="prvi-dolazak" aria-labelledby="h-st"><h2 id="h-st">{L["st_h"]}</h2>
-<ol class="steps">{"".join(f"<li><h3>{t}</h3><p>{d}</p></li>" for t, d in L["st"])}</ol>
-<div class="safe">{img(a, "kicma-model", 900, 561, L["pain_alt"], "(max-width:900px) 92vw, 620px")}<div><h3>{L["safe_h"]}</h3><p>{L["safe_p"]}</p></div></div></section>
+<ol class="cols four">{"".join(f"<li>{icon(c)}<h3>{t}</h3><p>{d}</p></li>" for c, (t, d) in zip(("talk", "look", "plan", "clock"), L["st"]))}</ol>
+<div class="safe">{icon("safe")}<h3>{L["safe_h"]}</h3><p>{L["safe_p"]}</p></div></section>
 
 <section class="band vid" id="video" aria-labelledby="h-vid">
 <div><h2 id="h-vid">{L["vid_h"]}</h2><p class="lead">{L["vid_p"]}</p><p class="links"><a {u("video")}>{L["vid_more"]}</a></p>
@@ -261,10 +244,10 @@ def page(L, k, D=None):
 
 <section class="band loc" id="kontakt" aria-labelledby="h-loc">
 <div><h2 id="h-loc">{L["loc_h"]}</h2><p class="lead">{L["loc_p"]}</p>
-<dl class="info"><div><dt>{L["addr"]}</dt><dd><address>Bulevar Nemanjića 85a<br>TPC Zona II, lokal 10<br>18000 Niš</address></dd></div>
-<div><dt>{L["hours"]}</dt><dd><table>{"".join(f'<tr><th scope="row">{d}</th><td>{h}</td></tr>' for d, h in L["hrs"])}</table></dd></div>
-<div><dt>{L["tel"]}</dt><dd><a href="{TEL}">{tel}</a></dd></div><div><dt>{L["mail"]}</dt><dd><a href="mailto:{MAIL}">{MAIL}</a></dd></div></dl>
-<div class="cta"><a class="btn go" href="{TEL}">{L["call"]}</a><a class="btn ghost" href="{MAPS}" rel="noopener">{L["map"]}</a></div></div>
+<dl class="info"><div>{icon("pin")}<dt>{L["addr"]}</dt><dd><address>Bulevar Nemanjića 85a<br>TPC Zona II, lokal 10<br>18000 Niš</address></dd></div>
+<div>{icon("clock")}<dt>{L["hours"]}</dt><dd><table>{"".join(f'<tr><th scope="row">{d}</th><td>{h}</td></tr>' for d, h in L["hrs"])}</table></dd></div>
+<div>{icon("tel")}<dt>{L["tel"]}</dt><dd><a href="{TEL}">{tel}</a></dd></div><div>{icon("mail")}<dt>{L["mail"]}</dt><dd><a href="mailto:{MAIL}">{MAIL}</a></dd></div></dl>
+<div class="cta"><a class="btn go" href="{TEL}">{icon("tel")}{L["call"]}</a><a class="btn" href="{MAPS}" rel="noopener">{icon("pin")}{L["map"]}</a></div></div>
 <div class="photos">{img(a, "izlog", 900, 500, L["izlog_alt"], "(max-width:900px) 92vw, 590px")}{img(a, "ulaz", 900, 678, L["ulaz_alt"], "(max-width:900px) 92vw, 590px")}</div>
 <div class="ins"><div><h3>{L["ins_h"]}</h3><p>{L["ins_p"]}</p></div><ul>{"".join(f'<li><img src="{a}/img/{f}" width="{w}" height="{h}" alt="{n}" loading="lazy" decoding="async"></li>' for f, w, h, n in INS)}</ul></div>
 </section>
@@ -273,6 +256,7 @@ def page(L, k, D=None):
 '''
     body = f'''
 <body>
+<div class="prog" aria-hidden="true"></div>
 <a class="skip" href="#main">{L["skip"]}</a>
 <div class="top"><div><span>{L["hours_short"]}</span><span>Bulevar Nemanjića 85a, TPC Zona II, lokal 10, Niš</span></div></div>
 <header class="head"><div class="bar">
@@ -292,7 +276,7 @@ def page(L, k, D=None):
 <main id="main" tabindex="-1">
 
 {main}</main>
-{loc}<footer><img class="mark" src="{a}/img/logo-light.svg" width="1240" height="369" alt="Fiziolife, život, alternativa uvek i zauvek" loading="lazy"><div class="fg">
+{loc}<footer><img class="brand" src="{a}/img/logo.svg" width="236" height="70" alt="Fiziolife, život, alternativa uvek i zauvek" loading="lazy"><div class="fg">
 <div><p>{L["f_about"]}</p><p><a href="{TEL}">{tel}</a><br><a href="mailto:{MAIL}">{MAIL}</a></p><p class="links"><a href="{FB}" rel="noopener">Facebook</a><a href="{IG}" rel="noopener">Instagram</a><a href="{MAPS}" rel="noopener">Google</a></p></div>
 <nav aria-labelledby="f1"><h2 id="f1">{L["m1"]}</h2><ul>{sub("", MENU_MANUAL)}</ul></nav>
 <nav aria-labelledby="f2"><h2 id="f2">{L["m2"]}</h2><ul>{sub("", MENU_PHYSICAL)}</ul></nav>
@@ -366,7 +350,7 @@ for L, k, D in PAGES:
     f = slug + "index.html"
     t, css = page(L, k, D)
     if PREVIEW:
-        t = t.replace("</title>", '</title>\n<meta name="claude:search" content="Homepage of a rehabilitation and chiropractic clinic, in Serbian and English. Visitors read about therapies, prices, the therapist, first visits and frequent questions, watch a short film and find the phone number and address. Indigo and green, with a spine curve taken from the logo.">', 1)
+        t = t.replace("</title>", '</title>\n<meta name="claude:search" content="Homepage of a rehabilitation and chiropractic clinic, in Serbian and English. Visitors read about therapies, prices, the therapist, first visits and frequent questions, watch a short film and find the phone number and address. White and minimal, with thin grey lines and small indigo and green accents.">', 1)
     (OUT / f).parent.mkdir(parents=True, exist_ok=True)
     (OUT / f).write_text(t)
     hashes.append("'sha256-" + base64.b64encode(hashlib.sha256(css.encode()).digest()).decode() + "'")
