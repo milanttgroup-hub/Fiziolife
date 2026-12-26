@@ -8,6 +8,8 @@ facts: Price | from 500 RSD ;; Sensation | mild tingling or pulsing ;; Booking |
 
 ## What is electrotherapy? | split | elektro-4
 
+Back, neck or joint pain, an injury, muscle tension or a long recovery can make everyday movement much harder. Electrotherapy is a method of physical therapy that uses controlled electrical impulses to ease symptoms and support rehabilitation.
+
 Electrotherapy uses electrical energy for therapeutic purposes, through electrodes placed on certain areas of the body.
 
 Depending on the type of current and the settings, the goal can be less pain, stimulation of particular muscles or nerves, and support for functional recovery.
@@ -18,7 +20,7 @@ The intensity is set individually, so that it is strong enough but still comfort
 
 No single type of electrotherapy suits everyone. The procedure, intensity and duration are therefore adapted to your condition.
 
-## When it is used | text
+## When is electrotherapy used? | text
 
 Electrotherapy can be part of a rehabilitation plan for various painful and functional problems of the musculoskeletal system.
 
@@ -28,9 +30,11 @@ It is important to understand that electrotherapy is neither a diagnosis nor a u
 
 Back pain can have a completely different cause from knee or shoulder pain. Before choosing a procedure, we need to look at the problem and decide what the therapy should achieve.
 
-## TENS and interferential currents | cards
+## Several types of current, but not every one for everyone | cards
 
-### TENS
+We use TENS, interferential currents (IFS), diadynamic, galvanic, exponential, neofaradic and Russian currents, and electrophoresis. Which of them makes sense depends on the health problem, the goal of therapy and your condition, so you do not need to decide before you come. Tell us where and when you have symptoms, and leave the choice to a professional assessment.
+
+### TENS, electrical stimulation for pain
 
 TENS (transcutaneous electrical nerve stimulation) is one of the best-known methods of electrotherapy.
 
@@ -40,7 +44,7 @@ It is therefore used mostly as an additional, drug-free method for temporary pai
 
 It can help in certain acute and chronic pain conditions, especially when less pain makes movement or exercise easier.
 
-### IFS
+### Interferential currents, IFS therapy
 
 This method uses electrical currents that cross in the treated area. They can provide comfortable stimulation of deeper structures.
 
@@ -54,11 +58,17 @@ The answer is not the same for every patient.
 
 Research shows that TENS can reduce pain intensity in some people during or shortly after treatment, but the effect depends on the problem, the correct intensity, the position of the electrodes and the individual reaction.
 
+TENS should not be seen as a method that solves the cause of every pain. Its role is primarily to relieve symptoms, so it is often combined with other methods of physical therapy.
+
 Choosing the right patient and the right settings therefore matters much more than simply “switching on the current”.
 
-## Electrotherapy in the recovery plan | cards
+## Electrotherapy as part of physical therapy | cards
 
-### Back and neck
+The most common mistake is to expect one procedure to solve a problem that has been developing for months or years. Electrotherapy makes most sense as part of a wider rehabilitation plan. For one patient it will be a good choice, for another exercise or manual therapy will matter more. The goal is not only to reduce symptoms for the moment, but to allow a safer return to movement and daily activities.
+
+### Electrotherapy for back and neck pain
+
+Lower back and neck pain is one of the most common reasons patients come for physical therapy. The cause can be muscle overload, degenerative changes, a disc problem, long sitting, an injury, reduced mobility or a combination of factors.
 
 In suitable patients electrotherapy can ease pain and make the active part of rehabilitation easier.
 
@@ -66,23 +76,23 @@ But the goal should not be only to switch off the pain.
 
 With recurring problems it is important to find the cause, improve function, mobility and strength and, when needed, include exercise therapy or manual techniques.
 
-### After an injury
+### Electrotherapy after an injury
 
 After a sprain, strain, bruise or other injury there is often a period when pain and reduced function make it hard to return to normal activity.
 
 Electrotherapy can be one part of a wider rehabilitation programme.
 
-Depending on the injury and the phase of recovery, the plan can combine currents, ultrasound, laser, manual therapy, kinesio taping and exercise therapy.
+Depending on the injury and the phase of recovery, the plan can combine currents, ultrasound, laser, manual therapy, kinesio taping and exercise therapy. The goal is not to use as many procedures as possible, but to find a combination that makes sense for the condition.
 
-### Athletes
+### Electrotherapy for athletes
 
 With sports injuries people often want the pain gone and training resumed as soon as possible.
 
-Less pain is not the same as full recovery of the injured tissue.
+Less pain is not the same as full recovery of the injured tissue. Therapeutic currents should not be used to “cover up” a serious injury and keep training through pain.
 
 For athletes, electrotherapy should be part of controlled rehabilitation, together with functional assessment, suitable exercises and a gradual return to load.
 
-## What a treatment looks like | split | elektro-2
+## What does electrotherapy look like at Fiziolife? | split | elektro-2
 
 First we establish the problem and check whether there is any reason not to use a certain type of stimulation.
 
@@ -92,9 +102,9 @@ During the procedure you may feel mild tingling, pulsing or muscle contraction, 
 
 The intensity is adapted individually.
 
-If electrotherapy is only one part of your treatment, other procedures or exercises can follow.
+If electrotherapy is only one part of your treatment, other procedures or exercises can follow, in line with the rehabilitation plan.
 
-## Price per procedure | price
+## Electrotherapy prices | price
 - TENS | 500 RSD
 - Interferential currents (IFS) | 500 RSD
 - Diadynamic currents (DD) | 500 RSD
@@ -104,7 +114,11 @@ If electrotherapy is only one part of your treatment, other procedures or exerci
 - Neofaradic currents | 500 RSD
 - Russian currents | 1,000 RSD
 
+For the recommended number of visits and the possibility of combining several procedures in one therapy day, call us before you come.
+
 ## When electrotherapy is not recommended | warn
+
+Electrical stimulation is not meant for every patient or every part of the body. Safety comes before the procedure itself.
 
 Special assessment is needed for people with a pacemaker, an implantable defibrillator or another electronic implant, and in pregnancy, epilepsy, damaged skin and certain other conditions.
 
@@ -112,7 +126,7 @@ Electrodes are not placed over open wounds, infected or very irritated skin, or 
 
 Before treatment, always tell the therapist which illnesses you have, which medical devices or implants you use and whether you are pregnant.
 
-## Frequently asked questions | faq
+## Frequently asked questions about electrotherapy | faq
 
 ### What is TENS therapy?
 

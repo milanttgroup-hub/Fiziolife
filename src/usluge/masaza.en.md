@@ -6,27 +6,29 @@ lead: Relaxing, sports, therapeutic or anti-cellulite massage. Tell us what you 
 hero: masaza-1
 facts: Price | from 1,000 RSD ;; Duration | usually 45 to 60 minutes ;; Booking | sometimes the same day
 
-## Types of massage | cards
+## Types of massage at Fiziolife in Niš | cards
 
-### Classic (Swedish)
+Massage is available to everyone, whether you want relaxation, sports recovery or a therapeutic treatment. Our therapists use different types of massage adapted to each person’s needs, from relaxation and muscle regeneration to targeted therapeutic treatments.
 
-For relaxation, circulation and balance. A frequent choice.
+### Classic (Swedish) massage
 
-### Sports
+For relaxation, circulation and balance. A frequent choice of our clients.
 
-For professional and recreational athletes, popular with football and basketball clubs in Niš.
+### Sports massage
 
-### Relaxing
+Suitable for professional and recreational athletes, particularly popular with football and basketball clubs in Niš.
+
+### Relaxing massage
 
 Slow, gentle movements, ideal for anyone who wants peace after a demanding day.
 
-### Anti-cellulite
+### Anti-cellulite massage
 
-A technique that helps with body shaping.
+A technique that helps with body shaping, popular with clients who want visible changes.
 
 ### Lymphatic drainage
 
-Especially useful for swelling and circulation problems.
+Especially useful for swelling and circulation problems, and increasingly chosen as prevention.
 
 ## Massage prices | price | masaza-2
 - Segmental | 1,000 RSD
@@ -43,9 +45,9 @@ Especially useful for swelling and circulation problems.
 
 Massage is one of the oldest and simplest forms of treatment. It has been used for thousands of years: in ancient Egypt, China and India it was part of traditional medicine and of rituals meant to preserve health. The word comes from the Arabic “massa”, meaning touch.
 
-Western massage is rooted in anatomy and physiology. Nothing in the body works in isolation, so massage acts on several levels: skin, muscles, circulation, nerves and internal organs. It stimulates receptors in the skin and the tissue beneath it, and through reflex pathways it affects the whole body.
+Western massage is rooted in anatomy and physiology. Nothing in the human body works in isolation, and from the face to the feet everything is connected. That is why massage acts on several levels: skin, muscles, circulation, nerves and internal organs. It stimulates receptors in the skin and the tissue beneath it, and through reflex pathways it affects the whole body.
 
-## Effects of massage | list
+## Positive effects of massage | list
 - Improves skin elasticity
 - Speeds up blood and lymph flow
 - Relaxes tense muscles
@@ -53,7 +55,7 @@ Western massage is rooted in anatomy and physiology. Nothing in the body works i
 - Supports digestion and metabolism
 - Eases pain and tension
 
-## Touch and rest | wide | masaza-4
+## Touch as medicine | wide | masaza-4
 
 Touch is the first human communication, and we need it all our lives. Touch connects us with what is outside us: it gives safety, warmth and pleasure. Hippocrates already said: “The physician must be experienced in many things, but assuredly in rubbing.”
 
@@ -61,17 +63,19 @@ At a time when stress and obligations leave a deep mark on health, massage is no
 
 Today’s fast pace of life also affects the nervous system, and massage is a good outlet. Endorphins are released during treatment. That is why you feel lighter, calmer and refreshed after a massage.
 
-## What happens in the body | cards
+## Massage: the medical basis | cards
 
-### Nervous system
+Massage is used on different parts of the body, from the face to the feet, and is known as a pleasant and relaxing treatment. Its effects show in changes in the nervous system and blood flow, and also in hormones that affect mood.
+
+### Massage and the nervous system
 
 Receptors in the skin and underlying tissue send signals to the spinal cord and brain. Sympathetic activity, responsible for stress reactions, goes down, and parasympathetic activity, which controls relaxation and regeneration, goes up.
 
 Studies record lower cortisol levels after massage. People who come regularly often report better sleep and more calm.
 
-### Circulation
+### Massage and blood flow
 
-The therapist’s movements help speed up circulation, so tissues get more oxygen and nutrients. In practice that means faster recovery after effort and less swelling. For people who sit a lot, massage can partly make up for the lack of movement.
+Massage acts mechanically on blood vessels and lymph channels. The therapist’s movements help speed up circulation, so tissues get more oxygen and nutrients. In practice that means faster recovery after effort and less swelling. For people who sit a lot, massage can partly make up for the lack of movement.
 
 ## When massage is recommended | list
 - Chronic back and neck pain
@@ -87,6 +91,8 @@ The therapist’s movements help speed up circulation, so tissues get more oxyge
 - Recent fractures or operations
 
 ## Frequently asked questions | faq
+
+Before you book, you may wonder what a treatment looks like, how long it takes or which massage is best for your needs. For any other question, call or write to us.
 
 ### How long does a massage take?
 

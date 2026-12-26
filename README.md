@@ -15,6 +15,6 @@ Redizajn sajta ambulante Fiziolife (Niš), srpski i engleski. Statične stranice
 Posle izmene pokrenuti `python3 src/build.py` (dovoljan je Python 3.12+, bez dodatnih paketa).
 
 Napomene:
-- `.htaccess` sadrži bezbednosna zaglavlja za LiteSpeed/Apache. Ne kopirati ga preko WordPress `.htaccess` fajla. GitHub Pages ga ne koristi.
+- `.htaccess` (LiteSpeed/Apache) sadrži bezbednosna zaglavlja i preusmerenja. Važi za statičan sajt i zamenjuje WordPress `.htaccess`, pa ga ne postavljati dok WordPress radi u istom folderu. GitHub Pages ga ne koristi.
 - Srpske adrese su iste kao na fiziolife.com. Arhive `/category/` i `/author/` preusmerava `.htaccess`.
 - Tekstove podstranica pre objave na fiziolife.com proverava Aleksandar Jovanović.

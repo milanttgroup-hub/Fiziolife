@@ -8,13 +8,17 @@ facts: Price | 2,000 RSD ;; Duration | 3 to 6 minutes ;; Number of treatments | 
 
 ## What is shockwave therapy? | split | shock-2
 
-Shockwave therapy uses acoustic waves that carry high energy to the treated spot. The process helps break down deposits and regenerate tissue, and is used in the recovery of bones and muscles.
+Shockwave therapy is a type of physical therapy that uses sound (acoustic) waves to stimulate regeneration of muscles and tissue, reduce pain and encourage mobility.
 
-It speeds up regeneration by stimulating the formation of new blood vessels. Better blood supply at the painful spot also means a better flow of oxygen and nutrients that bone, muscle and other tissue need to recover. It is used not only for acute but also for chronic inflammation, when the body stops responding to a long-lasting inflammatory process.
+It works on the principle of acoustic waves that carry high energy to the treated spot. The process helps break down deposits and regenerate tissue, and is used in the recovery of bones and muscles.
+
+It speeds up regeneration by stimulating the formation of new blood vessels. Better blood supply at the painful spot also means a better flow of oxygen and nutrients that bone, muscle and other tissue need to recover. It is used not only for acute but also for chronic inflammation, when the body stops responding to a long-lasting inflammatory process. The therapy then restarts the “sleeping” recovery mechanisms.
 
 The goal is less pain and a faster recovery, so that patients can return to everyday activities as soon as possible. It is also used to break down calcium deposits in muscles, ligaments and tendons.
 
-## When it is used | list
+## What are the indications for shockwave therapy? | list
+
+It is used in physical medicine to reduce pain in the musculoskeletal system. It is therefore often part of the therapy for problems such as:
 - Painful shoulder
 - Achilles heel pain
 - Tennis elbow
@@ -28,7 +32,9 @@ The goal is less pain and a faster recovery, so that patients can return to ever
 - Bony thickening
 - Cellulite
 
-## Effects of the therapy | cards
+## What are the effects of shockwave therapy? | cards
+
+The effects are multiple: it stimulates muscle and tissue regeneration, collagen production and metabolism at the same time.
 
 ### Regeneration
 
@@ -36,7 +42,7 @@ Rehabilitation and the return to pre-injury function speed up. In deeper tissue 
 
 ### Better microcirculation
 
-New blood vessels and oxygen flow are encouraged, which also stimulates tissue metabolism.
+New blood vessels and oxygen flow are encouraged, which also stimulates tissue metabolism. The waves act at cell level and help supply damaged tissue with energy.
 
 ### Breaking down calcifications
 
@@ -44,7 +50,7 @@ Deposits in muscles, ligaments and tendons are broken down, which increases mobi
 
 ### Less pain
 
-The therapy reduces muscle tension and spasm. Some patients feel less pain after the very first treatment.
+The therapy reduces muscle tension and spasm. It also lowers the risk of oedema. Some patients feel less pain after the very first treatment.
 
 ## Best in combination | wide | shock-3
 
@@ -52,7 +58,9 @@ Which effect dominates depends on the injury or condition. Patients are usually 
 
 The greatest effect comes in combination with other physical therapies, such as laser, magnetic or exercise therapy.
 
-## What a treatment looks like | steps | shock-4
+## What does shockwave therapy look like? | steps | shock-4
+
+This type of therapy is a non-invasive treatment.
 
 ### Finding the spot
 
@@ -70,9 +78,9 @@ The applicator rests on the skin and is moved slowly for 3 to 6 minutes.
 
 Before starting shockwave therapy, a medical specialist needs to examine you and establish a diagnosis. Tell the therapist about all illnesses, pregnancy and medication.
 
-## What patients notice | text
+## What do patients say after shockwave therapy? | text
 
-After several treatments patients most often report improvement in the treated area: less pain and swelling, better mobility and faster recovery from injury. The result depends on the condition and how long it has lasted.
+After several treatments patients most often report improvement in the treated area: less pain and swelling, better mobility, calmer inflammation and faster recovery from injury. Symptoms of chronic problems also ease. The result depends on the condition and how long it has lasted.
 
 ## Frequently asked questions | faq
 

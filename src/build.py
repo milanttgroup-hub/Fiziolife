@@ -400,10 +400,24 @@ for u in URLS.values():
     sm += "".join(f"<url><loc>{x}</loc><lastmod>{DATE}</lastmod>{alt}</url>\n" for x in u.values())
 (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + sm + "</urlset>\n")
 csp = f"default-src 'none'; script-src 'self'; style-src {' '.join(sorted(set(hashes)))}; img-src 'self' data:; font-src 'self'; media-src 'self'; frame-src https://www.youtube-nocookie.com https://www.google.com; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
-(OUT / ".htaccess").write_text(f"""# Bezbednosna zaglavlja i keš (LiteSpeed / Apache).
-# Važi za statičnu naslovnu. Na WordPress instalaciji CSP ne treba uključivati globalno, jer bi zaključao admin panel.
+(OUT / ".htaccess").write_text(f"""# Fiziolife, statičan sajt (LiteSpeed / Apache). Zamenjuje WordPress .htaccess, ne ide uz njega.
 Options -Indexes
-# Arhive starog sajta vode na najbližu stranicu
+DirectoryIndex index.html
+# Jedna adresa: https i bez www
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{{HTTPS}} !=on
+RewriteCond %{{HTTP:X-Forwarded-Proto}} !=https
+RewriteCond %{{REQUEST_URI}} !^/\\.well-known/
+RewriteRule ^ https://fiziolife.com%{{REQUEST_URI}} [R=301,L]
+RewriteCond %{{HTTP_HOST}} ^www\\. [NC]
+RewriteRule ^ https://fiziolife.com%{{REQUEST_URI}} [R=301,L]
+</IfModule>
+# Stare adrese vode na najbližu stranicu
+RedirectMatch 301 "^/index\\.php$" "/"
+RedirectMatch 301 "^/sitemap_index\\.xml$" "/sitemap.xml"
+RedirectMatch 301 "^/elektro-akupuntura(/.*)?$" "/elektro-akupunktura/"
+RedirectMatch 301 "^/laserska-terapija(/.*)?$" "/lasero-terapija/"
 RedirectMatch 301 "^/category/zeludac(/.*)?$" "/namestanje-zeluca-hijatalna-hernija/"
 RedirectMatch 301 "^/category(/.*)?$" "/saveti/"
 RedirectMatch 301 "^/author(/.*)?$" "/"

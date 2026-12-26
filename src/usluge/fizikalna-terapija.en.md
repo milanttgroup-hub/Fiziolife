@@ -8,11 +8,15 @@ facts: Price | from 300 RSD ;; Duration | usually 30 to 60 minutes ;; Booking | 
 
 ## Types of physical therapy we use | services
 
+Do you have back pain, a stiff neck or an injury, or do you simply feel that your body no longer keeps up with you? Do not wait for it to pass by itself. We use a combination of classic and modern techniques, and each treatment is adapted to you, to the type of complaint and your general health. In some cases several methods can also be combined.
+
 ## What is physical therapy and why does it matter? | split | laser-1
 
 Physical therapy covers different treatments that use movement and physical energy. It treats with movement, light, heat, magnetic fields and electricity, to encourage the body’s natural regeneration.
 
 The ancient Egyptians, Greeks and Chinese already used similar principles. Today trained physiotherapists apply them with modern devices.
+
+Physical therapy is an important part of treating many illnesses, whether it helps faster recovery after operations and injuries or is the whole treatment, as with corrective gymnastics, scoliosis and kyphosis.
 
 At the Fiziolife centre in Niš, physical therapy means an individual approach to each patient, from assessment to recovery.
 
@@ -26,15 +30,17 @@ Physical therapy helps children, recreational and professional athletes and olde
 - Poor posture, scoliosis and weaker circulation
 - Joint problems and limited mobility
 
-If you are not sure whether physical therapy is right for you, call us for free advice from a therapist.
+If you are not sure whether physical therapy is right for you, call us for free advice from a therapist. Together we will assess your condition and suggest a suitable treatment.
 
 ## How long does therapy take and when do results show? | text
 
 The length depends on the injury and the doctor’s recommendation. One session usually takes 30 to 60 minutes, and most patients notice the first results after 5 to 6 treatments.
 
-You may feel mild stiffness or tiredness at first. Regular visits are the key, because the effects build up from one session to the next. If symptoms last or get worse, contact the therapist.
+You may feel mild stiffness or tiredness at first. Regular visits are the key, because the effects build up from one session to the next. At first some treatments may seem to bring no improvement, but all it takes is persistence. If symptoms last or get worse, contact the therapist.
 
 ## Effects and benefits of physical therapy | list
+
+With regular treatments, after only a few weeks, you can expect:
 
 - Less pain
 - Better mobility and flexibility
@@ -44,6 +50,8 @@ You may feel mild stiffness or tiredness at first. Regular visits are the key, b
 - Easier everyday activities
 
 The result depends on the condition and on regular visits. Physical therapy does not only treat the body, it restores trust in your own strength.
+
+Pain does not have to become your daily companion. With skilled therapists, modern devices and an approach that combines science and empathy, physical therapy helps you regain mobility, your smile and your confidence.
 
 ## Therapy outside the clinic | split | ruka-2
 
@@ -62,6 +70,8 @@ In most cases it is, because it is non-invasive. It is not recommended with:
 That is why the first examination and accurate diagnostics matter. The therapist makes an individual plan based on the findings.
 
 ## Physical therapy: questions and answers | faq
+
+Before you book, you probably have a few questions. These are the answers to what patients ask us most often, and for anything else feel free to contact us.
 
 ### Who can benefit from physical therapy?
 

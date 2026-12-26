@@ -22,7 +22,7 @@ The method was developed in the 1970s by the Japanese chiropractor Kenzo Kase, a
 
 How the tape is placed depends on the body region, the muscle or joint, the goal of therapy and the patient’s condition. The same tape is therefore not applied the same way to everyone.
 
-## When it is used | list
+## When is kinesio taping used? | list
 
 It is most often considered for musculoskeletal problems and during recovery, when the physiotherapist judges that extra sensory and mechanical support may help. It can be part of the approach for:
 - Muscle pain and tension
@@ -38,7 +38,7 @@ It is most often considered for musculoskeletal problems and during recovery, wh
 
 Kinesio taping is not a universal answer to every pain. For some problems it is a useful addition, for others it is not needed. That is why the first step is a good assessment.
 
-## How can the tape help? | split | stopalo-1
+## How can kinesio tape help? | split | stopalo-1
 
 The effect depends on the problem and the application. In some patients the tape gives a feeling of extra support during movement, influences the perception of pain and makes certain activities easier during rehabilitation.
 
@@ -48,15 +48,15 @@ We therefore see kinesio taping as one of the tools of physiotherapy, not as an 
 
 ## Where the tape is most often applied | cards
 
-### Sports injuries
+### Kinesio taping for sports injuries
 
 Recreational athletes who run, lift, play football or tennis can also overload muscles, tendons and joints.
 
 In certain phases of recovery, taping can be included in the plan together with exercises, manual techniques and a gradual return to activity.
 
-The tape should not hide an injury so that you can train through pain. The goal is a safe return to activity.
+The tape should not hide an injury so that you can train through pain. The goal is a safe plan for returning to activity. The public knows kinesio tape mostly from professional athletes, but it is not reserved for professional sport.
 
-### Back, neck and shoulder
+### Kinesio taping for the back, neck and shoulder
 
 Long sitting, computer work, repeated movements and physical load can contribute to pain and tension in the neck, shoulders and back.
 
@@ -64,15 +64,15 @@ When taping is suitable, it can be part of a wider approach that includes mobili
 
 With recurring problems it is important to find out why the pain returns, not only to treat the place where you feel it.
 
-### Knee
+### Kinesio taping of the knee
 
-Knee pain can have many different causes, so its location alone is not enough to choose a therapy.
+The knee is one of the areas where kinesio tape is often seen. However, knee pain can have many different causes, so its location alone is not enough to choose a therapy.
 
 Before taping it is important to assess mobility, load, the surrounding muscles and when the pain appears.
 
 When indicated, taping can be combined with an exercise programme and other rehabilitation methods.
 
-## What a treatment looks like | text
+## What does a treatment look like at Fiziolife? | text
 
 Treatment starts with a conversation and an assessment. The physiotherapist checks the painful area, the way you move and when the symptoms appear.
 
@@ -82,7 +82,11 @@ The skin is prepared, and the tape is cut and applied with the technique that su
 
 Depending on the problem, you will also get advice on activity, exercises or further rehabilitation.
 
-## Frequently asked questions | faq
+The best results of rehabilitation often do not come from one isolated procedure. Kinesio taping can be an addition to manual therapy, exercise therapy and suitable procedures of physical therapy.
+
+So do not choose a therapy only by the name of a procedure you found online. Come for an assessment first, and then we choose the most suitable approach together. You do not need to judge for yourself which type of tape or technique you need.
+
+## Common questions about kinesio taping | faq
 
 ### Does kinesio taping help with pain?
 
