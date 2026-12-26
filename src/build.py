@@ -407,6 +407,7 @@ Options -Indexes
 RedirectMatch 301 "^/category/zeludac(/.*)?$" "/namestanje-zeluca-hijatalna-hernija/"
 RedirectMatch 301 "^/category(/.*)?$" "/saveti/"
 RedirectMatch 301 "^/author(/.*)?$" "/"
+RedirectMatch 301 "^/tehnike-lecenja(/.*)?$" "/"
 <IfModule mod_headers.c>
 Header always set Strict-Transport-Security "max-age=31536000"
 Header always set X-Content-Type-Options "nosniff"
