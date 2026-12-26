@@ -240,6 +240,9 @@ def page(L, k, D=None):
 <section class="band rev" id="iskustva" aria-labelledby="h-rv"><h2 id="h-rv">{L["rv_h"]}</h2><p class="lead">{L["rv_p"]} {L["rv_note"]}</p>
 <ul class="rv">{"".join(f"<li>{STARS.replace('TXT', L['rv_star'])}<blockquote>{q}</blockquote><p><b>{n}</b>, {w}</p></li>" for q, n, w in L["rv"])}</ul>
 <p class="links"><a href="{MAPS}" rel="noopener">{L["rv_g"]}</a><a {u("iskustvo-korisnika")}>{L["rv_all"]}</a></p></section>
+
+<section class="band" id="ugao" aria-labelledby="h-ug"><div class="intro"><h2 id="h-ug">{L["ug_h"]}</h2><p class="lead">{L["ug_p"]}</p></div>
+<ul class="ugao">{"".join(f'<li>{img(a, "ugao-" + n, 640, 640, t, "(max-width:900px) 46vw, 296px", (320, 640))}</li>' for n, t in L["ug"])}</ul></section>
 '''
         loc = f'''
 

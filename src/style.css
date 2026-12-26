@@ -170,6 +170,10 @@ figcaption{margin-top:12px;color:var(--soft);font-size:16px}
 .rv blockquote{font-size:20px;line-height:1.45;font-weight:400;margin-bottom:auto}
 .rv p{font-size:15.500px;color:var(--soft)}.rv b{font-weight:500;color:var(--ink)}
 
+/* mi iz drugog ugla */
+.ugao{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.ugao img{width:100%;aspect-ratio:1;object-fit:cover}
+
 /* pitanja */
 .faq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,5vw,80px)}
 .faq details{border-bottom:1px solid var(--line)}
@@ -247,6 +251,7 @@ footer h2::first-letter,section~footer h2::first-letter{background:linear-gradie
  .map ul{grid-template-columns:1fr 1fr;grid-template-rows:none;gap:28px 32px}
  .halves{gap:56px}.s{display:none}.half img{height:260px}
  .certs{grid-template-columns:repeat(3,1fr)}
+ .ugao{grid-template-columns:1fr 1fr;gap:12px}
  .cols,.four{grid-template-columns:1fr}
  .cols li,.cols li:first-child,.cols li:last-child{padding:26px 0;border:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:76px 1fr;align-items:start}
  .cols .ic{grid-row:1/3;margin:0}
