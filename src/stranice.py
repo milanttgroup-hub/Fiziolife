@@ -206,7 +206,7 @@ class Page:
     def posts(self, h, arg, b):
         s = "namestanje-zeluca-hijatalna-hernija"
         d = self.P[s][self.k]
-        return self.sec("sp po", h, f'<div>[H]<h3><a {self.u(s)}>{t(d["h1"])}</a></h3><p>{t(d["lead"])}</p><p class="links"><a {self.u(s)}>{self.T["read"]}<span class="vh">: {t(d["h1"])}</span></a></p></div>{self.pic(d["hero"], "(max-width:900px) 92vw, 600px")}')
+        return self.sec("sp po", h, f'<div>[H]<h3><a {self.u(s)}>{t(d["h1"])}</a></h3><p>{t(d["lead"])}</p><p class="links"><a {self.u(s)}>{self.T["read"]}<span class="vh">: {t(d["h1"])}</span></a></p></div>{self.pic(d["hero"], "(max-width:900px) 92vw, 600px")}') + (self.sec("rl bg", "Vodiči za kupovinu", f'<div class="intro">[H]<p class="lead">Suplementi i pomagala: šta je ispitano, kako se bira i kada novac vredi sačuvati.</p></div>{self.blog}') if self.blog else "")
     def questions(self, h, arg, b):
         li = "".join(f'<li><a {self.u(s, "#pitanja")}>{t(faq(self.P[s][self.k])[0][0])}</a></li>' for s in MENU_MANUAL + MENU_PHYSICAL if faq(self.P[s][self.k]))
         return self.sec("ls qs", h, f"<div>[H]</div><div><ul>{li}</ul></div>")

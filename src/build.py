@@ -3,7 +3,7 @@ Pokretanje: python3 src/build.py [--preview FOLDER]"""
 import base64, hashlib, html, json, math, pathlib, re, shutil, sys
 from content import *
 from legal import PRIVACY, TERMS
-import stranice
+import blog, stranice
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC, OUT = ROOT / "src", ROOT / "docs"
 PREVIEW = "--preview" in sys.argv
@@ -27,6 +27,7 @@ INS = [  # logo, širina, visina, ime
 ]
 SERV = {s[0]: s for s in MANUAL + PHYSICAL}
 PODSTR = stranice.load()  # sve stranice osim naslovne i pravnih
+BLOG = blog.load()  # tekstovi u rubrici Saveti, samo srpski
 e = html.escape
 
 def scurve():
@@ -138,8 +139,10 @@ PHONE = '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><pat
 
 def page(L, k, D=None):
     """Naslovna (D=None), pravna stranica (D = PRIVACY / TERMS) ili podstranica (D iz PODSTR)."""
+    post = D and "blog" in D
     pod = D and "id" in D
-    lk = {x: ("en/" if x == "en" else "") + (D[x]["slug"] + "/" if D else "") for x in ("sr", "en")}
+    lk = {x: ("en/" if x == "en" else "") + (D[x]["slug"] + "/" if D else "") for x in ("sr", "en") if not post or x in D}
+    if post: lk["en"] = "en/" + PODSTR["saveti"]["en"]["slug"] + "/"  # tekst nema prevod, dugme vodi na engleske Savete
     path = lk[k]
     root = "../" * path.count("/")
     a = root + "assets"
@@ -163,6 +166,10 @@ def page(L, k, D=None):
         f'<li><a {u(s[0])}>{s[i]}' + (f'<span>{s[3] if k=="sr" else ("from " if s[3].startswith("od") else "") + f"{s[4]:,} RSD"}</span>' if s[3] else "") + "</a></li>" for s in g) + "</ul></div>")
     hero = pod and D[k].get("hero")
     ogi, ogalt = (f"usluge/og-{hero}.jpg", stranice.ALT[hero][i - 1]) if hero else ("og.jpg", L["hero_alt"])
+    alts = "" if post else f'''<link rel="alternate" hreflang="sr-RS" href="{B}{lk["sr"]}">
+<link rel="alternate" hreflang="en" href="{B}{lk["en"]}">
+<link rel="alternate" hreflang="x-default" href="{B}{lk["sr"]}">
+'''
     head = f'''<!DOCTYPE html>
 <html lang="{L["lang"]}">
 <head>
@@ -172,14 +179,11 @@ def page(L, k, D=None):
 <meta name="description" content="{e(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <link rel="canonical" href="{url}">
-<link rel="alternate" hreflang="sr-RS" href="{B}{lk["sr"]}">
-<link rel="alternate" hreflang="en" href="{B}{lk["en"]}">
-<link rel="alternate" hreflang="x-default" href="{B}{lk["sr"]}">
-<link rel="alternate" type="text/markdown" href="{B}llms.txt" title="llms.txt">
+{alts}<link rel="alternate" type="text/markdown" href="{B}llms.txt" title="llms.txt">
 <meta name="theme-color" content="#2b3264">
 <meta name="format-detection" content="telephone=no">
 <meta name="google-site-verification" content="O4I8d0T19sATdaxuiCnF0kz3GAsDggsNEHRmAQmNbak">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{"article" if post else "website"}">
 <meta property="og:site_name" content="Fiziolife">
 <meta property="og:locale" content="{L["og_locale"]}">
 <meta property="og:title" content="{title}">
@@ -207,11 +211,17 @@ def page(L, k, D=None):
 <ul class="rv">{"".join(f"<li>{STARS.replace('TXT', L['rv_star'])}<blockquote>{q}</blockquote><p><b>{n}</b>, {w}</p></li>" for q, n, w in L["rv"])}</ul>
 <p class="links"><a href="{MAPS}" rel="noopener">{L["rv_g"]}</a>{"" if D else f'<a {u("iskustvo-korisnika")}>{L["rv_all"]}</a>'}</p>'''
     dia = ""
-    if pod:
-        P = stranice.Page(L=L, k=k, a=a, u=u, icon=icon, D=D, P=PODSTR, film=film, reviews=reviews)
+    posts = lambda D: blog.Post(L=L, a=a, D=D, P=BLOG, root=root, idx=IDX, u=u, icon=icon, home=homeurl, tel=TEL, call=L["call"], date=DATE, day=L["upd_day"])
+    if post:
+        P = posts(D)
+        main = P.main()
+        ld = json.dumps({"@context": "https://schema.org", "@graph": P.schema(url, DATE)}, ensure_ascii=False).replace("</", "<\\/")
+    elif pod:
+        P = stranice.Page(L=L, k=k, a=a, u=u, icon=icon, D=D, P=PODSTR, film=film, reviews=reviews, blog=posts(next(iter(BLOG.values()))).cards(BLOG) if k == "sr" else "")
         main = P.main(homeurl, TEL, L["call"], L["route"])
         g = P.schema(url, DATE)
         if D["id"] == "video": g.append(video_ld(L, url))
+        if D["id"] == "saveti" and k == "sr": g[0]["hasPart"] = [{"@type": "BlogPosting", "@id": f"{B}{s}/#tekst", "headline": x["sr"]["h1"], "url": f"{B}{s}/"} for s, x in BLOG.items()]
         ld = json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False).replace("</", "<\\/")
     elif D:
         main = legal_main(D[k], L, k, f'<a href="{legal(PRIVACY)}">{PRIVACY[k]["name"]}</a>', stranice.crumb_nav(k, homeurl, L["home"], [(D[k]["name"], None)]))
@@ -337,6 +347,10 @@ def llms():
 - [{PRIVACY["sr"]["name"]}]({B}{PRIVACY["sr"]["slug"]}/) / [{PRIVACY["en"]["name"]}]({B}en/{PRIVACY["en"]["slug"]}/)
 - [{TERMS["sr"]["name"]}]({B}{TERMS["sr"]["slug"]}/) / [{TERMS["en"]["name"]}]({B}en/{TERMS["en"]["slug"]}/)
 
+## Saveti (srpski) / Articles (Serbian only)
+
+{chr(10).join(f"- [{x['sr']['h1']}]({B}{s}/): {x['sr']['desc']}" for s, x in BLOG.items())}
+
 ## Manuelna terapija / Manual therapy
 
 {chr(10).join(map(line, MANUAL))}
@@ -363,7 +377,7 @@ def llms():
 """
 
 hashes = []
-PAGES = [(L, k, D) for D in (None, *PODSTR.values(), PRIVACY, TERMS) for L, k in ((SR, "sr"), (EN, "en"))]
+PAGES = [(L, k, D) for D in (None, *PODSTR.values(), *BLOG.values(), PRIVACY, TERMS) for L, k in ((SR, "sr"), (EN, "en")) if not D or k in D]
 URLS = {}
 for L, k, D in PAGES:
     slug = ("en/" if k == "en" else "") + (D[k]["slug"] + "/" if D else "")
@@ -382,7 +396,7 @@ bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-User", "
 (OUT / "robots.txt").write_text("User-agent: *\nDisallow:\n\n# AI asistenti i pretrage su dobrodošli\n" + "\n".join("User-agent: " + b for b in bots) + f"\nAllow: /\n\nSitemap: {B}sitemap.xml\n")
 sm = ""
 for u in URLS.values():
-    alt = "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{x}"/>' for h, x in (("sr-RS", u["sr"]), ("en", u["en"]), ("x-default", u["sr"])))
+    alt = "" if "en" not in u else "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{x}"/>' for h, x in (("sr-RS", u["sr"]), ("en", u["en"]), ("x-default", u["sr"])))
     sm += "".join(f"<url><loc>{x}</loc><lastmod>{DATE}</lastmod>{alt}</url>\n" for x in u.values())
 (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + sm + "</urlset>\n")
 csp = f"default-src 'none'; script-src 'self'; style-src {' '.join(sorted(set(hashes)))}; img-src 'self' data:; font-src 'self'; media-src 'self'; frame-src https://www.youtube-nocookie.com https://www.google.com; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"

@@ -5,6 +5,7 @@ Redizajn sajta ambulante Fiziolife (Niš), srpski i engleski. Statične stranice
 - `docs/`: gotov sajt, spreman za server ili GitHub Pages (grana `main`, folder `/docs`)
 - `src/content.py`: tekstovi naslovne, cene, usluge
 - `src/usluge/`: tekstovi svih podstranica, po jedan `.sr.md` i `.en.md` za svaku adresu; `slike.json` ima mere fotografija
+- `src/blog/` i `src/blog.py`: tekstovi u rubrici Saveti (samo srpski), po jedan `.md` za svaku adresu; pitanja i izvori se sami upisuju u schemu
 - `src/stranice.py`: rasporedi i schema podstranica
 - `src/slike.py`: alternativni tekst fotografija
 - `src/legal.py`: Politika privatnosti i Uslovi korišćenja
