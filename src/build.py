@@ -116,6 +116,23 @@ def img(a, name, w, h, alt, sizes, ws=(480, 900), extra='loading="lazy" decoding
     ss = ", ".join(f"{a}/img/{name}-{x}.webp {x}w" for x in ws)
     return f'<img src="{a}/img/{name}-{ws[0]}.webp" srcset="{ss}" sizes="{sizes}" width="{w}" height="{h}" alt="{e(alt)}" {extra}>'
 
+def hero():
+    """Uvećan znak iz loga: dve polja, S-linija i pršljenovi."""
+    P = [(1290, -30), (590, 170), (1190, 500), (330, 880)]
+    def at(t):
+        c = [(1-t)**3, 3*t*(1-t)**2, 3*t*t*(1-t), t**3]
+        return sum(k*q[0] for k, q in zip(c, P)), sum(k*q[1] for k, q in zip(c, P))
+    dots = ""
+    for n in range(13):
+        t = .05 + n * .072
+        (x, y), (x2, y2) = at(t), at(t + .01)
+        l = math.hypot(x2 - x, y2 - y)
+        dots += f'<circle cx="{x - 62*(y2-y)/l:.0f}" cy="{y + 62*(x2-x)/l:.0f}" r="{17 - abs(n-4)*.7:.1f}"/>'
+    c = "C590 170 1190 500 330 880"
+    return (f'<svg class="sign" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#8bc53f" d="M0 0h1440v800H0z"/>'
+            f'<path fill="#434c83" d="M0-30H1290{c}H0z"/><path d="M1290-30{c}" fill="none" stroke="#fff" stroke-width="30"/><g fill="#fff">{dots}</g></svg>')
+
+HERO = hero()
 IDX = "index.html" if PREVIEW else ""
 PHONE = '<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02z"/></svg>'
 
@@ -182,16 +199,15 @@ def page(L, k, D=None):
         main, loc, dia = legal_main(D[k], L, k, f'<a href="{legal(PRIVACY)}">{PRIVACY[k]["name"]}</a>'), "", ""
     else:
         main = f'''<section class="hero" aria-labelledby="h1">
-<picture><source media="(max-width:600px)" srcset="{a}/img/hero-m-640.webp 640w, {a}/img/hero-m-900.webp 900w" sizes="150vw" width="640" height="734">
-<img src="{a}/img/hero-1920.webp" srcset="{a}/img/hero-1280.webp 1280w, {a}/img/hero-1920.webp 1920w, {a}/img/hero-2560.webp 2560w" sizes="(max-width:1400px) 140vw, 120vw" width="1920" height="703" alt="{e(L["hero_alt"])}" fetchpriority="high"></picture>
+{HERO}
+<img class="man" src="{a}/img/hero-720.webp" srcset="{a}/img/hero-480.webp 480w, {a}/img/hero-720.webp 720w, {a}/img/hero-950.webp 950w" sizes="(max-width:600px) 440px, 600px" width="950" height="1285" alt="{e(L["hero_alt"])}" fetchpriority="high">
 <div><h1 id="h1">{L["h1"]}</h1><p id="lead">{L["lead"]}</p>
 <div class="cta"><a class="btn go" href="{TEL}">{L["call"]}</a><a class="btn ghost" href="#kontakt">{L["route"]}</a></div></div>
 </section>
 
 <section class="band pain" id="tegobe" aria-labelledby="h-pain">
-<div><h2 id="h-pain">{L["pain_h"]}</h2><p class="lead">{L["pain_p"]}</p>
-<figure>{img(a, "kicma-model", 900, 561, L["pain_alt"], "(max-width:900px) 92vw, 470px")}</figure></div>
-<div class="spine">{spine(len(L["pain"]))}<ul>{"".join(f'<li><h3>{t}</h3><p>{d}</p><div class="links">' + "".join(f'<a {u(s)}>{name(s)}</a>' for s in ss) + "</div></li>" for t, d, ss in L["pain"])}</ul></div>
+<h2 id="h-pain">{L["pain_h"]}</h2><p class="lead">{L["pain_p"]}</p>
+<div class="spine">{spine(len(L["pain"]))}<ul>{"".join(f'<li><h3>{t}</h3><div><p>{d}</p><div class="links">' + "".join(f'<a {u(s)}>{name(s)}</a>' for s in ss) + "</div></div></li>" for t, d, ss in L["pain"])}</ul></div>
 </section>
 
 <section id="terapije" aria-labelledby="h-th">
@@ -213,16 +229,16 @@ def page(L, k, D=None):
 
 <section class="band" id="prvi-dolazak" aria-labelledby="h-st"><h2 id="h-st">{L["st_h"]}</h2>
 <ol class="steps">{"".join(f"<li><h3>{t}</h3><p>{d}</p></li>" for t, d in L["st"])}</ol>
-<div class="safe"><h3>{L["safe_h"]}</h3><p>{L["safe_p"]}</p></div></section>
+<div class="safe">{img(a, "kicma-model", 900, 561, L["pain_alt"], "(max-width:900px) 92vw, 620px")}<div><h3>{L["safe_h"]}</h3><p>{L["safe_p"]}</p></div></div></section>
 
 <section class="band vid" id="video" aria-labelledby="h-vid">
 <div><h2 id="h-vid">{L["vid_h"]}</h2><p class="lead">{L["vid_p"]}</p><p class="links"><a {u("video")}>{L["vid_more"]}</a></p>
 <details><summary>{L["vid_tr"]}</summary><p>{L["vid_text"]}</p></details></div>
-<div><button class="play" id="play" type="button" aria-label="{L["vid_play"]}" data-title="{e(L["vid_h"])}" data-src="{a}/fiziolife-video.mp4"{f' data-track="{a}/fiziolife-video.en.vtt"' if k == "en" else ""}>{img(a, "video-poster", 1100, 619, "", "(max-width:900px) 92vw, 780px", (640, 1100))}</button></div>
+<div><button class="play" id="play" type="button" aria-label="{L["vid_play"]}" data-title="{e(L["vid_h"])}" data-src="{a}/fiziolife-video.mp4"{f' data-track="{a}/fiziolife-video.en.vtt"' if k == "en" else ""}>{img(a, "video-poster", 1100, 619, "", "(max-width:1240px) 92vw, 1240px", (640, 1100, 1800))}</button></div>
 </section>
 
 <section class="band" id="oprema" aria-labelledby="h-eq"><h2 id="h-eq">{L["eq_h"]}</h2><p class="lead">{L["eq_p"]}</p>
-<ul class="eq">{"".join(f'<li><figure>{img(a, n, w, h, c, "(max-width:600px) 92vw, 700px")}<figcaption>{c}</figcaption></figure></li>' for n, w, h, c in L["eq"])}</ul></section>
+<ul class="eq">{"".join(f'<li><figure>{img(a, n, w, h, c, "(max-width:600px) 92vw, 1240px" if n == "prostor" else "(max-width:600px) 92vw, 620px")}<figcaption>{c}</figcaption></figure></li>' for n, w, h, c in L["eq"])}</ul></section>
 
 <section class="band rev" id="iskustva" aria-labelledby="h-rv"><h2 id="h-rv">{L["rv_h"]}</h2><p class="lead">{L["rv_p"]} {L["rv_note"]}</p>
 <ul class="rv">{"".join(f"<li><blockquote>{q}</blockquote><p><b>{n}</b>, {w}</p></li>" for q, n, w in L["rv"])}</ul>
@@ -266,8 +282,8 @@ def page(L, k, D=None):
 <main id="main" tabindex="-1">
 
 {main}</main>
-{loc}<footer><div class="fg">
-<div><img src="{a}/img/logo-light.svg" width="216" height="64" alt="Fiziolife" loading="lazy"><p>{L["f_about"]}</p><p><a href="{TEL}">{tel}</a><br><a href="mailto:{MAIL}">{MAIL}</a></p><p class="links"><a href="{FB}" rel="noopener">Facebook</a><a href="{IG}" rel="noopener">Instagram</a><a href="{MAPS}" rel="noopener">Google</a></p></div>
+{loc}<footer><img class="mark" src="{a}/img/logo-light.svg" width="1240" height="369" alt="Fiziolife, život, alternativa uvek i zauvek" loading="lazy"><div class="fg">
+<div><p>{L["f_about"]}</p><p><a href="{TEL}">{tel}</a><br><a href="mailto:{MAIL}">{MAIL}</a></p><p class="links"><a href="{FB}" rel="noopener">Facebook</a><a href="{IG}" rel="noopener">Instagram</a><a href="{MAPS}" rel="noopener">Google</a></p></div>
 <nav aria-labelledby="f1"><h2 id="f1">{L["m1"]}</h2><ul>{sub("", MENU_MANUAL)}</ul></nav>
 <nav aria-labelledby="f2"><h2 id="f2">{L["m2"]}</h2><ul>{sub("", MENU_PHYSICAL)}</ul></nav>
 <div><h2>{L["f_info"]}</h2><ul><li><a {u("cenovnik")}>{L["price"]}</a></li><li><a {u("video")}>{L["video"]}</a></li><li><a {u("iskustvo-korisnika")}>{L["exp"]}</a></li><li><a {u("saveti")}>{L["f_tips"]}</a></li><li><a {u("kontakt")}>{L["contact"]}</a></li><li><a href="{other}" hreflang="{L["sw_lang"]}" lang="{L["sw_lang"]}">{L["switch_label"]}</a></li><li><a href="{legal(PRIVACY)}">{PRIVACY[k]["name"]}</a></li><li><a href="{legal(TERMS)}">{TERMS[k]["name"]}</a></li></ul></div>
