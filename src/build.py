@@ -214,6 +214,7 @@ def page(L, k, D=None):
 {img(a, "aleksandar", 900, 1125, L["ab_alt"], "(max-width:900px) 460px, 480px")}
 <div><h2 id="h-ab">{L["ab_h"]}</h2><p class="role">{L["ab_role"]}</p>{"".join(f"<p>{p}</p>" for p in L["ab_p"])}<blockquote>{L["quote"]}</blockquote></div>
 <div class="certw"><h3>{L["cert_h"]}</h3><ul class="certs">{"".join(f'<li><button type="button" data-full="{a}/img/{c[0]}-1100.webp" data-title="{e(c[2+i])}"><img src="{a}/img/{c[0]}-320.webp" width="{c[1]}" height="{c[2]}" alt="" loading="lazy" decoding="async">{c[2+i]}</button></li>' for c in CERTS)}</ul></div>
+<div class="mate"><div><h2>{L["co_h"]}</h2><p class="role">{L["co_role"]}</p></div>{img(a, "kolega", 900, 600, L["co_alt"], "(max-width:900px) 92vw, 720px", (480, 900, 1400))}</div>
 </section>
 
 <section class="band kiro" id="kiropraktika" aria-labelledby="h-ki">

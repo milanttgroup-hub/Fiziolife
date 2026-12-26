@@ -68,6 +68,8 @@ SR = dict(
           "Radio je u ambulanti Zdravlje Niš, bolnici Sava Surgery Niš i Fudbalskom klubu Kopernikus Niš. Danas vodi stručni tim ambulante Fiziolife."],
     ab_alt="Aleksandar Jovanović sa modelom kičme u ordinaciji",
     quote="Fiziolife je mesto gde se klasična medicina i tradicionalna medicina spajaju.",
+    # Privremeno: upisati pravo ime kada stigne
+    co_h="Ime i prezime", co_role="Fizioterapeut", co_alt="Fizioterapeut ambulante Fiziolife u ordinaciji",
     cert_h="Sertifikati i usavršavanja", cert_open="Otvori sertifikat", close="Zatvori",
     ki_h="Kiropraktika u Nišu: precizno, a ne „na brzinu”",
     ki_p="Kiropraktički tretman nije „brzo nameštanje”. To je precizna manuelna terapija koja se radi kada za nju postoji jasna indikacija i postavljena dijagnoza.",
@@ -158,6 +160,7 @@ EN = dict(
           "He has worked at the Zdravlje Niš clinic, Sava Surgery hospital in Niš and Kopernikus Niš football club. Today he leads the Fiziolife team."],
     ab_alt="Aleksandar Jovanović with a spine model in the clinic",
     quote="Fiziolife is a place where conventional and traditional medicine come together.",
+    co_h="Full name", co_role="Physiotherapist", co_alt="Fiziolife physiotherapist in the clinic",
     cert_h="Certificates and training", cert_open="Open certificate", close="Close",
     ki_h="Chiropractic in Niš: precise, never rushed",
     ki_p="A chiropractic treatment is not a “quick crack”. It is precise manual therapy, done when there is a clear indication and an established diagnosis.",

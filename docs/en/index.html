@@ -145,6 +145,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 blockquote{font-weight:400;color:var(--navy);font-size:28px;line-height:1.3;letter-spacing:-.01em}
 .about blockquote{border-top:1px solid var(--line);margin-top:32px;padding-top:28px}
 .certw{grid-column:1/-1}
+.mate{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:center;border-top:1px solid var(--line);padding-top:clamp(40px,6vw,88px)}
+.mate img{width:100%}
+.mate .role{margin-bottom:0}
 .certs{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;margin-top:22px}
 .certs button{display:block;width:100%;padding:0;border:0;background:none;text-align:left;font-size:15px;line-height:1.4;color:var(--soft)}
 .certs img{width:100%;aspect-ratio:1;object-fit:contain;border:1px solid var(--line);padding:14px;margin-bottom:12px;transition:border-color .2s}
@@ -259,7 +262,7 @@ footer h2::first-letter,section~footer h2::first-letter{background:linear-gradie
 }
 @media(max-width:900px){
  .fab{position:fixed;right:18px;bottom:18px;z-index:30;display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:var(--green);color:var(--ink);box-shadow:0 4px 18px #20232e40}
- .intro,.about,.kgrid,.faq,.loc,.halves,.vid>div:first-child{grid-template-columns:minmax(0,1fr)}
+ .intro,.about,.mate,.kgrid,.faq,.loc,.halves,.vid>div:first-child{grid-template-columns:minmax(0,1fr)}
  .intro{margin-bottom:44px;gap:18px}
  .pic{height:clamp(430px,calc(100vh - 340px),720px)}
  .pic::after{content:"";position:absolute;inset:44% 0 0;background:linear-gradient(#fff0,#ffffffe0 46%,#fff 74%)}
@@ -284,6 +287,7 @@ footer h2::first-letter,section~footer h2::first-letter{background:linear-gradie
  .fg{grid-template-columns:1fr 1fr}
  .ins ul{grid-template-columns:repeat(4,1fr)}
  .about>img{max-width:460px}
+ .mate{gap:24px}.mate>div{order:1}
  footer{padding-bottom:104px}
 }
 @media(max-width:600px){
@@ -829,6 +833,7 @@ footer h2::first-letter,section~footer h2::first-letter{background:linear-gradie
 <img src="../assets/img/aleksandar-480.webp" srcset="../assets/img/aleksandar-480.webp 480w, ../assets/img/aleksandar-900.webp 900w" sizes="(max-width:900px) 460px, 480px" width="900" height="1125" alt="Aleksandar Jovanović with a spine model in the clinic" loading="lazy" decoding="async">
 <div><h2 id="h-ab">Aleksandar Jovanović</h2><p class="role">Senior physiotherapist and chiropractor, founder of Fiziolife</p><p>He has worked in physical medicine and rehabilitation for 20 years. He graduated from the College of Applied Medical Studies in Ćuprija and went on to train in spinal manipulation, medical acupuncture and visceral osteopathy.</p><p>He has worked at the Zdravlje Niš clinic, Sava Surgery hospital in Niš and Kopernikus Niš football club. Today he leads the Fiziolife team.</p><blockquote>Fiziolife is a place where conventional and traditional medicine come together.</blockquote></div>
 <div class="certw"><h3>Certificates and training</h3><ul class="certs"><li><button type="button" data-full="../assets/img/sert-instema-1100.webp" data-title="Spinal manipulation, INSTEMA, 40 hours, 2017"><img src="../assets/img/sert-instema-320.webp" width="320" height="227" alt="" loading="lazy" decoding="async">Spinal manipulation, INSTEMA, 40 hours, 2017</button></li><li><button type="button" data-full="../assets/img/sert-osteas-1-1100.webp" data-title="Modern medical acupuncture, part 1, OSTEAS, 24 hours, 2018"><img src="../assets/img/sert-osteas-1-320.webp" width="320" height="223" alt="" loading="lazy" decoding="async">Modern medical acupuncture, part 1, OSTEAS, 24 hours, 2018</button></li><li><button type="button" data-full="../assets/img/sert-osteas-2-1100.webp" data-title="Modern medical acupuncture, part 2, OSTEAS, 24 hours, 2018"><img src="../assets/img/sert-osteas-2-320.webp" width="320" height="225" alt="" loading="lazy" decoding="async">Modern medical acupuncture, part 2, OSTEAS, 24 hours, 2018</button></li><li><button type="button" data-full="../assets/img/sert-ithrust-1-1100.webp" data-title="iTHRUST, osteopathic manipulation techniques, 24 hours, 2020"><img src="../assets/img/sert-ithrust-1-320.webp" width="320" height="459" alt="" loading="lazy" decoding="async">iTHRUST, osteopathic manipulation techniques, 24 hours, 2020</button></li><li><button type="button" data-full="../assets/img/sert-ithrust-2-1100.webp" data-title="iTHRUST, level 2, 24 hours, 2021"><img src="../assets/img/sert-ithrust-2-320.webp" width="320" height="459" alt="" loading="lazy" decoding="async">iTHRUST, level 2, 24 hours, 2021</button></li><li><button type="button" data-full="../assets/img/sert-visceralna-1100.webp" data-title="Visceral osteopathy 1, UDOS, 2021"><img src="../assets/img/sert-visceralna-320.webp" width="320" height="194" alt="" loading="lazy" decoding="async">Visceral osteopathy 1, UDOS, 2021</button></li></ul></div>
+<div class="mate"><div><h2>Full name</h2><p class="role">Physiotherapist</p></div><img src="../assets/img/kolega-480.webp" srcset="../assets/img/kolega-480.webp 480w, ../assets/img/kolega-900.webp 900w, ../assets/img/kolega-1400.webp 1400w" sizes="(max-width:900px) 92vw, 720px" width="900" height="600" alt="Fiziolife physiotherapist in the clinic" loading="lazy" decoding="async"></div>
 </section>
 
 <section class="band kiro" id="kiropraktika" aria-labelledby="h-ki">
