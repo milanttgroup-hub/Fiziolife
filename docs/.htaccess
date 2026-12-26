@@ -1,6 +1,10 @@
 # Bezbednosna zaglavlja i keš (LiteSpeed / Apache).
 # Važi za statičnu naslovnu. Na WordPress instalaciji CSP ne treba uključivati globalno, jer bi zaključao admin panel.
 Options -Indexes
+# Arhive starog sajta vode na najbližu stranicu
+RedirectMatch 301 "^/category/zeludac(/.*)?$" "/namestanje-zeluca-hijatalna-hernija/"
+RedirectMatch 301 "^/category(/.*)?$" "/saveti/"
+RedirectMatch 301 "^/author(/.*)?$" "/"
 <IfModule mod_headers.c>
 Header always set Strict-Transport-Security "max-age=31536000"
 Header always set X-Content-Type-Options "nosniff"
@@ -9,7 +13,7 @@ Header always set Referrer-Policy "strict-origin-when-cross-origin"
 Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
 Header always set Cross-Origin-Opener-Policy "same-origin"
 <FilesMatch "\.html$">
-Header always set Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'sha256-O8xpRpiaGsu7VSI2tVPUK5gni7O6QNNRjz/jGcHQMew=' 'sha256-Syrni3Kb9Sjvnq3gwC6BQ2eAmq9waLo+c/43gAq3KyY=' 'sha256-m3UEMXlkDyKJT3pDQwMQzCXJPokSwt9MPRr1joaZf3s='; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+Header always set Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'sha256-Gp/a7OlDAzKgu7snr4xXc0BUWDznrpKbUXAVAhFKi8U=' 'sha256-eLSIKhOyQFNv/ue4IMv+OqeoNppkISnnRKQoOn52w68=' 'sha256-keFrbICV1yBhXVTxz5yTnWjHMMWgQPtV2ZeIF8UOShQ='; img-src 'self' data:; font-src 'self'; media-src 'self'; frame-src https://www.youtube-nocookie.com https://www.google.com; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
 Header set Cache-Control "no-cache"
 </FilesMatch>
 <FilesMatch "\.(webp|jpg|png|svg|ico|woff2|mp4|vtt)$">

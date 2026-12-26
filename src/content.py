@@ -221,7 +221,7 @@ EN = dict(
     map="Open in Google Maps", izlog_alt="Fiziolife clinic front in TPC Zona II, Bulevar Nemanjića 85a", ulaz_alt="Fiziolife entrance door with opening hours",
     ins_h="Insurance partners", ins_p="Before your visit, please check which services your policy covers.",
     f_about="Rehabilitation clinic in Niš: chiropractic, manual and physical therapy for bone and joint pain.",
-    f_info="Information", f_tips="Advice (in Serbian)", f_legal="Clinic details",
+    f_info="Information", f_tips="Advice", f_legal="Clinic details",
     disc="The information on this page is general and does not replace an examination, a diagnosis or a doctor’s advice.",
-    rights="All rights reserved.", breadcrumb="Home", langnote="Linked pages are currently in Serbian.",
+    rights="All rights reserved.", breadcrumb="Home", langnote="",
 )
