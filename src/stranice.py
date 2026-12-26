@@ -232,7 +232,7 @@ class Page:
             i = 1 if self.k == "sr" else 2
             out += self.sec("rl", T["rel"], f'<div class="intro">[H]<p class="lead">{T["rel_p"]}</p></div><ul>' + "".join(
                 f'<li><a {self.u(r)}>{self.pic(self.P[r][self.k]["hero"], "(max-width:600px) 92vw, 400px")}<h3>{SERV[r][i] if r in SERV else t(self.P[r][self.k]["name"])}</h3></a></li>' for r in REL[s]) + "</ul>")
-        if s in REL or s in HUBS or s == "tehnike-lecenja":
+        if s in REL or s in HUBS:
             out += self.sec("wh", T["who"], f'{self.pic("aleksandar-kicma", "(max-width:900px) 92vw, 380px")}<div>[H]<p class="lead">{T["who_p"]}</p><p class="links"><a href="{home}#o-nama">{T["who_a"]}</a></p></div>')
         return out
 
@@ -263,8 +263,8 @@ class Page:
         if s == "namestanje-zeluca-hijatalna-hernija":
             g.append({"@type": "Article", "@id": url + "#tekst", "headline": d["h1"], "description": d["desc"], "datePublished": "2019-03-05", "dateModified": date, "inLanguage": self.L["lang"],
                       "image": page["primaryImageOfPage"]["url"], "author": {"@id": B + "#aleksandar-jovanovic"}, "publisher": org, "mainEntityOfPage": {"@id": url + "#webpage"}})
-        if s in HUBS or s == "tehnike-lecenja":
-            page["hasPart"] = [{"@type": "WebPage", "name": self.P[x][self.k]["name"], "url": full(x)} for x in (HUBS[s] if s in HUBS else MENU_MANUAL + MENU_PHYSICAL)]
+        if s in HUBS:
+            page["hasPart"] = [{"@type": "WebPage", "name": self.P[x][self.k]["name"], "url": full(x)} for x in HUBS[s]]
         for _, lay, _, b in d["body"]:
             if lay == "pricelist":
                 g.append({"@type": "OfferCatalog", "@id": url + "#cene", "name": d["name"], "provider": org, "itemListElement": [

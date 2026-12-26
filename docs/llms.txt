@@ -22,7 +22,6 @@
 - [Iskustvo korisnika](https://fiziolife.com/iskustvo-korisnika/) / [Patient experiences](https://fiziolife.com/en/patient-experiences/)
 - [Kontakt](https://fiziolife.com/kontakt/) / [Contact](https://fiziolife.com/en/contact/)
 - [Saveti](https://fiziolife.com/saveti/) / [Advice](https://fiziolife.com/en/advice/)
-- [Tehnike lečenja](https://fiziolife.com/tehnike-lecenja/) / [Treatments](https://fiziolife.com/en/treatments/)
 - [Video](https://fiziolife.com/video/) / [Videos](https://fiziolife.com/en/videos/)
 - [Politika privatnosti](https://fiziolife.com/politika-privatnosti/) / [Privacy policy](https://fiziolife.com/en/privacy-policy/)
 - [Uslovi korišćenja](https://fiziolife.com/uslovi-koriscenja/) / [Terms of use](https://fiziolife.com/en/terms-of-use/)
