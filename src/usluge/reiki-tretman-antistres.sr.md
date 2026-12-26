@@ -1,5 +1,5 @@
-title: Reiki tretman Niš (antistres), zakazivanje i cena - Fiziolife
-desc: Reiki antistres tretman u Nišu: komplementarna metoda za relaksaciju i odmor, 2.000 dinara. Zakažite termin u ambulanti Fiziolife, 061 1500 534.
+title: Reiki tretman Niš - antistres - zakazivanje i cena tretmana - Fiziolife
+desc: Tibetanska Reiki metoda protiv nesanice, migrene, poboljšava imunitet, redukuje stres, vraća fizičku snagu! Zakažite vaš termin u Fiziolife ambulanti.
 h1: Reiki tretman (antistres) u Nišu
 lead: Komplementarna metoda za predah od svakodnevnog stresa. Tretman je miran, neinvazivan i ostajete obučeni.
 hero: mir-2
@@ -11,7 +11,7 @@ Reiki je metoda komplementarne medicine koja se najčešće koristi kao podrška
 
 Naziv se sa japanskog prevodi kao „Rei”, univerzalna ili životna, i „Ki”, energija.
 
-Prema tradiciji ove metode, životna energija usmerava se polaganjem dlanova na određenu oblast tela. Taj pokret svako od nas nesvesno poznaje: dlan spuštamo na mesto koje boli, bilo da je to glava, zub ili stomak.
+Prema tradiciji ove metode, životna energija usmerava se polaganjem dlanova na određenu oblast tela. Taj pokret svako od nas nesvesno poznaje: dlan spuštamo na mesto koje boli, bilo da je to glava, zub ili stomak. Prvi susret sa metodom zato mnogima deluje sasvim poznato, a ljudi opisuju osećaj zadovoljstva, mira i sigurnosti.
 
 Reiki se koristi uz druge metode i ne zamenjuje pregled, dijagnostiku ni terapiju koju je propisao lekar.
 
@@ -38,6 +38,8 @@ Reiki je neinvazivna metoda koja ne uključuje lekove, igle ili fizičku manipul
 Posebno kod akutnih ili ozbiljnih simptoma potrebno je prvo obratiti se lekaru ili drugom odgovarajućem zdravstvenom stručnjaku.
 
 ## Reiki tretman u Nišu: najčešća pitanja i odgovori | faq
+
+Reiki može da se kombinuje sa drugim veštinama i metodama lečenja, kao i sa tehnikama za lični rast.
 
 ### Da li je Reiki u Srbiji zakonski prepoznat?
 

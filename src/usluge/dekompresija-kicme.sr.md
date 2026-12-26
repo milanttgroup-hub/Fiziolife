@@ -1,5 +1,5 @@
-title: Dekompresija kičme Niš, nehirurška metoda - Fiziolife
-desc: Dekompresija kičme u Nišu: kontrolisano istezanje kičmenog stuba na aparatu, bez operacije. Cena 2.000 dinara po tretmanu, zakazivanje 061 1500 534.
+title: Dekompresija kičme Niš – savremena metoda za nehirurško lečenje kičme - Fiziolife
+desc: Cena je 2000 dinara po tretmanu. Telefon za zakazivanje: 061/1500534Adresa: Bulevar Nemanjića 85 a Zona 2 lok 10, 18000 Niš
 h1: Dekompresija kičme u Nišu
 lead: Kontrolisano istezanje na aparatu koje rasterećuje diskove i nerve. Nehirurški pristup bolu u leđima i vratu.
 hero: dek-1
@@ -7,7 +7,7 @@ facts: Cena | 2.000 din. po tretmanu ;; Pristup | bez operacije ;; Termin | zaka
 
 ## Šta je dekompresija kičme | split | dek-2
 
-Dugotrajno sedenje, rad za računarom, nedostatak fizičke aktivnosti i nepravilno opterećenje mogu dovesti do bola u donjem delu leđa, ukočenog vrata, pritiska na nerve ili diskus hernije.
+Dugotrajno sedenje, rad za računarom, nedostatak fizičke aktivnosti i nepravilno opterećenje mogu dovesti do bola u donjem delu leđa, ukočenog vrata, pritiska na nerve ili diskus hernije. Zbog toga se sve više razvijaju metode koje imaju za cilj rasterećenje kičme i smanjenje pritiska na intervertebralne diskove.
 
 Dekompresija kičme je terapijska metoda koja ima za cilj smanjenje pritiska na pršljenove i intervertebralne diskove. Kičma se sastoji od pršljenova između kojih se nalaze diskovi koji deluju kao amortizeri i omogućavaju fleksibilnost pokreta.
 
@@ -35,7 +35,7 @@ Terapija se takođe može koristiti kod hroničnih bolova u leđima, problema sa
 
 ### Bol u leđima ili vratu
 
-Posebno kada su problemi povezani sa pritiskom na diskove ili nerve.
+Posebno kada su problemi povezani sa pritiskom na diskove ili nerve. Dekompresija se tada često koristi kao deo sveobuhvatnog programa fizikalne rehabilitacije.
 
 ### Dugo sedenje
 
@@ -49,11 +49,11 @@ Terapija može doprineti smanjenju pritiska na diskove nakon dugotrajnog optere�
 
 Jedna od najvećih prednosti dekompresione terapije jeste nehirurški pristup problemima sa kičmom. Za mnoge pacijente to znači mogućnost ublažavanja tegoba bez invazivnih procedura.
 
-Terapija se sprovodi kontrolisano i pod stručnim nadzorom, što omogućava individualno prilagođavanje tretmana. Za mnoge pacijente kombinacija savremene tehnologije i stručnog pristupa može biti važan korak ka boljem kvalitetu života.
+Terapija se sprovodi kontrolisano i pod stručnim nadzorom, što omogućava individualno prilagođavanje tretmana. Za mnoge pacijente kombinacija savremene tehnologije i stručnog pristupa može biti važan korak ka boljem kvalitetu života. Dekompresija kičme aparatom zato je sve popularniji deo savremene fizikalne terapije.
 
 ## Kada se terapija ne preporučuje | warn
 
-Određena stanja kičmenog stuba ili ozbiljniji zdravstveni problemi zahtevaju drugačiji pristup. Zato je pre početka potrebna procena stručnog lica, koja omogućava bezbednu primenu i prilagođavanje tretmana.
+Određena stanja kičmenog stuba ili ozbiljniji zdravstveni problemi zahtevaju drugačiji pristup. Zato je pre početka potrebna procena stručnog lica, koja omogućava bezbednu primenu i prilagođavanje tretmana. Individualna procena stanja kičme pokazuje da li je ova terapija odgovarajuća za vas.
 
 ## Koliko tretmana je potrebno | text
 
@@ -62,3 +62,33 @@ Broj tretmana zavisi od vrste problema i individualnog stanja pacijenta. U mnogi
 Tretmani obično traju određeni vremenski period tokom kojeg aparat postepeno primenjuje kontrolisano istezanje kičme. Redovna primena terapije može doprineti poboljšanju funkcije kičmenog stuba i smanjenju simptoma.
 
 Važno je napomenuti da dekompresija kičme često predstavlja deo šireg programa rehabilitacije koji može uključivati i druge metode fizikalne terapije.
+
+## Pitanja o dekompresiji kičme | faq
+
+### Za koga je dekompresija kičme?
+
+Najčešće za odrasle osobe sa bolom u donjem delu leđa ili vratu koji je povezan sa pritiskom na disk ili nerv: kod diskus hernije, degenerativnih promena na diskovima i hroničnog bola u leđima. Da li je dobar izbor baš za vas, procenjuje se na osnovu pregleda i snimka, ako ga imate.
+
+### Za koga dekompresija kičme nije?
+
+Ne radi se kod preloma, tumora ili infekcije kičme, izražene osteoporoze, aneurizme trbušne aorte, metalnih implantata u kičmi, pritiska na kičmenu moždinu i u trudnoći. Kod reumatoidnog artritisa i drugih zapaljenskih bolesti zglobova, kao i kod težih srčanih i plućnih bolesti, prvo je potrebno mišljenje lekara.
+
+### Kada bol u leđima traži hitan pregled lekara?
+
+Ako se uz bol u leđima jave slabost u nogama, utrnulost u predelu međice ili problemi sa kontrolom mokrenja i stolice, ne čekajte termin za terapiju. Odmah se javite hitnoj službi.
+
+### Da li dekompresija kičme boli?
+
+Istezanje je postepeno i kontrolisano, pa ne bi trebalo da izaziva bol. Ako se tokom tretmana bol pojača ili počne da se širi niz ruku ili nogu, odmah recite terapeutu da bi se tretman prekinuo ili prilagodio.
+
+### Da li dekompresija može da zameni operaciju?
+
+Kod dela pacijenata tegobe se smire bez operacije, ali to ne može unapred da se obeća. Ako je lekar već preporučio operaciju, o dekompresiji se najpre posavetujte sa njim.
+
+### Šta da ponesem na prvi dolazak?
+
+Ponesite snimke i nalaze koje imate, na primer magnetnu rezonancu, skener ili rendgen, i spisak lekova koje koristite. Recite i za sve ranije operacije i povrede kičme.
+
+### Koliko košta dekompresija kičme?
+
+Cena je 2.000 dinara po tretmanu. Broj tretmana zavisi od problema i od toga kako vaše telo reaguje na terapiju.

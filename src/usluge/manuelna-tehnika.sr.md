@@ -1,5 +1,5 @@
 title: Manuelna tehnika i manuelna masaža Niš - Fiziolife
-desc: Bol u kičmenom stubu, zglobovima ili sportska povreda? Pomažemo različitim tehnikama manuelne masaže. Zakažite vaš termin u ambulanti Fiziolife u Nišu!
+desc: Izlečite bol u kičmenom stubu, zglobovima ili sportsku povredu različitim tehnikama manuelne masaže. Zakažite vaš termin u ambulanti Fiziolife u Nišu!
 h1: Kiropraktika i manuelna tehnika u Nišu
 lead: Terapeut rukama procenjuje i tretira zglobove, mišiće i meka tkiva, sa ciljem da smanji bol i vrati pokret.
 hero: kiro-1
@@ -11,7 +11,7 @@ U okviru fizikalne medicine manuelna terapija je definisana kao primena različi
 
 Cilj je da se smanji bol, poveća obim pokreta, olakša izvođenje pokreta i smanje zapaljenske promene na mekim strukturama. Tretman opušta, poboljšava prokrvljenost i ishranu tkiva, a time i funkciju tretirane regije.
 
-Manuelna terapija (manuelna medicina) može se definisati i kao sistem posebnih pasivnih manuelnih tehnika i zahvata za uspostavljanje poremećene funkcije zglobova, prvenstveno kičmenog stuba, pa i perifernih zglobova, uz neophodnu premanipulativnu dijagnostiku. Pod poremećajem funkcije podrazumeva se takozvana funkcionalna blokada zglobova.
+Manuelna terapija (manuelna medicina) može se definisati i kao sistem posebnih pasivnih manuelnih tehnika i zahvata za uspostavljanje poremećene funkcije zglobova, prvenstveno kičmenog stuba, pa i perifernih zglobova, uz neophodnu premanipulativnu dijagnostiku. Pod poremećajem funkcije podrazumeva se takozvana funkcionalna blokada zglobova (teorija subluksacije, teorija o uticaju degenerativnih promena, teorija o uklještenju meniskoida, neurorefleksna teorija).
 
 ## Kiropraktika | split | kiro-3
 
@@ -30,6 +30,8 @@ Kod akutnog i hroničnog bola u kičmenom stubu i zglobovima, kao i kod sportski
 - Uganuća zglobova i povrede mišića
 
 ## Deo šireg plana lečenja | wide | kiro-4
+
+Zajednička studija kiropraktičara iz SAD definisala je manuelne terapije kao „postupke kod kojih se rukama, direktnim kontaktom sa telom, tretiraju zglobovi i/ili meka tkiva“.
 
 Manuelna terapija može biti deo multimodalnog pristupa mišićno-skeletnom sistemu i kombinuje se sa kineziterapijom i proprioceptivnim tehnikama.
 

@@ -1,5 +1,5 @@
-title: Halo terapija, slana soba u Nišu - Fiziolife
-desc: Slana soba u Nišu: šta je haloterapija, kome se preporučuje i kako izgleda boravak u prostoriji obloženoj solju. Pre dolaska pozovite 061 1500 534.
+title: Slana soba, slana soba u Nisu, slana soba Nis, slana soba cena
+desc: Slana soba, slana soba u Nisu, slana soba Nis, slana soba cena, problem sa sinusima, slana soba alergija, upala grla slana soba
 name: Halo terapija (slana soba)
 h1: Halo terapija, slana soba u Nišu
 lead: Odmor u prostoriji obloženoj prirodnom kamenom solju, uz vazduh sa sitnim česticama soli.
@@ -29,8 +29,10 @@ Haloterapija je pomoćna metoda i ne zamenjuje medikamentoznu terapiju. Ako imat
 
 Ova terapija se koristi od 19. veka. Stručnjaci su na ideju došli kada su primetili da rudari iz rudnika soli istočne i centralne Evrope ređe pate od tegoba disajnih organa.
 
-Boravak u slanoj sobi može da pomogne pri iskašljavanju i kod upornih zapaljenja sinusa.
+Boravak u slanoj sobi može da pomogne pri iskašljavanju i kod upornih zapaljenja sinusa. Preporučuje se i osobama sa kožnim oboljenjima i tegobama disajnih organa, kao i preventivno.
 
 ## Ko još dolazi | text
 
 Slana soba se preporučuje rekreativcima i sportistima posle napornih treninga, kao i profesionalnim pevačima pred nastup.
+
+Prija i kod savremenih tegoba poput stresa, napetosti, umora i iscrpljenosti.

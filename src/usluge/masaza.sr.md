@@ -1,11 +1,13 @@
 title: Masaža Niš - zakazivanje i cenovnik - Fiziolife
-desc: U Fiziolife ambulanti na raspolaganju su vam sve vrste masaže: masaža vrata, ramena, leđa, kičme i lica, opuštajuća i anticelulit masaža. Zakažite vaš termin!
+desc: U Fiziolife ambulanti na raspolaganju su vam sve vrste masaže: masaža vrata, ramena, leđa, kičme i lica, opuštajuća i anticelulit masaža Zakažite vaš termin!
 h1: Masaža u Nišu
 lead: Relaks, sportska, terapijska ili anticelulit masaža. Recite nam šta vam treba, a mi predlažemo tretman koji odgovara.
 hero: masaza-1
 facts: Cena | od 1.000 din. ;; Trajanje | najčešće 45 do 60 minuta ;; Termin | nekad već istog dana
 
 ## Vrste masaža u ambulanti Fiziolife u Nišu | cards
+
+Tretmani masaže dostupni su svima, bilo da želite relaksaciju, sportski oporavak ili terapijski tretman. Naši terapeuti primenjuju različite vrste masaža, prilagođene potrebama svakog pojedinca, od opuštanja i regeneracije mišića do ciljanih terapijskih tretmana.
 
 ### Klasična (švedska) masaža
 
@@ -21,11 +23,11 @@ Spori i nežni pokreti, idealno za one koji žele mir nakon napornog dana.
 
 ### Anticelulit masaža
 
-Tehnika koja pomaže u oblikovanju tela, popularna među klijentkinjama.
+Tehnika koja pomaže u oblikovanju tela, popularna među klijentkinjama koje žele vidljive promene.
 
 ### Limfna drenaža
 
-Posebno korisna kod otoka i problema sa cirkulacijom.
+Posebno korisna kod otoka i problema sa cirkulacijom, sve češći izbor u cilju prevencije.
 
 ## Cene masaže | price | masaza-2
 - Segmentna | 1.000 din.
@@ -63,6 +65,8 @@ Današnji ubrzani način života ostavlja posledice i na nervni sistem, a masaž
 
 ## Masaža: medicinska osnova | cards
 
+Masaža se primenjuje na različitim delovima tela, od lica do stopala, i poznata je kao tretman koji prija i opušta. Njeni efekti ogledaju se u promenama na nivou nervnog sistema i krvotoka, ali i u hormonima koji utiču na raspoloženje.
+
 ### Masaža i nervni sistem
 
 Stimulišu se receptori u koži i potkožnom tkivu, koji šalju signale do kičmene moždine i mozga. Smanjuje se simpatička aktivnost, odgovorna za reakcije stresa, a pojačava parasimpatička, koja upravlja opuštanjem i regeneracijom.
@@ -71,7 +75,7 @@ Studije beleže niži nivo kortizola posle masaže. Osobe koje redovno dolaze č
 
 ### Uticaj masaže na krvotok
 
-Pokreti ruku terapeuta pomažu da se ubrza cirkulacija, pa tkiva dobijaju više kiseonika i hranljivih materija. U praksi to znači brži oporavak nakon napora i manji otok. Kod osoba koje mnogo sede, masaža može donekle da nadoknadi nedostatak kretanja.
+Masaža mehanički deluje na krvne sudove i limfne kanale. Pokreti ruku terapeuta pomažu da se ubrza cirkulacija, pa tkiva dobijaju više kiseonika i hranljivih materija. U praksi to znači brži oporavak nakon napora i manji otok. Kod osoba koje mnogo sede, masaža može donekle da nadoknadi nedostatak kretanja.
 
 ## Kod kojih stanja je masaža preporučljiva? | list
 - Hronični bol u leđima i vratu
@@ -88,6 +92,8 @@ Pokreti ruku terapeuta pomažu da se ubrza cirkulacija, pa tkiva dobijaju više 
 - Sveži prelomi ili operacije
 
 ## Najčešća pitanja | faq
+
+Pre nego što zakažete termin, možda imate nedoumice o tome kako izgleda tretman, koliko traje ili koja masaža je najbolja za vaše potrebe. Za sva dodatna pitanja pozovite nas ili pišite.
 
 ### Koliko traje jedan tretman masaže?
 

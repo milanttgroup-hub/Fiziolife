@@ -1,5 +1,5 @@
 title: Nameštanje želuca Niš i Beograd - Hijatalna hernija - Fiziolife
-desc: Muči vas želudačna kila? Nameštanje želuca stručnom masažom, na neinvazivan način, u Nišu i Beogradu. Zakažite termin u ambulanti Fiziolife!
+desc: Muči vas želudačna kila? Stručnom masažom, na neinvazivan način želudac se mehanički vraća u prirodan položaj. Zakažite nameštanje želuca u ambulanti Fiziolife!
 h1: Nameštanje želuca – hijatalna hernija
 lead: Neinvazivna manuelna tehnika kod tegoba koje prate želudačnu kilu i pomeren želudac. Prvo razgovor, pa tretman.
 hero: zeludac-1
@@ -7,7 +7,7 @@ facts: Tretman | najčešće 15 do 30 minuta ;; Priprema | dođite sa praznim ž
 
 ## Šta je to želudačna kila ili hijatalna hernija? | split | zeludac-2
 
-Dugotrajan stres, fizička neaktivnost i nezdrave životne navike često za posledicu imaju bolesti organa za varenje. Jedna od njih je i pomeranje želuca u položaj različit od normalnog, anatomskog. Kao pomoć nudimo nameštanje želuca.
+Dugotrajan stres, fizička neaktivnost i nezdrave životne navike često za posledicu imaju bolesti organa za varenje. Jedna od njih je i pomeranje želuca u položaj različit od normalnog, anatomskog. Problemi sa pomeranjem želuca mogu dovesti do različitih posledica, a mi kao pomoć predlažemo i nudimo uslugu – nameštanje želuca.
 
 Želudac može, iz različitih razloga, privremeno da promeni položaj i pravi pritisak na okolne organe. Najčešće stanje je želudačna kila (hiatus hernia), kada se deo želuca provuče kroz otvor na dijafragmi, na mestu gde jednjak iz grudnog koša prelazi u trbušnu duplju. Želudac se posle izvesnog vremena može spontano vratiti na svoje mesto, uz prestanak simptoma, ali se događa i da ostane trajno uklješten.
 
@@ -15,7 +15,7 @@ Dugotrajan stres, fizička neaktivnost i nezdrave životne navike često za posl
 
 ## Najčešći simptomi želudačne kile | list
 
-Slične probleme imaju i osobe sa podignutim ili spuštenim želucem. Uzroci su, takođe, slični.
+Postoji veliki broj simptoma koji se mogu javiti kao posledica želudačne kile. Slične probleme imaju i osobe sa podignutim ili spuštenim želucem. Uzroci su, takođe, slični.
 - Osećaj težine u želucu posle jela, rani osećaj sitosti, već posle nekoliko zalogaja
 - Kratak dah, brzo zamaranje, osećaj „knedle u grlu“, slabost, omaglica, iscrpljenost, osećaj težine u ramenima
 - Mučnina, podrigivanje, štucanje, nadimanje, gasovi, gorušica, osećaj žarenja u stomaku, gastritis
@@ -38,9 +38,11 @@ Problemi sa pomeranjem želuca mogu nastati zbog obroka u ležećem položaju i 
 
 ## Lečenje želudačne kile u Nišu – nameštanje želuca | steps | zeludac-3
 
+Stručnom masažom, koju vam preporučujemo, na neinvazivan i profesionalan način želudac se mehanički vraća u prirodan, anatomski položaj. Ovu vrstu usluge možete dobiti u Fiziolife ambulanti.
+
 ### Razgovor
 
-Najpre razgovaramo o vašem zdravstvenom stanju. Nisu svi pacijenti odmah spremni, a ako postoji ozbiljan problem, potrebne su dodatne dijagnostičke procedure.
+Najpre dođite da se dogovorimo. Nisu svi pacijenti odmah spremni. Razgovaraćemo o vašem zdravstvenom stanju, pošto su, ukoliko postoji ozbiljan problem, potrebne dodatne dijagnostičke procedure.
 
 ### Pregled
 
@@ -52,9 +54,11 @@ Sledi kombinovanje akupresure, klasične kiropraktike i tradicionalne medicine, 
 
 ### Posle tretmana
 
-Mirujete tri do četiri dana, uz uravnoteženu ishranu i čajeve za regeneraciju sluzokože želuca, koje ćemo vam preporučiti. Dobićete i savete o navikama i, po potrebi, o nošenju pojasa pri težim poslovima.
+Mirujete tri do četiri dana, uz uravnoteženu ishranu i čajeve za regeneraciju sluzokože želuca, koje ćemo vam preporučiti. Dobićete i savete za promenu loših životnih navika, eventualno nošenje pojasa prilikom obavljanja težih poslova i povećanu pažnju u određenim situacijama.
 
 ## Nameštanje želuca – pitanja i odgovori | faq
+
+Nameštanje želuca je metoda koja se primenjuje kod osoba sa stomačnim problemima usled postojanja želudačne kile. Terapeut je koristi za vraćanje želuca u prirodni položaj, sa ciljem ublažavanja simptoma kao što su nadutost, gorušica, osećaj težine u stomaku, abdominalni bol i problemi sa varenjem.
 
 ### Da li je nameštanje želuca bolno?
 
@@ -70,7 +74,7 @@ Broj tretmana zavisi od vašeg stanja i problema koji je prisutan. Kod nekih pac
 
 ### Šta mogu da očekujem nakon tretmana?
 
-Pacijenti najčešće navode olakšanje u stomaku, manji pritisak i nelagodnost i bolje varenje. Vrlo je važno da se pridržavate preporuka o ishrani i načinu života koje ćete dobiti od terapeuta.
+Pacijenti uglavnom osete olakšanje u stomaku, manji pritisak i nelagodnost, manji bol i bolje varenje. Vrlo je važno da se pridržavate preporuka o ishrani i načinu života koje ćete dobiti od terapeuta.
 
 ### Koliko brzo mogu očekivati rezultate nakon nameštanja želuca?
 
