@@ -13,7 +13,7 @@ Header always set Referrer-Policy "strict-origin-when-cross-origin"
 Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
 Header always set Cross-Origin-Opener-Policy "same-origin"
 <FilesMatch "\.html$">
-Header always set Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'sha256-IQEZlkgGXzfaUMuHr16CfEGvIMhbDZjkgrzLTRvx+qo=' 'sha256-KkAJiqQlZ3K3e52jFGCHeCfffSzHTZCBNExOKwyxCaE=' 'sha256-kc/YQ06vMaAfux+LPYiBiIm3//1DWBP+SnZAJDKddD4='; img-src 'self' data:; font-src 'self'; media-src 'self'; frame-src https://www.youtube-nocookie.com https://www.google.com; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+Header always set Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'sha256-NU450/+fFYAGQtFZSzsNeVydgyLoUkuxFmSPmL17goA=' 'sha256-X8bTH5oVqt/ESPSS2l8n59+Gi94qCdMqWII9tDqhghs=' 'sha256-mLdE6nn53wpzF3Zhxw1Uh2Il/+XoNfbY3w81S3r1Vns='; img-src 'self' data:; font-src 'self'; media-src 'self'; frame-src https://www.youtube-nocookie.com https://www.google.com; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
 Header set Cache-Control "no-cache"
 </FilesMatch>
 <FilesMatch "\.(webp|jpg|png|svg|ico|woff2|mp4|vtt)$">
